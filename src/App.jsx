@@ -144,13 +144,9 @@ const estadoInicialStats = {
 };
 
 export default function App() {
-  // "menu" | "simulacro-intro" | "estudio-selector" | "temario" | "estadisticas" | "repaso-panel" | "quiz" | "resultado"
   const [vista, setVista] = useState("menu");
-  // "estudio" | "practica" | "simulacro" | "repaso"
   const [modoQuiz, setModoQuiz] = useState("estudio");
   const [areaFiltro, setAreaFiltro] = useState("Todas");
-
-  // Filtros internos del apartado Temario
   const [areaTemarioActiva, setAreaTemarioActiva] = useState("Todas");
 
   const [stats, setStats] = useState(() => {
@@ -464,59 +460,19 @@ export default function App() {
         <div className="relative w-full max-w-[1060px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-44 bg-dot-pattern pointer-events-none opacity-80" />
 
-          <header className="relative z-10 flex flex-wrap items-center justify-between gap-4 px-6 md:px-9 py-4 border-b border-surfaceBorder bg-surface/80">
-            <div className="flex items-center gap-2.5">
+          {/* HEADER LIMPIO: SOLO MARCA Y BOTÓN SIMULACRO */}
+          <header className="relative z-10 flex items-center justify-between gap-4 px-6 md:px-9 py-4 border-b border-surfaceBorder bg-surface/80">
+            <button
+              onClick={() => setVista("menu")}
+              className="flex items-center gap-2.5 text-left"
+            >
               <div className="w-8 h-8 rounded-lg bg-gold/15 border border-gold/40 flex items-center justify-center text-gold">
                 <ShieldCheck className="w-4 h-4" />
               </div>
               <span className="text-base md:text-lg font-extrabold tracking-tight text-ink">
                 OS10<span className="text-gold">.cl</span>
               </span>
-            </div>
-
-            <nav className="flex flex-wrap items-center gap-3 md:gap-5 text-xs md:text-sm font-semibold">
-              <button
-                onClick={() => setVista("menu")}
-                className="text-gold underline underline-offset-4"
-              >
-                INICIO
-              </button>
-              <button
-                onClick={() => setVista("estudio-selector")}
-                className="text-ink-muted hover:text-ink transition"
-              >
-                ESTUDIO
-              </button>
-              <button
-                onClick={() => setVista("simulacro-intro")}
-                className="text-ink-muted hover:text-ink transition"
-              >
-                SIMULACRO
-              </button>
-              <button
-                onClick={() => setVista("temario")}
-                className="text-ink-muted hover:text-ink transition"
-              >
-                TEMARIO
-              </button>
-              <button
-                onClick={() => setVista("repaso-panel")}
-                className="text-ink-muted hover:text-ink transition inline-flex items-center gap-1.5"
-              >
-                <span>ERRORES</span>
-                {preguntasConError.length > 0 && (
-                  <span className="px-1.5 py-0.2 rounded-full bg-err-bg text-err-text border border-err-border text-[10px] font-bold">
-                    {preguntasConError.length}
-                  </span>
-                )}
-              </button>
-              <button
-                onClick={() => setVista("estadisticas")}
-                className="text-ink-muted hover:text-ink transition"
-              >
-                ESTADÍSTICAS
-              </button>
-            </nav>
+            </button>
 
             <button
               onClick={() => setVista("simulacro-intro")}
@@ -587,7 +543,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* ACCESOS INFERIORES */}
             <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
               <button
                 onClick={() => setVista("estudio-selector")}
@@ -697,7 +652,7 @@ export default function App() {
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
             >
-              <ArrowLeft className="w-3.5 h-3.5" /> Inicio
+              <ArrowLeft className="w-3.5 h-3.5" /> Volver
             </button>
             <span className="text-xs font-bold tracking-widest uppercase text-gold inline-flex items-center gap-1.5">
               <Layers className="w-3.5 h-3.5" /> TEMARIO OS10 · ÁREAS Y UNIDADES
@@ -711,7 +666,6 @@ export default function App() {
           </header>
 
           <div className="relative z-10 p-6 md:p-8 flex flex-col gap-6">
-            {/* Filtro por Área */}
             <div className="flex flex-wrap items-center gap-2">
               <button
                 onClick={() => setAreaTemarioActiva("Todas")}
@@ -738,7 +692,6 @@ export default function App() {
               ))}
             </div>
 
-            {/* Bloques de Área */}
             <div className="flex flex-col gap-5">
               {bloquesTemarioVisibles.map((bloque) => (
                 <section
@@ -824,7 +777,7 @@ export default function App() {
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
             >
-              <ArrowLeft className="w-3.5 h-3.5" /> Inicio
+              <ArrowLeft className="w-3.5 h-3.5" /> Volver
             </button>
             <span className="text-xs font-bold tracking-widest uppercase text-err-text">
               REPASO DE ERRORES
@@ -952,7 +905,7 @@ export default function App() {
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
             >
-              <ArrowLeft className="w-3.5 h-3.5" /> Inicio
+              <ArrowLeft className="w-3.5 h-3.5" /> Volver
             </button>
             <span className="text-[11px] font-bold tracking-[0.16em] uppercase text-gold">
               MODO ESTUDIO GUIADO
@@ -1120,7 +1073,7 @@ export default function App() {
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
             >
-              <ArrowLeft className="w-3.5 h-3.5" /> Inicio
+              <ArrowLeft className="w-3.5 h-3.5" /> Volver
             </button>
             <span className="text-xs font-bold tracking-widest uppercase text-gold">
               ESTADÍSTICAS Y RENDIMIENTO
