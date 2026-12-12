@@ -12,58 +12,130 @@ import {
   ShieldCheck,
   ChevronRight,
   Flame,
+  BarChart3,
+  GraduationCap,
+  Eye,
+  Trash2,
+  CheckCircle2,
 } from "lucide-react";
 import preguntasData from "./data/preguntas.json";
 
 const TIEMPO_PREGUNTA = 8;
-const DURACION_SIMULACRO_SEG = 120 * 60; // 120 minutos
+const DURACION_SIMULACRO_SEG = 120 * 60;
 const PREGUNTAS_POR_SESION = 60;
-const MINIMO_APROBACION = 36; // 60% de 60
+const MINIMO_APROBACION = 36;
+const STORAGE_KEY_STATS = "os10_estadisticas_v1";
 
-const DOMINIO_TEMARIO_PROVISIONAL = [
-  { tema: "Seguridad privada", completadas: 8, total: 122 },
-  { tema: "Derecho penal", completadas: 3, total: 68 },
-  { tema: "Detención y procedimiento", completadas: 1, total: 39 },
-  { tema: "Constitución y DD.HH.", completadas: 2, total: 38 },
-  { tema: "Laboral y previsional", completadas: 4, total: 40 },
-  { tema: "Primeros auxilios", completadas: 1, total: 91 },
-  { tema: "Incendios y emergencias", completadas: 6, total: 41 },
-  { tema: "Vigilancia y comunicaciones", completadas: 7, total: 61 },
+const TEMAS_BASE = [
+  "Seguridad privada",
+  "Derecho penal",
+  "Detención y procedimiento",
+  "Constitución y DD.HH.",
+  "Laboral y previsional",
+  "Primeros auxilios",
+  "Incendios y emergencias",
+  "Vigilancia y comunicaciones",
 ];
 
+const estadoInicialStats = {
+  respondidas: 0,
+  correctas: 0,
+  rachaActual: 0,
+  mejorRacha: 0,
+  aciertosPorPregunta: {}, // { [id]: true }
+  erroresPorPregunta: {}, // { [id]: { ultimaRespuesta, vecesFallada } }
+  historialSimulacros: [
+    {
+      fecha: "11/12/2026 01:23",
+      porcentaje: 53,
+      correctas: 32,
+      total: 60,
+    },
+  ],
+};
+
 export default function App() {
-  // "menu" | "simulacro-intro" | "temario" | "quiz" | "resultado"
+  // "menu" | "simulacro-intro" | "estudio-selector" | "temario" | "estadisticas" | "repaso-panel" | "quiz" | "resultado"
   const [vista, setVista] = useState("menu");
-  const [modoQuiz, setModoQuiz] = useState("practica"); // "practica" | "simulacro" | "repaso"
+  // "estudio" | "practica" | "simulacro" | "repaso"
+  const [modoQuiz, setModoQuiz] = useState("estudio");
   const [areaFiltro, setAreaFiltro] = useState("Todas");
 
-  const [ultimoSimulacro, setUltimoSimulacro] = useState({
-    fecha: "11/12/2026 01:23",
-    porcentaje: 53,
-    correctas: 32,
-    total: 60,
+  const [stats, setStats] = useState(() => {
+    try {
+      const guardado = localStorage.getItem(STORAGE_KEY_STATS);
+      if (!guardado) return estadoInicialStats;
+      const parsed = JSON.parse(guardado);
+      return {
+        ...estadoInicialStats,
+        ...parsed,
+        aciertosPorPregunta: parsed.aciertosPorPregunta || {},
+        erroresPorPregunta: parsed.erroresPorPregunta || {},
+        historialSimulacros: parsed.historialSimulacros || [],
+      };
+    } catch {
+      return estadoInicialStats;
+    }
   });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_KEY_STATS, JSON.stringify(stats));
+    } catch {
+      // Ignorar si localStorage no está disponible
+    }
+  }, [stats]);
+
+  const preguntasConError = preguntasData.filter(
+    (p) => Boolean(stats.erroresPorPregunta?.[p.id])
+  );
 
   const preguntasFiltradas = preguntasData.filter((p) => {
+    if (modoQuiz === "repaso") {
+      return Boolean(stats.erroresPorPregunta?.[p.id]);
+    }
     if (areaFiltro === "Todas") return true;
-    return p.area === areaFiltro || p.materia === areaFiltro;
+    return (
+      p.area === areaFiltro ||
+      p.tematica === areaFiltro ||
+      p.materia === areaFiltro
+    );
   });
 
-  const listaActiva = preguntasFiltradas.length > 0 ? preguntasFiltradas : preguntasData;
+  const listaActiva =
+    modoQuiz === "repaso"
+      ? preguntasFiltradas
+      : preguntasFiltradas.length > 0
+      ? preguntasFiltradas
+      : preguntasData;
 
   const [indice, setIndice] = useState(0);
   const [segundos, setSegundos] = useState(TIEMPO_PREGUNTA);
-  const [tiempoTotalRestante, setTiempoTotalRestante] = useState(DURACION_SIMULACRO_SEG);
+  const [tiempoTotalRestante, setTiempoTotalRestante] = useState(
+    DURACION_SIMULACRO_SEG
+  );
   const [seleccion, setSeleccion] = useState(null);
   const [revelado, setRevelado] = useState(false);
   const [respuestasRegistradas, setRespuestasRegistradas] = useState([]);
 
-  const pregunta = listaActiva[indice % listaActiva.length];
-  const progreso = Math.round((((indice % listaActiva.length) + 1) / listaActiva.length) * 100);
+  const pregunta =
+    listaActiva.length > 0 ? listaActiva[indice % listaActiva.length] : null;
+  const progreso =
+    listaActiva.length > 0
+      ? Math.round((((indice % listaActiva.length) + 1) / listaActiva.length) * 100)
+      : 0;
 
-  // Temporizador por pregunta en práctica/repaso
+  // Temporizador por pregunta solo en modo "practica" o "repaso"
   useEffect(() => {
-    if (vista !== "quiz" || modoQuiz === "simulacro" || revelado) return;
+    if (
+      vista !== "quiz" ||
+      modoQuiz === "simulacro" ||
+      modoQuiz === "estudio" ||
+      revelado ||
+      !pregunta
+    ) {
+      return;
+    }
     if (segundos <= 0) {
       setRevelado(true);
       return;
@@ -72,7 +144,7 @@ export default function App() {
       setSegundos((prev) => prev - 1);
     }, 1000);
     return () => clearInterval(timer);
-  }, [vista, modoQuiz, segundos, revelado]);
+  }, [vista, modoQuiz, segundos, revelado, pregunta]);
 
   // Cronómetro global de 120 minutos en simulacro
   useEffect(() => {
@@ -87,8 +159,35 @@ export default function App() {
     return () => clearInterval(timer);
   }, [vista, modoQuiz, tiempoTotalRestante, respuestasRegistradas]);
 
-  const abrirSimulacroIntro = () => {
-    setVista("simulacro-intro");
+  const registrarRespuestaEnStats = (preguntaObj, respuestaDada, esCorrecta) => {
+    setStats((prev) => {
+      const nuevaRacha = esCorrecta ? prev.rachaActual + 1 : 0;
+      const nuevosAciertos = { ...prev.aciertosPorPregunta };
+      const nuevosErrores = { ...prev.erroresPorPregunta };
+
+      if (preguntaObj?.id != null) {
+        if (esCorrecta) {
+          nuevosAciertos[preguntaObj.id] = true;
+          delete nuevosErrores[preguntaObj.id];
+        } else {
+          const previoError = nuevosErrores[preguntaObj.id];
+          nuevosErrores[preguntaObj.id] = {
+            ultimaRespuesta: respuestaDada,
+            vecesFallada: (previoError?.vecesFallada || 0) + 1,
+          };
+        }
+      }
+
+      return {
+        ...prev,
+        respondidas: prev.respondidas + 1,
+        correctas: prev.correctas + (esCorrecta ? 1 : 0),
+        rachaActual: nuevaRacha,
+        mejorRacha: Math.max(prev.mejorRacha, nuevaRacha),
+        aciertosPorPregunta: nuevosAciertos,
+        erroresPorPregunta: nuevosErrores,
+      };
+    });
   };
 
   const comenzarSimulacroReal = () => {
@@ -102,9 +201,9 @@ export default function App() {
     setVista("quiz");
   };
 
-  const iniciarQuiz = (pagina = "practica", area = "Todas") => {
-    setModoQuiz(pagina);
-    setAreaFiltro(area);
+  const iniciarQuiz = (modo = "estudio", filtro = "Todas") => {
+    setModoQuiz(modo);
+    setAreaFiltro(filtro);
     setIndice(0);
     setSegundos(TIEMPO_PREGUNTA);
     setSeleccion(null);
@@ -114,31 +213,42 @@ export default function App() {
   };
 
   const finalizarSimulacro = (registros) => {
-    const totalEval = Math.min(PREGUNTAS_POR_SESION, Math.max(1, registros.length || listaActiva.length));
+    const totalEval = Math.max(1, registros.length || listaActiva.length);
     const aciertos = registros.filter((r) => r.esCorrecta).length;
     const pct = Math.round((aciertos / totalEval) * 100);
     const ahora = new Date();
     const fechaFormateada = `${String(ahora.getDate()).padStart(2, "0")}/${String(
       ahora.getMonth() + 1
-    ).padStart(2, "0")}/${ahora.getFullYear()} ${String(ahora.getHours()).padStart(2, "0")}:${String(
-      ahora.getMinutes()
-    ).padStart(2, "0")}`;
+    ).padStart(2, "0")}/${ahora.getFullYear()} ${String(
+      ahora.getHours()
+    ).padStart(2, "0")}:${String(ahora.getMinutes()).padStart(2, "0")}`;
 
-    setUltimoSimulacro({
+    const nuevoResultado = {
       fecha: fechaFormateada,
       porcentaje: pct,
       correctas: aciertos,
       total: totalEval,
-    });
+    };
+
+    setStats((prev) => ({
+      ...prev,
+      historialSimulacros: [nuevoResultado, ...prev.historialSimulacros].slice(
+        0,
+        10
+      ),
+    }));
     setVista("resultado");
   };
 
   const responder = (valor) => {
+    if (!pregunta) return;
     if (modoQuiz === "simulacro") {
       if (seleccion !== null) return;
       const esCorrecta = valor === pregunta.respuestaCorrecta;
-      const nuevoRegistro = [
-        ...respuestasRegistradas,
+      registrarRespuestaEnStats(pregunta, valor, esCorrecta);
+      setSeleccion(valor);
+      setRespuestasRegistradas((prev) => [
+        ...prev,
         {
           id: pregunta.id ?? indice,
           enunciado: pregunta.enunciado,
@@ -147,14 +257,20 @@ export default function App() {
           esCorrecta,
           explicacion: pregunta.explicacion,
         },
-      ];
-      setSeleccion(valor);
-      setRespuestasRegistradas(nuevoRegistro);
+      ]);
       return;
     }
 
     if (revelado) return;
+    const esCorrecta = valor === pregunta.respuestaCorrecta;
+    registrarRespuestaEnStats(pregunta, valor, esCorrecta);
     setSeleccion(valor);
+    setRevelado(true);
+  };
+
+  const revelarDirectoEnEstudio = () => {
+    if (revelado) return;
+    setSeleccion(null);
     setRevelado(true);
   };
 
@@ -164,7 +280,16 @@ export default function App() {
     setRevelado(false);
   };
 
+  const anteriorPregunta = () => {
+    if (listaActiva.length === 0) return;
+    setIndice((prev) => (prev - 1 + listaActiva.length) % listaActiva.length);
+    setSegundos(TIEMPO_PREGUNTA);
+    setSeleccion(null);
+    setRevelado(false);
+  };
+
   const siguientePregunta = () => {
+    if (listaActiva.length === 0) return;
     if (modoQuiz === "simulacro" && indice + 1 >= listaActiva.length) {
       finalizarSimulacro(respuestasRegistradas);
       return;
@@ -173,6 +298,25 @@ export default function App() {
     setSegundos(TIEMPO_PREGUNTA);
     setSeleccion(null);
     setRevelado(false);
+  };
+
+  const limpiarErroresGuardados = () => {
+    setStats((prev) => ({
+      ...prev,
+      erroresPorPregunta: {},
+    }));
+  };
+
+  const reiniciarEstadisticas = () => {
+    setStats({
+      respondidas: 0,
+      correctas: 0,
+      rachaActual: 0,
+      mejorRacha: 0,
+      aciertosPorPregunta: {},
+      erroresPorPregunta: {},
+      historialSimulacros: [],
+    });
   };
 
   const obtenerEstadoBoton = (valorBoton) => {
@@ -186,10 +330,10 @@ export default function App() {
     if (!revelado) {
       return "bg-surface border-surfaceBorder text-ink hover:border-gold/60";
     }
-    if (valorBoton === pregunta.respuestaCorrecta) {
+    if (valorBoton === pregunta?.respuestaCorrecta) {
       return "bg-ok-bg border-ok-border text-ok-text shadow-[0_0_20px_rgba(34,110,93,0.35)]";
     }
-    if (seleccion === valorBoton || seleccion === null) {
+    if (seleccion === valorBoton || (seleccion === null && modoQuiz !== "estudio")) {
       return "bg-err-bg border-err-border text-err-text";
     }
     return "bg-surface/60 border-surfaceBorder text-ink-muted opacity-50";
@@ -201,9 +345,22 @@ export default function App() {
     return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
   };
 
+  const precisionGlobal =
+    stats.respondidas > 0
+      ? Math.round((stats.correctas / stats.respondidas) * 100)
+      : 0;
+
+  const ultimoSimulacro = stats.historialSimulacros[0] || {
+    fecha: "Sin simulacros aún",
+    porcentaje: 0,
+    correctas: 0,
+    total: 60,
+  };
+
   const radioAnillo = 42;
   const circunferencia = 2 * Math.PI * radioAnillo;
-  const offsetAnillo = circunferencia - (segundos / TIEMPO_PREGUNTA) * circunferencia;
+  const offsetAnillo =
+    circunferencia - (segundos / TIEMPO_PREGUNTA) * circunferencia;
 
   return (
     <div className="min-h-screen bg-[#05070C] flex flex-col items-center justify-center p-4">
@@ -222,7 +379,7 @@ export default function App() {
               </span>
             </div>
 
-            <nav className="flex flex-wrap items-center gap-2 md:gap-5 text-xs md:text-sm font-semibold">
+            <nav className="flex flex-wrap items-center gap-3 md:gap-5 text-xs md:text-sm font-semibold">
               <button
                 onClick={() => setVista("menu")}
                 className="text-gold underline underline-offset-4"
@@ -230,27 +387,38 @@ export default function App() {
                 INICIO
               </button>
               <button
-                onClick={abrirSimulacroIntro}
+                onClick={() => setVista("estudio-selector")}
+                className="text-ink-muted hover:text-ink transition"
+              >
+                ESTUDIO
+              </button>
+              <button
+                onClick={() => setVista("simulacro-intro")}
                 className="text-ink-muted hover:text-ink transition"
               >
                 SIMULACRO
               </button>
               <button
-                onClick={() => setVista("temario")}
-                className="text-ink-muted hover:text-ink transition"
+                onClick={() => setVista("repaso-panel")}
+                className="text-ink-muted hover:text-ink transition inline-flex items-center gap-1.5"
               >
-                TEMARIO
+                <span>ERRORES</span>
+                {preguntasConError.length > 0 && (
+                  <span className="px-1.5 py-0.2 rounded-full bg-err-bg text-err-text border border-err-border text-[10px] font-bold">
+                    {preguntasConError.length}
+                  </span>
+                )}
               </button>
               <button
-                onClick={() => iniciarQuiz("repaso", "Todas")}
+                onClick={() => setVista("estadisticas")}
                 className="text-ink-muted hover:text-ink transition"
               >
-                REPASO
+                ESTADÍSTICAS
               </button>
             </nav>
 
             <button
-              onClick={abrirSimulacroIntro}
+              onClick={() => setVista("simulacro-intro")}
               className="px-4 py-2 rounded-xl bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition"
             >
               Simulacro
@@ -268,21 +436,21 @@ export default function App() {
               </h1>
 
               <p className="text-xs md:text-sm text-ink-muted max-w-2xl">
-                Preguntas de práctica con temporizador, formato Verdadero / Falso y explicación normativa. Aprobación referencial: 60% (36/60).
+                Estudia sin presión en Modo Estudio, rinde un Simulacro cronometrado y repasa tus errores con explicación legal. Aprobación referencial: 60% (36/60).
               </p>
 
               <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
                 <button
-                  onClick={abrirSimulacroIntro}
+                  onClick={() => setVista("simulacro-intro")}
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold text-canvasDeep font-bold text-sm hover:bg-gold-bright transition"
                 >
                   <Play className="w-4 h-4 fill-current" /> Ir a Simulacro
                 </button>
                 <button
-                  onClick={() => iniciarQuiz("practica", "Todas")}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-canvas/80 border border-surfaceBorder text-ink font-semibold text-sm hover:border-gold/50 transition"
+                  onClick={() => setVista("estudio-selector")}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-canvas/85 border border-gold/40 text-gold font-semibold text-sm hover:bg-gold/10 transition"
                 >
-                  Práctica Rápida
+                  <GraduationCap className="w-4 h-4" /> Modo Estudio
                 </button>
               </div>
             </section>
@@ -293,7 +461,7 @@ export default function App() {
                   ¡Bienvenido al <span className="text-gold">Test de Práctica</span>!
                 </h2>
                 <p className="text-xs md:text-sm text-ink-muted mt-1">
-                  Practica cada afirmación con explicación legal y explora el temario por bloques.
+                  Practica cada afirmación, refuerza tus fallos en Repaso de Errores y sigue tus estadísticas.
                 </p>
               </div>
 
@@ -318,9 +486,28 @@ export default function App() {
               </div>
             </section>
 
-            <section className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {/* 4 ACCESOS INFERIORES */}
+            <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <button
-                onClick={abrirSimulacroIntro}
+                onClick={() => setVista("estudio-selector")}
+                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
+              >
+                <div className="flex items-center gap-3">
+                  <span className="p-2.5 rounded-xl bg-gold/15 text-gold">
+                    <GraduationCap className="w-5 h-5" />
+                  </span>
+                  <div>
+                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
+                      Modo Estudio
+                    </h3>
+                    <p className="text-xs text-ink-muted">Sin reloj · Con explicación</p>
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
+              </button>
+
+              <button
+                onClick={() => setVista("simulacro-intro")}
                 className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
               >
                 <div className="flex items-center gap-3">
@@ -331,14 +518,14 @@ export default function App() {
                     <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
                       Simulacro
                     </h3>
-                    <p className="text-xs text-ink-muted">Examen con cronómetro y reglas</p>
+                    <p className="text-xs text-ink-muted">Examen con tiempo y nota</p>
                   </div>
                 </div>
-                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold" />
+                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
               </button>
 
               <button
-                onClick={() => iniciarQuiz("repaso", "Todas")}
+                onClick={() => setVista("repaso-panel")}
                 className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-err-border rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
               >
                 <div className="flex items-center gap-3">
@@ -349,40 +536,245 @@ export default function App() {
                     <h3 className="text-sm font-bold text-ink group-hover:text-err-text transition">
                       Repaso de Errores
                     </h3>
-                    <p className="text-xs text-ink-muted">Explicación y base legal</p>
+                    <p className="text-xs text-ink-muted">
+                      {preguntasConError.length}{" "}
+                      {preguntasConError.length === 1
+                        ? "pregunta por reforzar"
+                        : "preguntas por reforzar"}
+                    </p>
                   </div>
                 </div>
-                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-err-text" />
+                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-err-text shrink-0" />
               </button>
 
               <button
-                onClick={() => setVista("temario")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-ok-border rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
+                onClick={() => setVista("estadisticas")}
+                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
               >
                 <div className="flex items-center gap-3">
-                  <span className="p-2.5 rounded-xl bg-ok-bg text-ok-text">
-                    <BookOpen className="w-5 h-5" />
+                  <span className="p-2.5 rounded-xl bg-surfaceBorder text-gold">
+                    <BarChart3 className="w-5 h-5" />
                   </span>
                   <div>
-                    <h3 className="text-sm font-bold text-ink group-hover:text-ok-text transition">
-                      Temario y Dominio
+                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
+                      Estadísticas
                     </h3>
-                    <p className="text-xs text-ink-muted">Avance provisional por tema</p>
+                    <p className="text-xs text-ink-muted">Aciertos, racha y avance</p>
                   </div>
                 </div>
-                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-ok-text" />
+                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
               </button>
             </section>
           </div>
         </div>
       )}
 
-      {/* PANTALLA DE SIMULACRO (SEGUNDA IMAGEN) */}
+      {/* APARTADO DE REPASO DE ERRORES */}
+      {vista === "repaso-panel" && (
+        <div className="relative w-full max-w-[920px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
+          <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
+
+          <header className="relative z-10 flex items-center justify-between px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+            <button
+              onClick={() => setVista("menu")}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" /> Inicio
+            </button>
+            <span className="text-xs font-bold tracking-widest uppercase text-err-text">
+              REPASO DE ERRORES
+            </span>
+            {preguntasConError.length > 0 ? (
+              <button
+                onClick={limpiarErroresGuardados}
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-surfaceBorder text-ink-muted hover:text-err-text hover:border-err-border text-xs transition"
+              >
+                <Trash2 className="w-3.5 h-3.5" /> Vaciar lista
+              </button>
+            ) : (
+              <span className="text-xs text-ink-muted">0 pendientes</span>
+            )}
+          </header>
+
+          <div className="relative z-10 p-6 md:p-8 flex flex-col gap-6">
+            <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h1 className="text-xl md:text-2xl font-extrabold text-ink">
+                  Preguntas por <span className="text-err-text">reforzar</span>
+                </h1>
+                <p className="text-xs md:text-sm text-ink-muted mt-1">
+                  Aquí se reúnen las preguntas donde fallaste. Al responderlas correctamente, salen de la lista.
+                </p>
+              </div>
+              {preguntasConError.length > 0 && (
+                <button
+                  onClick={() => iniciarQuiz("repaso", "Todas")}
+                  className="shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gold text-canvasDeep font-bold text-sm hover:bg-gold-bright transition"
+                >
+                  <Play className="w-4 h-4 fill-current" /> Practicar errores ({preguntasConError.length})
+                </button>
+              )}
+            </section>
+
+            {preguntasConError.length === 0 ? (
+              <div className="bg-surface/85 border border-ok-border/50 rounded-2xl p-8 text-center flex flex-col items-center gap-3">
+                <CheckCircle2 className="w-10 h-10 text-ok-text" />
+                <h2 className="text-lg font-extrabold text-ink">
+                  ¡No tienes errores pendientes!
+                </h2>
+                <p className="text-xs md:text-sm text-ink-muted max-w-md">
+                  Responde preguntas en Modo Estudio o Simulacro; si fallas alguna, aparecerá aquí para repasarla con su fundamento legal.
+                </p>
+                <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                  <button
+                    onClick={() => setVista("estudio-selector")}
+                    className="px-4 py-2 rounded-xl bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition"
+                  >
+                    Ir a Modo Estudio
+                  </button>
+                  <button
+                    onClick={() => setVista("simulacro-intro")}
+                    className="px-4 py-2 rounded-xl bg-canvas border border-surfaceBorder text-ink font-semibold text-xs hover:border-gold/50 transition"
+                  >
+                    Hacer Simulacro
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <div className="flex flex-col gap-3">
+                {preguntasConError.map((item) => {
+                  const detalleError = stats.erroresPorPregunta[item.id];
+                  return (
+                    <div
+                      key={item.id}
+                      className="bg-err-panel/90 border border-err-border/80 rounded-2xl p-5 flex flex-col gap-2.5"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <span className="font-bold text-gold uppercase tracking-wider">
+                          {item.tematica || item.materia}
+                          {item.unidad ? ` · ${item.unidad}` : ""}
+                        </span>
+                        <span className="px-2.5 py-0.5 rounded-full bg-err-bg text-err-text border border-err-border font-bold">
+                          Fallada {detalleError?.vecesFallada || 1}{" "}
+                          {(detalleError?.vecesFallada || 1) === 1
+                            ? "vez"
+                            : "veces"}
+                        </span>
+                      </div>
+
+                      <p className="text-base font-bold text-ink leading-snug">
+                        {item.enunciado}
+                      </p>
+
+                      <div className="flex flex-wrap items-center gap-4 text-xs">
+                        <span className="text-err-text">
+                          Tu última respuesta:{" "}
+                          <strong>
+                            {detalleError?.ultimaRespuesta === true
+                              ? "VERDADERO"
+                              : detalleError?.ultimaRespuesta === false
+                              ? "FALSO"
+                              : "SIN RESPUESTA"}
+                          </strong>
+                        </span>
+                        <span className="text-ok-text">
+                          Respuesta correcta:{" "}
+                          <strong>
+                            {item.respuestaCorrecta ? "VERDADERO" : "FALSO"}
+                          </strong>
+                        </span>
+                      </div>
+
+                      <p className="text-xs md:text-sm text-ink/90 leading-relaxed pt-1 border-t border-err-border/40">
+                        {item.explicacion}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* SELECTOR DE MODO ESTUDIO */}
+      {vista === "estudio-selector" && (
+        <div className="relative w-full max-w-[780px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-6 md:p-8 shadow-2xl flex flex-col gap-6">
+          <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
+
+          <header className="relative z-10 flex items-center justify-between">
+            <button
+              onClick={() => setVista("menu")}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" /> Inicio
+            </button>
+            <span className="text-[11px] font-bold tracking-[0.16em] uppercase text-gold">
+              MODO ESTUDIO GUIADO
+            </span>
+          </header>
+
+          <section className="relative z-10 flex flex-col gap-2">
+            <h1 className="text-2xl md:text-3xl font-extrabold text-ink">
+              Estudia a tu ritmo, <span className="text-gold">sin límite de tiempo</span>
+            </h1>
+            <p className="text-sm text-ink-muted leading-relaxed">
+              Ideal para aprender cada artículo y fundamento legal: puedes responder sin cronómetro, revelar la respuesta cuando quieras y navegar hacia adelante o atrás.
+            </p>
+          </section>
+
+          <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button
+              onClick={() => iniciarQuiz("estudio", "Todas")}
+              className="sm:col-span-2 text-left bg-gold/15 hover:bg-gold/20 border border-gold/50 rounded-2xl p-5 flex items-center justify-between gap-4 transition group"
+            >
+              <div>
+                <div className="text-xs font-bold uppercase tracking-wider text-gold">
+                  BANCO COMPLETO ({preguntasData.length} PREGUNTAS)
+                </div>
+                <div className="text-lg font-extrabold text-ink mt-0.5">
+                  Estudiar todas las preguntas disponibles
+                </div>
+                <div className="text-xs text-ink-muted mt-1">
+                  Incluye unidad normativa, explicación detallada y botón para revelar solución.
+                </div>
+              </div>
+              <ArrowRight className="w-5 h-5 text-gold shrink-0 group-hover:translate-x-1 transition-transform" />
+            </button>
+
+            {Array.from(
+              new Set(preguntasData.map((p) => p.tematica || p.materia))
+            ).map((tema) => {
+              const totalTema = preguntasData.filter(
+                (p) => (p.tematica || p.materia) === tema
+              ).length;
+              return (
+                <button
+                  key={tema}
+                  onClick={() => iniciarQuiz("estudio", tema)}
+                  className="text-left bg-surface/90 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-3 transition group"
+                >
+                  <div>
+                    <div className="text-sm font-bold text-ink group-hover:text-gold transition">
+                      {tema}
+                    </div>
+                    <div className="text-xs text-ink-muted mt-0.5">
+                      {totalTema} {totalTema === 1 ? "pregunta" : "preguntas"} cargadas
+                    </div>
+                  </div>
+                  <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold" />
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* PANTALLA DE SIMULACRO */}
       {vista === "simulacro-intro" && (
         <div className="relative w-full max-w-[540px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-6 md:p-8 shadow-2xl flex flex-col justify-between gap-6">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
-          {/* Barra superior */}
           <header className="relative z-10 flex items-center gap-4">
             <button
               onClick={() => setVista("menu")}
@@ -394,7 +786,6 @@ export default function App() {
             <h1 className="text-lg md:text-xl font-bold text-ink">Simulacro</h1>
           </header>
 
-          {/* Encabezado y descripción */}
           <section className="relative z-10 flex flex-col gap-2.5">
             <span className="text-[11px] font-bold tracking-[0.16em] uppercase text-gold">
               SIMULACRO DE EXAMEN
@@ -407,7 +798,6 @@ export default function App() {
             </p>
           </section>
 
-          {/* Tarjeta de reglas con checkmarks dorados */}
           <section className="relative z-10 bg-surface/90 border border-surfaceBorder rounded-2xl p-5 md:p-6 flex flex-col gap-4">
             <div className="flex items-center gap-3.5">
               <span className="w-6 h-6 rounded-full border border-gold/70 text-gold flex items-center justify-center shrink-0">
@@ -446,7 +836,6 @@ export default function App() {
             </div>
           </section>
 
-          {/* Tarjeta último simulacro */}
           <section className="relative z-10 overflow-hidden bg-surface/90 border border-surfaceBorder rounded-2xl px-5 py-4 flex items-center justify-between gap-4">
             <span className="absolute inset-y-0 left-0 w-1 bg-gold rounded-l-2xl" />
             <div className="pl-2">
@@ -466,7 +855,6 @@ export default function App() {
             </div>
           </section>
 
-          {/* Botón principal inferior */}
           <button
             onClick={comenzarSimulacroReal}
             className="relative z-10 w-full h-14 rounded-2xl bg-gold hover:bg-gold-bright text-canvasDeep font-bold text-base md:text-lg flex items-center justify-center gap-2 transition shadow-[0_0_24px_rgba(197,160,89,0.22)]"
@@ -477,8 +865,8 @@ export default function App() {
         </div>
       )}
 
-      {/* VISTA TEMARIO (CONTENIDO PROVISIONAL) */}
-      {vista === "temario" && (
+      {/* APARTADO DE ESTADÍSTICAS */}
+      {vista === "estadisticas" && (
         <div className="relative w-full max-w-[920px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
 
@@ -489,61 +877,101 @@ export default function App() {
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Inicio
             </button>
-            <span className="text-xs font-bold tracking-widest uppercase text-ink-muted">
-              TEMARIO · DOMINIO PROVISIONAL
+            <span className="text-xs font-bold tracking-widest uppercase text-gold">
+              ESTADÍSTICAS Y RENDIMIENTO
             </span>
             <button
-              onClick={abrirSimulacroIntro}
-              className="px-3.5 py-1.5 rounded-lg bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition"
+              onClick={reiniciarEstadisticas}
+              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-surfaceBorder text-ink-muted hover:text-err-text hover:border-err-border text-xs transition"
+              title="Reiniciar estadísticas locales"
             >
-              Simulacro
+              <Trash2 className="w-3.5 h-3.5" /> Limpiar
             </button>
           </header>
 
           <div className="relative z-10 p-6 md:p-8 flex flex-col gap-6">
-            <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-5">
-              <div className="w-full h-2 bg-canvas rounded-full overflow-hidden mb-5">
-                <div className="h-full w-1/2 bg-gold rounded-full" />
+            <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-6">
+              <div className="flex items-center justify-between text-xs text-ink-muted mb-2">
+                <span>Precisión acumulada</span>
+                <span className="font-bold text-gold">{precisionGlobal}%</span>
               </div>
-              <div className="grid grid-cols-3 gap-4 text-center">
-                <div>
-                  <div className="text-2xl font-extrabold text-ink">1</div>
-                  <div className="text-xs text-ink-muted mt-0.5">Intentos</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-extrabold text-ink">32</div>
-                  <div className="text-xs text-ink-muted mt-0.5">Correctas</div>
-                </div>
-                <div className="flex flex-col items-center">
-                  <div className="text-2xl font-extrabold text-ink inline-flex items-center gap-1.5">
-                    <Flame className="w-5 h-5 text-gold fill-gold" /> 1
+              <div className="w-full h-2 bg-canvas rounded-full overflow-hidden mb-6">
+                <div
+                  className="h-full bg-gold rounded-full transition-all duration-500"
+                  style={{ width: `${precisionGlobal}%` }}
+                />
+              </div>
+
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+                <div className="bg-canvas/70 border border-surfaceBorder rounded-xl p-4">
+                  <div className="text-2xl font-extrabold text-ink tabular-nums">
+                    {stats.respondidas}
                   </div>
-                  <div className="text-xs text-ink-muted mt-0.5">Racha · récord 1</div>
+                  <div className="text-xs text-ink-muted mt-1">Respondidas</div>
+                </div>
+
+                <div className="bg-canvas/70 border border-surfaceBorder rounded-xl p-4">
+                  <div className="text-2xl font-extrabold text-ok-text tabular-nums">
+                    {stats.correctas}
+                  </div>
+                  <div className="text-xs text-ink-muted mt-1">Correctas</div>
+                </div>
+
+                <div className="bg-canvas/70 border border-surfaceBorder rounded-xl p-4">
+                  <div className="text-2xl font-extrabold text-ink inline-flex items-center justify-center gap-1.5 tabular-nums">
+                    <Flame className="w-5 h-5 text-gold fill-gold" />
+                    {stats.rachaActual}
+                  </div>
+                  <div className="text-xs text-ink-muted mt-1">
+                    Racha · récord {stats.mejorRacha}
+                  </div>
+                </div>
+
+                <div className="bg-canvas/70 border border-surfaceBorder rounded-xl p-4">
+                  <div className="text-2xl font-extrabold text-err-text tabular-nums">
+                    {preguntasConError.length}
+                  </div>
+                  <div className="text-xs text-ink-muted mt-1">Por repasar</div>
                 </div>
               </div>
             </section>
 
             <section className="flex flex-col gap-3">
-              <h2 className="text-lg font-extrabold text-ink">Dominio por tema</h2>
+              <div className="flex items-center justify-between">
+                <h2 className="text-lg font-extrabold text-ink">
+                  Dominio por tema (banco actual)
+                </h2>
+                <span className="text-xs text-ink-muted">
+                  Basado en preguntas dominadas
+                </span>
+              </div>
 
               <div className="bg-surface/90 border border-surfaceBorder rounded-2xl divide-y divide-surfaceBorder/70 px-5">
-                {DOMINIO_TEMARIO_PROVISIONAL.map((item) => {
-                  const pct = Math.max(
-                    4,
-                    Math.min(100, Math.round((item.completadas / item.total) * 100))
+                {TEMAS_BASE.map((tema) => {
+                  const delTema = preguntasData.filter(
+                    (p) => (p.tematica || p.materia) === tema
                   );
+                  const dominadas = delTema.filter(
+                    (p) => stats.aciertosPorPregunta[p.id]
+                  ).length;
+                  const totalTema = delTema.length;
+                  const pct =
+                    totalTema > 0
+                      ? Math.round((dominadas / totalTema) * 100)
+                      : 0;
+
                   return (
                     <button
-                      key={item.tema}
-                      onClick={() => iniciarQuiz("practica", item.tema)}
-                      className="w-full py-4 text-left hover:bg-canvas/40 transition flex flex-col gap-2.5 group"
+                      key={tema}
+                      onClick={() => iniciarQuiz("estudio", tema)}
+                      className="w-full py-4 text-left hover:bg-canvas/40 transition flex flex-col gap-2 group"
                     >
                       <div className="flex items-center justify-between gap-4">
-                        <span className="text-sm md:text-base font-bold text-ink group-hover:text-gold transition">
-                          {item.tema}
+                        <span className="text-sm font-bold text-ink group-hover:text-gold transition">
+                          {tema}
                         </span>
-                        <span className="text-sm font-bold text-ink tabular-nums">
-                          {item.completadas}/{item.total}
+                        <span className="text-xs font-bold text-ink tabular-nums">
+                          {dominadas}/{totalTema} ({pct}%)
                         </span>
                       </div>
                       <div className="w-full h-1.5 bg-canvas rounded-full overflow-hidden">
@@ -557,12 +985,48 @@ export default function App() {
                 })}
               </div>
             </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-extrabold text-ink">
+                Historial de simulacros
+              </h2>
+              {stats.historialSimulacros.length === 0 ? (
+                <div className="bg-surface/80 border border-surfaceBorder rounded-2xl p-5 text-xs text-ink-muted text-center">
+                  Aún no has finalizado simulacros. Completa uno para ver tu historial aquí.
+                </div>
+              ) : (
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+                  {stats.historialSimulacros.map((sim, idx) => (
+                    <div
+                      key={`${sim.fecha}-${idx}`}
+                      className="bg-surface/90 border border-surfaceBorder rounded-xl p-4 flex items-center justify-between"
+                    >
+                      <div>
+                        <div className="text-xs font-bold text-ink">
+                          Intento #{stats.historialSimulacros.length - idx}
+                        </div>
+                        <div className="text-[11px] text-ink-muted mt-0.5">
+                          {sim.fecha} · {sim.correctas}/{sim.total}
+                        </div>
+                      </div>
+                      <span
+                        className={`text-lg font-extrabold tabular-nums ${
+                          sim.porcentaje >= 60 ? "text-ok-text" : "text-err-text"
+                        }`}
+                      >
+                        {sim.porcentaje}%
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </section>
           </div>
         </div>
       )}
 
-      {/* PANTALLA DE QUIZ / SIMULACRO / REPASO */}
-      {vista === "quiz" && (
+      {/* PANTALLA DE QUIZ / ESTUDIO / SIMULACRO / REPASO */}
+      {vista === "quiz" && pregunta && (
         <div className="relative w-full max-w-[820px] min-h-[620px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-2xl px-6 md:px-8 py-8 shadow-2xl flex flex-col justify-between">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
@@ -570,15 +1034,39 @@ export default function App() {
             <div className="flex flex-wrap items-center justify-between gap-2 text-sm mb-3">
               <div className="flex items-center gap-2.5">
                 <button
-                  onClick={() => setVista(modoQuiz === "simulacro" ? "simulacro-intro" : "menu")}
+                  onClick={() =>
+                    setVista(
+                      modoQuiz === "simulacro"
+                        ? "simulacro-intro"
+                        : modoQuiz === "estudio"
+                        ? "estudio-selector"
+                        : modoQuiz === "repaso"
+                        ? "repaso-panel"
+                        : "menu"
+                    )
+                  }
                   className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-surface border border-gold/40 text-gold text-xs font-bold hover:bg-gold/10 transition"
                 >
                   <ArrowLeft className="w-3.5 h-3.5" />{" "}
-                  {modoQuiz === "simulacro" ? "Simulacro" : "Inicio"}
+                  {modoQuiz === "simulacro"
+                    ? "Simulacro"
+                    : modoQuiz === "estudio"
+                    ? "Temas"
+                    : modoQuiz === "repaso"
+                    ? "Errores"
+                    : "Inicio"}
                 </button>
-                <span className="font-extrabold tracking-wider text-ink text-xs">OS10</span>
+                <span className="font-extrabold tracking-wider text-ink text-xs">
+                  OS10
+                </span>
                 <span className="text-ink-muted">|</span>
-                <span className="font-medium text-ink capitalize">{modoQuiz}</span>
+                <span className="font-medium text-gold capitalize">
+                  {modoQuiz === "estudio"
+                    ? "Modo Estudio"
+                    : modoQuiz === "repaso"
+                    ? "Repaso de Errores"
+                    : modoQuiz}
+                </span>
               </div>
 
               <div className="flex items-center gap-2">
@@ -592,6 +1080,29 @@ export default function App() {
                       className="px-3 py-1 rounded-md bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition"
                     >
                       Finalizar
+                    </button>
+                  </>
+                ) : modoQuiz === "estudio" ? (
+                  <>
+                    <button
+                      onClick={anteriorPregunta}
+                      className="px-2.5 py-1 rounded-md bg-surface border border-surfaceBorder text-ink-muted hover:text-ink text-xs"
+                    >
+                      ← Anterior
+                    </button>
+                    {!revelado && (
+                      <button
+                        onClick={revelarDirectoEnEstudio}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-surface border border-gold/40 text-gold hover:bg-gold/10 text-xs font-semibold"
+                      >
+                        <Eye className="w-3.5 h-3.5" /> Ver respuesta
+                      </button>
+                    )}
+                    <button
+                      onClick={siguientePregunta}
+                      className="px-3 py-1 rounded-md bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition"
+                    >
+                      Siguiente →
                     </button>
                   </>
                 ) : (
@@ -633,9 +1144,16 @@ export default function App() {
                     {pregunta.area || "General"}
                   </span>
                 </div>
-                <span className="text-xs font-medium text-ink-muted bg-canvas px-3 py-1 rounded-full border border-surfaceBorder">
-                  {pregunta.tematica || pregunta.materia}
-                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  {pregunta.unidad && (
+                    <span className="text-[11px] font-medium text-gold bg-gold/10 px-2.5 py-1 rounded-full border border-gold/30">
+                      {pregunta.unidad}
+                    </span>
+                  )}
+                  <span className="text-xs font-medium text-ink-muted bg-canvas px-3 py-1 rounded-full border border-surfaceBorder">
+                    {pregunta.tematica || pregunta.materia}
+                  </span>
+                </div>
               </div>
 
               <p className="font-semibold text-ink leading-snug text-2xl md:text-[28px]">
@@ -678,7 +1196,7 @@ export default function App() {
                 </button>
               </div>
 
-              {modoQuiz !== "simulacro" && (
+              {modoQuiz !== "simulacro" && modoQuiz !== "estudio" && (
                 <div className="shrink-0 mx-1">
                   <TemporizadorCircular
                     segundos={segundos}
@@ -693,43 +1211,55 @@ export default function App() {
                   onClick={siguientePregunta}
                   className="shrink-0 h-16 px-6 rounded-xl bg-gold text-canvasDeep font-bold text-sm hover:bg-gold-bright transition flex items-center gap-2"
                 >
-                  <span>{indice + 1 >= listaActiva.length ? "Terminar" : "Siguiente"}</span>
+                  <span>
+                    {indice + 1 >= listaActiva.length ? "Terminar" : "Siguiente"}
+                  </span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               )}
             </div>
 
-            {/* En simulacro no se muestran respuestas hasta terminar */}
             {modoQuiz !== "simulacro" && (
               <div
                 className={`transition-all duration-500 ${
-                  revelado ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2 pointer-events-none"
+                  revelado
+                    ? "opacity-100 translate-y-0"
+                    : "opacity-0 translate-y-2 pointer-events-none"
                 }`}
               >
                 <div className="bg-err-panel border border-err-border rounded-2xl p-5">
                   <div className="flex items-center justify-between mb-2">
                     <span
                       className={`inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold ${
-                        seleccion === pregunta.respuestaCorrecta
+                        seleccion === null
+                          ? "bg-gold text-canvasDeep"
+                          : seleccion === pregunta.respuestaCorrecta
                           ? "bg-ok-text text-canvasDeep"
                           : "bg-err-text text-canvasDeep"
                       }`}
                     >
-                      {seleccion === pregunta.respuestaCorrecta ? (
+                      {seleccion === null ? (
+                        <>
+                          <BookOpen className="w-3.5 h-3.5" /> Explicación
+                        </>
+                      ) : seleccion === pregunta.respuestaCorrecta ? (
                         <>
                           <Check className="w-3.5 h-3.5" /> Correcto
                         </>
                       ) : (
                         <>
-                          <X className="w-3.5 h-3.5" />{" "}
-                          {seleccion === null ? "Tiempo agotado" : "Incorrecto"}
+                          <X className="w-3.5 h-3.5" /> Incorrecto
                         </>
                       )}
                     </span>
                     <span className="text-xs font-semibold tracking-wider text-ink-muted uppercase">
                       RESPUESTA:{" "}
                       <strong
-                        className={pregunta.respuestaCorrecta ? "text-ok-text" : "text-err-text"}
+                        className={
+                          pregunta.respuestaCorrecta
+                            ? "text-ok-text"
+                            : "text-err-text"
+                        }
                       >
                         {pregunta.respuestaCorrecta ? "VERDADERO" : "FALSO"}
                       </strong>
@@ -772,7 +1302,8 @@ export default function App() {
             </div>
             <div className="text-sm font-bold text-ink">
               {ultimoSimulacro.correctas} / {ultimoSimulacro.total} correctas ·{" "}
-              {ultimoSimulacro.correctas >= MINIMO_APROBACION || ultimoSimulacro.porcentaje >= 60
+              {ultimoSimulacro.correctas >= MINIMO_APROBACION ||
+              ultimoSimulacro.porcentaje >= 60
                 ? "Aprobado referencial (60%)"
                 : "Bajo el 60% referencial"}
             </div>
@@ -787,7 +1318,9 @@ export default function App() {
                   className="bg-surface/85 border border-surfaceBorder rounded-xl p-4 flex flex-col gap-1.5"
                 >
                   <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="font-bold text-ink-muted">Pregunta {idx + 1}</span>
+                    <span className="font-bold text-ink-muted">
+                      Pregunta {idx + 1}
+                    </span>
                     <span
                       className={`font-bold ${
                         item.esCorrecta ? "text-ok-text" : "text-err-text"
@@ -797,8 +1330,12 @@ export default function App() {
                       {item.respuestaCorrecta ? "VERDADERO" : "FALSO"}
                     </span>
                   </div>
-                  <p className="text-sm font-semibold text-ink">{item.enunciado}</p>
-                  <p className="text-xs text-ink-muted leading-relaxed">{item.explicacion}</p>
+                  <p className="text-sm font-semibold text-ink">
+                    {item.enunciado}
+                  </p>
+                  <p className="text-xs text-ink-muted leading-relaxed">
+                    {item.explicacion}
+                  </p>
                 </div>
               ))}
             </div>
@@ -812,10 +1349,10 @@ export default function App() {
               Repetir simulacro
             </button>
             <button
-              onClick={abrirSimulacroIntro}
-              className="flex-1 h-12 rounded-xl bg-surface border border-surfaceBorder text-ink font-semibold text-sm hover:border-gold/50 transition"
+              onClick={() => setVista("repaso-panel")}
+              className="flex-1 h-12 rounded-xl bg-surface border border-surfaceBorder text-ink font-semibold text-sm hover:border-err-border transition"
             >
-              Ver ficha del simulacro
+              Repasar errores ({preguntasConError.length})
             </button>
           </div>
         </div>
@@ -828,7 +1365,14 @@ function TemporizadorCircular({ segundos, offsetAnillo, circunferencia }) {
   return (
     <div className="relative w-24 h-24 flex items-center justify-center rounded-full bg-canvas shadow-[0_0_25px_rgba(197,160,89,0.18)]">
       <svg className="w-24 h-24 -rotate-90" viewBox="0 0 100 100">
-        <circle cx="50" cy="50" r="42" stroke="#1E293B" strokeWidth="6" fill="transparent" />
+        <circle
+          cx="50"
+          cy="50"
+          r="42"
+          stroke="#1E293B"
+          strokeWidth="6"
+          fill="transparent"
+        />
         <circle
           cx="50"
           cy="50"
