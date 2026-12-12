@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Roles institucionales y vigencia",
+    "materia": "Seguridad privada",
+    "enunciado": "Bajo la Ley N° 21.659, la Subsecretaría de Prevención del Delito autoriza y acredita, mientras que Carabineros de Chile fiscaliza.",
+    "respuestaCorrecta": true,
+    "explicacion": "En el esquema de la Ley N° 21.659, la Subsecretaría de Prevención del Delito actúa como órgano rector y autoriza/acredita, y Carabineros de Chile cumple funciones de fiscalización y evaluación."
+  },
+  {
+    "id": 2,
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificación",
+    "materia": "Seguridad privada",
+    "enunciado": "La certificación de guardia de seguridad regulada por la Ley N° 21.659 tiene una vigencia de 4 años.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Ley N° 21.659 establece una vigencia de 4 años para las certificaciones de seguridad privada (ampliada respecto del plazo anterior de 3 años)."
+  },
+  {
+    "id": 3,
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Elementos defensivos y armas",
+    "materia": "Seguridad privada",
+    "enunciado": "Un guardia de seguridad puede portar armas de fuego o armas no letales solo si el cliente o empleador se lo autoriza de palabra en el turno.",
+    "respuestaCorrecta": false,
+    "explicacion": "El uso de armamento (incluidas armas no letales) está restringido al marco legal y a vigilantes privados expresamente autorizados; un guardia de seguridad no puede portar armas por simple autorización verbal del cliente."
+  },
+  {
+    "id": 4,
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Legítima defensa",
+    "materia": "Derecho penal",
+    "enunciado": "La legítima defensa solamente se hace extensiva a la propia persona y no a terceros.",
+    "respuestaCorrecta": false,
+    "explicacion": "La legítima defensa se extiende también a la defensa de parientes y extraños (Art. 10 N° 4, 5 y 6 del Código Penal)."
+  },
+  {
+    "id": 5,
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia y sitio del suceso",
+    "materia": "Detención y procedimiento",
+    "enunciado": "Ante hechos que revistan caracteres de delito conocidos en el ejercicio de sus funciones, existe el deber de denunciar dentro de las 24 horas siguientes.",
+    "respuestaCorrecta": true,
+    "explicacion": "La normativa procesal penal (como los artículos 173 y 174 del Código Procesal Penal) contempla el plazo de 24 horas para efectuar la denuncia ante la autoridad correspondiente."
+  },
+  {
+    "id": 6,
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Resguardo del sitio del suceso",
+    "materia": "Detención y procedimiento",
+    "enunciado": "Si ocurre un delito en el recinto, el guardia debe limpiar o mover objetos de inmediato para reabrir el paso antes de que llegue la policía.",
+    "respuestaCorrecta": false,
+    "explicacion": "Alterar o intervenir el sitio del suceso antes de la llegada de la autoridad policial puede borrar evidencia; debe resguardarse conforme al Art. 83 del Código Procesal Penal."
+  },
+  {
+    "id": 7,
+    "area": "Legal y Normativa",
+    "tematica": "Constitución y DD.HH.",
+    "unidad": "Definiciones y enfoque de género (Ley 21.675)",
+    "materia": "Constitución y DD.HH.",
+    "enunciado": "Según el artículo 2 de la Ley N° 21.675, se entiende por niña a toda mujer hasta los 14 años y por adolescente a toda mujer mayor de 14 y menor de 18 años.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 2 de la Ley N° 21.675 define niña hasta los 14 años, adolescente mayor de 14 y menor de 18 años, y mujer adulta mayor de 18 años."
+  },
+  {
+    "id": 8,
+    "area": "Legal y Normativa",
+    "tematica": "Constitución y DD.HH.",
+    "unidad": "Principios y trato digno (Ley 21.675)",
+    "materia": "Constitución y DD.HH.",
+    "enunciado": "El principio de centralidad en las víctimas de la Ley N° 21.675 permite cuestionar o poner en duda el relato de una mujer por su forma de vestir o comportarse.",
+    "respuestaCorrecta": false,
+    "explicacion": "La Ley N° 21.675 exige trato digno, debida diligencia y evitar la victimización secundaria o estereotipos discriminatorios hacia las víctimas."
+  },
+  {
+    "id": 9,
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208)",
+    "materia": "Seguridad privada",
+    "enunciado": "Como regla general del artículo 17 del Reglamento de Eventos Masivos (Decreto N° 208), la solicitud ante la Delegación Presidencial Regional debe presentarse con al menos 60 días de antelación.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 17 del Decreto N° 208 establece un plazo mínimo de 60 días de anticipación para presentar la solicitud de autorización de un evento masivo."
+  },
+  {
+    "id": 10,
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Requisitos del personal",
+    "materia": "Seguridad privada",
+    "enunciado": "Para desempeñarse como personal de seguridad privada basta con ser menor de edad siempre que cuente con autorización de sus padres.",
+    "respuestaCorrecta": false,
+    "explicacion": "Entre los requisitos legales para desempeñarse en seguridad privada se exige ser mayor de edad, haber cursado enseñanza media o equivalente y aprobar la capacitación correspondiente."
+  }
+]
