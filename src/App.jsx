@@ -17,6 +17,7 @@ import {
   Eye,
   Trash2,
   CheckCircle2,
+  Layers,
 } from "lucide-react";
 import preguntasData from "./data/preguntas.json";
 
@@ -26,24 +27,112 @@ const PREGUNTAS_POR_SESION = 60;
 const MINIMO_APROBACION = 36;
 const STORAGE_KEY_STATS = "os10_estadisticas_v1";
 
-const TEMAS_BASE = [
-  "Seguridad privada",
-  "Derecho penal",
-  "Detención y procedimiento",
-  "Constitución y DD.HH.",
-  "Laboral y previsional",
-  "Primeros auxilios",
-  "Incendios y emergencias",
-  "Vigilancia y comunicaciones",
+const TEMARIO_POR_AREA = [
+  {
+    area: "Legal y Normativa",
+    resumen:
+      "Ley N° 21.659, Reglamento D.S. N° 209, roles de la Subsecretaría vs. Carabineros, procedimiento penal, DD.HH., privacidad y Ley N° 21.675.",
+    tematicas: [
+      {
+        nombre: "Seguridad privada",
+        unidades: [
+          "Roles institucionales, autorización/acreditación y fiscalización",
+          "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+          "Eventos masivos (Decreto N° 208) y resguardo normativo",
+        ],
+      },
+      {
+        nombre: "Derecho penal",
+        unidades: [
+          "Legítima defensa (propia, parientes y extraños)",
+          "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+        ],
+      },
+      {
+        nombre: "Detención y procedimiento",
+        unidades: [
+          "Deber de denuncia dentro de 24 horas y coordinación policial",
+          "Conservación y resguardo del sitio del suceso",
+        ],
+      },
+      {
+        nombre: "Constitución y DD.HH.",
+        unidades: [
+          "Definiciones, principios y trato digno (Ley N° 21.675)",
+          "No victimización secundaria y protección a personas vulnerables",
+        ],
+      },
+    ],
+  },
+  {
+    area: "Técnica y Operativa",
+    resumen:
+      "Control de accesos, rondas, resguardo de instalaciones, sistemas de alarmas/CCTV y protocolos de telecomunicaciones.",
+    tematicas: [
+      {
+        nombre: "Seguridad de instalaciones",
+        unidades: [
+          "Control de accesos, registros y rondas preventivas",
+          "Actuación preventiva y resguardo físico de recintos",
+        ],
+      },
+      {
+        nombre: "Vigilancia y comunicaciones",
+        unidades: [
+          "Operación de CCTV, alarmas y protocolos de comunicación",
+          "Confidencialidad y resguardo de registros e información",
+        ],
+      },
+    ],
+  },
+  {
+    area: "Prevención y Apoyo",
+    resumen:
+      "Prevención de riesgos laborales, control de emergencias e incendios, evacuación y primeros auxilios.",
+    tematicas: [
+      {
+        nombre: "Primeros auxilios",
+        unidades: [
+          "Evaluación inicial, seguridad de la escena y signos vitales",
+          "Contención básica física y emocional ante crisis",
+        ],
+      },
+      {
+        nombre: "Incendios y emergencias",
+        unidades: [
+          "Principios de prevención, extinción y planes de evacuación",
+          "Coordinación con equipos de emergencia",
+        ],
+      },
+    ],
+  },
+  {
+    area: "Operación Defensiva",
+    resumen:
+      "Criterios de proporcionalidad, autocontrol, distancia preventiva y uso regulado de elementos defensivos.",
+    tematicas: [
+      {
+        nombre: "Elementos defensivos y contención",
+        unidades: [
+          "Límites legales, proporcionalidad y resguardo de integridad",
+          "Prevención de excesos y cumplimiento del marco normativo",
+        ],
+      },
+    ],
+  },
 ];
+
+const TEMAS_BASE = TEMARIO_POR_AREA.flatMap((bloque) =>
+  bloque.tematicas.map((t) => t.nombre)
+);
 
 const estadoInicialStats = {
   respondidas: 0,
   correctas: 0,
   rachaActual: 0,
   mejorRacha: 0,
-  aciertosPorPregunta: {}, // { [id]: true }
-  erroresPorPregunta: {}, // { [id]: { ultimaRespuesta, vecesFallada } }
+  aciertosPorPregunta: {},
+  erroresPorPregunta: {},
   historialSimulacros: [
     {
       fecha: "11/12/2026 01:23",
@@ -60,6 +149,9 @@ export default function App() {
   // "estudio" | "practica" | "simulacro" | "repaso"
   const [modoQuiz, setModoQuiz] = useState("estudio");
   const [areaFiltro, setAreaFiltro] = useState("Todas");
+
+  // Filtros internos del apartado Temario
+  const [areaTemarioActiva, setAreaTemarioActiva] = useState("Todas");
 
   const [stats, setStats] = useState(() => {
     try {
@@ -125,7 +217,6 @@ export default function App() {
       ? Math.round((((indice % listaActiva.length) + 1) / listaActiva.length) * 100)
       : 0;
 
-  // Temporizador por pregunta solo en modo "practica" o "repaso"
   useEffect(() => {
     if (
       vista !== "quiz" ||
@@ -146,7 +237,6 @@ export default function App() {
     return () => clearInterval(timer);
   }, [vista, modoQuiz, segundos, revelado, pregunta]);
 
-  // Cronómetro global de 120 minutos en simulacro
   useEffect(() => {
     if (vista !== "quiz" || modoQuiz !== "simulacro") return;
     if (tiempoTotalRestante <= 0) {
@@ -357,6 +447,11 @@ export default function App() {
     total: 60,
   };
 
+  const bloquesTemarioVisibles =
+    areaTemarioActiva === "Todas"
+      ? TEMARIO_POR_AREA
+      : TEMARIO_POR_AREA.filter((b) => b.area === areaTemarioActiva);
+
   const radioAnillo = 42;
   const circunferencia = 2 * Math.PI * radioAnillo;
   const offsetAnillo =
@@ -399,6 +494,12 @@ export default function App() {
                 SIMULACRO
               </button>
               <button
+                onClick={() => setVista("temario")}
+                className="text-ink-muted hover:text-ink transition"
+              >
+                TEMARIO
+              </button>
+              <button
                 onClick={() => setVista("repaso-panel")}
                 className="text-ink-muted hover:text-ink transition inline-flex items-center gap-1.5"
               >
@@ -436,7 +537,7 @@ export default function App() {
               </h1>
 
               <p className="text-xs md:text-sm text-ink-muted max-w-2xl">
-                Estudia sin presión en Modo Estudio, rinde un Simulacro cronometrado y repasa tus errores con explicación legal. Aprobación referencial: 60% (36/60).
+                Estudia por temario o Modo Estudio, rinde un Simulacro cronometrado y repasa tus errores con explicación legal. Aprobación referencial: 60% (36/60).
               </p>
 
               <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
@@ -461,7 +562,7 @@ export default function App() {
                   ¡Bienvenido al <span className="text-gold">Test de Práctica</span>!
                 </h2>
                 <p className="text-xs md:text-sm text-ink-muted mt-1">
-                  Practica cada afirmación, refuerza tus fallos en Repaso de Errores y sigue tus estadísticas.
+                  Explora el temario por áreas, refuerza tus fallos en Repaso de Errores y mide tus estadísticas.
                 </p>
               </div>
 
@@ -486,11 +587,11 @@ export default function App() {
               </div>
             </section>
 
-            {/* 4 ACCESOS INFERIORES */}
-            <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {/* ACCESOS INFERIORES */}
+            <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
               <button
                 onClick={() => setVista("estudio-selector")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
                 <div className="flex items-center gap-3">
                   <span className="p-2.5 rounded-xl bg-gold/15 text-gold">
@@ -500,7 +601,7 @@ export default function App() {
                     <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
                       Modo Estudio
                     </h3>
-                    <p className="text-xs text-ink-muted">Sin reloj · Con explicación</p>
+                    <p className="text-[11px] text-ink-muted">Sin reloj</p>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
@@ -508,7 +609,7 @@ export default function App() {
 
               <button
                 onClick={() => setVista("simulacro-intro")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
                 <div className="flex items-center gap-3">
                   <span className="p-2.5 rounded-xl bg-gold/15 text-gold">
@@ -518,15 +619,33 @@ export default function App() {
                     <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
                       Simulacro
                     </h3>
-                    <p className="text-xs text-ink-muted">Examen con tiempo y nota</p>
+                    <p className="text-[11px] text-ink-muted">Con tiempo</p>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
               </button>
 
               <button
+                onClick={() => setVista("temario")}
+                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-ok-border rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
+              >
+                <div className="flex items-center gap-3">
+                  <span className="p-2.5 rounded-xl bg-ok-bg text-ok-text">
+                    <BookOpen className="w-5 h-5" />
+                  </span>
+                  <div>
+                    <h3 className="text-sm font-bold text-ink group-hover:text-ok-text transition">
+                      Temario
+                    </h3>
+                    <p className="text-[11px] text-ink-muted">Áreas y unidades</p>
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-ok-text shrink-0" />
+              </button>
+
+              <button
                 onClick={() => setVista("repaso-panel")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-err-border rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-err-border rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
                 <div className="flex items-center gap-3">
                   <span className="p-2.5 rounded-xl bg-err-bg text-err-text">
@@ -534,13 +653,10 @@ export default function App() {
                   </span>
                   <div>
                     <h3 className="text-sm font-bold text-ink group-hover:text-err-text transition">
-                      Repaso de Errores
+                      Errores
                     </h3>
-                    <p className="text-xs text-ink-muted">
-                      {preguntasConError.length}{" "}
-                      {preguntasConError.length === 1
-                        ? "pregunta por reforzar"
-                        : "preguntas por reforzar"}
+                    <p className="text-[11px] text-ink-muted">
+                      {preguntasConError.length} pendientes
                     </p>
                   </div>
                 </div>
@@ -549,7 +665,7 @@ export default function App() {
 
               <button
                 onClick={() => setVista("estadisticas")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-5 flex items-center justify-between gap-3 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
                 <div className="flex items-center gap-3">
                   <span className="p-2.5 rounded-xl bg-surfaceBorder text-gold">
@@ -559,12 +675,141 @@ export default function App() {
                     <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
                       Estadísticas
                     </h3>
-                    <p className="text-xs text-ink-muted">Aciertos, racha y avance</p>
+                    <p className="text-[11px] text-ink-muted">
+                      {precisionGlobal}% precisión
+                    </p>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
               </button>
             </section>
+          </div>
+        </div>
+      )}
+
+      {/* APARTADO DE TEMARIO POR ÁREA Y TEMÁTICA */}
+      {vista === "temario" && (
+        <div className="relative w-full max-w-[980px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
+          <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
+
+          <header className="relative z-10 flex items-center justify-between px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+            <button
+              onClick={() => setVista("menu")}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" /> Inicio
+            </button>
+            <span className="text-xs font-bold tracking-widest uppercase text-gold inline-flex items-center gap-1.5">
+              <Layers className="w-3.5 h-3.5" /> TEMARIO OS10 · ÁREAS Y UNIDADES
+            </span>
+            <button
+              onClick={() => iniciarQuiz("estudio", "Todas")}
+              className="px-3.5 py-1.5 rounded-lg bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition"
+            >
+              Estudiar todo
+            </button>
+          </header>
+
+          <div className="relative z-10 p-6 md:p-8 flex flex-col gap-6">
+            {/* Filtro por Área */}
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                onClick={() => setAreaTemarioActiva("Todas")}
+                className={`px-3.5 py-1.5 rounded-xl text-xs font-bold border transition ${
+                  areaTemarioActiva === "Todas"
+                    ? "bg-gold text-canvasDeep border-gold"
+                    : "bg-surface text-ink-muted border-surfaceBorder hover:text-ink"
+                }`}
+              >
+                Todas las áreas ({TEMARIO_POR_AREA.length})
+              </button>
+              {TEMARIO_POR_AREA.map((bloque) => (
+                <button
+                  key={bloque.area}
+                  onClick={() => setAreaTemarioActiva(bloque.area)}
+                  className={`px-3.5 py-1.5 rounded-xl text-xs font-bold border transition ${
+                    areaTemarioActiva === bloque.area
+                      ? "bg-gold text-canvasDeep border-gold"
+                      : "bg-surface text-ink-muted border-surfaceBorder hover:text-ink"
+                  }`}
+                >
+                  {bloque.area}
+                </button>
+              ))}
+            </div>
+
+            {/* Bloques de Área */}
+            <div className="flex flex-col gap-5">
+              {bloquesTemarioVisibles.map((bloque) => (
+                <section
+                  key={bloque.area}
+                  className="bg-surface/90 border border-surfaceBorder rounded-2xl p-5 md:p-6 flex flex-col gap-4"
+                >
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-surfaceBorder/70 pb-3.5">
+                    <div>
+                      <h2 className="text-lg md:text-xl font-extrabold text-ink">
+                        {bloque.area}
+                      </h2>
+                      <p className="text-xs text-ink-muted mt-0.5">
+                        {bloque.resumen}
+                      </p>
+                    </div>
+                    <button
+                      onClick={() => iniciarQuiz("estudio", bloque.area)}
+                      className="shrink-0 self-start sm:self-auto px-3.5 py-2 rounded-xl bg-canvas border border-gold/40 text-gold hover:bg-gold/10 text-xs font-bold transition"
+                    >
+                      Estudiar área →
+                    </button>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    {bloque.tematicas.map((tema) => {
+                      const preguntasTema = preguntasData.filter(
+                        (p) => (p.tematica || p.materia) === tema.nombre
+                      );
+                      const dominadasTema = preguntasTema.filter(
+                        (p) => stats.aciertosPorPregunta[p.id]
+                      ).length;
+
+                      return (
+                        <div
+                          key={tema.nombre}
+                          className="bg-canvas/80 border border-surfaceBorder/80 rounded-xl p-4 flex flex-col justify-between gap-3"
+                        >
+                          <div>
+                            <div className="flex items-center justify-between gap-2 mb-2">
+                              <h3 className="text-sm font-bold text-ink">
+                                {tema.nombre}
+                              </h3>
+                              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-surface border border-surfaceBorder text-gold tabular-nums">
+                                {preguntasTema.length} preg. · {dominadasTema} dom.
+                              </span>
+                            </div>
+
+                            <ul className="space-y-1.5 text-xs text-ink-muted">
+                              {tema.unidades.map((unidad) => (
+                                <li key={unidad} className="flex items-start gap-2">
+                                  <span className="w-1.5 h-1.5 rounded-full bg-gold mt-1.5 shrink-0" />
+                                  <span>{unidad}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+
+                          <button
+                            onClick={() => iniciarQuiz("estudio", tema.nombre)}
+                            className="w-full py-2 rounded-lg bg-surface hover:bg-gold/15 border border-surfaceBorder hover:border-gold/40 text-xs font-bold text-ink hover:text-gold transition flex items-center justify-center gap-1.5"
+                          >
+                            <GraduationCap className="w-3.5 h-3.5" />
+                            <span>Practicar en Modo Estudio</span>
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </section>
+              ))}
+            </div>
           </div>
         </div>
       )}
