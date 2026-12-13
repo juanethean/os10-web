@@ -9,7 +9,6 @@ import {
   Play,
   BookOpen,
   AlertCircle,
-  ShieldCheck,
   ChevronRight,
   Flame,
   BarChart3,
@@ -460,15 +459,17 @@ export default function App() {
         <div className="relative w-full max-w-[1060px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-44 bg-dot-pattern pointer-events-none opacity-80" />
 
-          {/* HEADER LIMPIO: SOLO MARCA Y BOTÓN SIMULACRO */}
+          {/* HEADER LIMPIO: SOLO LOGO Y BOTÓN SIMULACRO */}
           <header className="relative z-10 flex items-center justify-between gap-4 px-6 md:px-9 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
               className="flex items-center gap-2.5 text-left"
             >
-              <div className="w-8 h-8 rounded-lg bg-gold/15 border border-gold/40 flex items-center justify-center text-gold">
-                <ShieldCheck className="w-4 h-4" />
-              </div>
+              <img
+                src="/logo-os10.png"
+                alt="Logo OS10"
+                className="w-9 h-9 rounded-xl object-cover border border-gold/40 shrink-0"
+              />
               <span className="text-base md:text-lg font-extrabold tracking-tight text-ink">
                 OS10<span className="text-gold">.cl</span>
               </span>
