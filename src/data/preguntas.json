@@ -3000,14 +3000,4 @@
     "explicacion": "Los artículos 53 y 56 de la Ley N° 21.659 y el artículo 93 del Decreto N° 209 fijan el marco de elementos defensivos autorizados y prohíben tajantemente armas de fuego o cortopunzantes a todo guardia de seguridad."
   }
 ]
-```[cite: 1, 96, 178]
-
----
-
-### Resumen final de tu banco de 300 preguntas
-* **Lotes 1 y 2 (IDs 1–120):** 120 preguntas de *Legal y Normativa* (*Seguridad privada*, *Derecho penal*, *Detención y procedimiento*, y *Constitución y DD.HH.*).
-* **Lote 3 (IDs 121–195):** 75 preguntas de *Técnica y Operativa* (*Seguridad de instalaciones* y *Vigilancia y comunicaciones*).
-* **Lote 4 (IDs 196–270):** 75 preguntas de *Prevención y Apoyo* (*Primeros auxilios* e *Incendios y emergencias*).
-* **Lote 5 (IDs 271–300):** 30 preguntas de *Operación Defensiva* (*Elementos defensivos y contención*)[cite: 1, 96, 178].
-
-Ahora que ya tienes las **300 preguntas** listas para unir en `src/data/preguntas.json`, ¿quieres que revisemos cómo validar el JSON en VS Code y hacer el `push` para publicarlo en Vercel, o prefieres ajustar algún detalle de tu app?
+ 
