@@ -600,6 +600,306 @@
     "explicacion": "El artículo 46 de la Ley N° 21.659 dispone que el cumplimiento de sus numerales es obligación del contrato de trabajo y que el incumplimiento de los numerales 4, 5 y 6 permite poner término a la relación laboral de acuerdo con el artículo 160 N° 7 del Código del Trabajo."
   },
   {
+    "id": 61,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Legítima defensa (propia, parientes y extraños)",
+    "enunciado": "La legítima defensa se restringe exclusivamente a proteger la propia persona y nunca puede invocarse en defensa de terceros.",
+    "respuestaCorrecta": false,
+    "explicacion": "La legítima defensa no se limita a la propia persona, sino que también abarca la defensa de parientes y extraños bajo los requisitos legales (artículo 10 del Código Penal), criterio recogido en la formación de seguridad privada (Resolución Exenta N° 2.183)."
+  },
+  {
+    "id": 62,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Legítima defensa (propia, parientes y extraños)",
+    "enunciado": "En la formación de elementos defensivos y técnicas de reducción, la defensa legítima propia o de terceros exige actuar de forma proporcional al riesgo o peligro actual o inminente.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Resolución Exenta N° 2.183 orienta el uso de elementos defensivos y técnicas de reducción en casos de legítima defensa propia o de terceros bajo criterios de adecuación y proporcionalidad al peligro actual o inminente."
+  },
+  {
+    "id": 63,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Cometer un delito contra un guardia de seguridad, vigilante privado, portero, nochero o rondín con motivo de su cargo o en el ejercicio de sus funciones —portando uniforme, credencial visible u otro elemento que acredite su calidad— constituye una circunstancia agravante en el Código Penal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 118 de la Ley N° 21.659 incorpora el numeral 24 al artículo 12 del Código Penal, estableciendo esta circunstancia agravante."
+  },
+  {
+    "id": 64,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "La infracción del deber de reserva por parte de personal de una empresa de seguridad privada está sancionada con presidio menor en sus grados mínimo a medio y multa de seis a diez UTM, sin perjuicio de las excepciones legales.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 35 numeral 1 de la Ley N° 21.659 establece esa sanción cuando el deber de reserva es infringido por personal de la empresa, exceptuando la entrega de información en cumplimiento de la ley o por requerimiento de tribunales, Ministerio Público o autoridades competentes."
+  },
+  {
+    "id": 65,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "La Ley N° 21.675 incorporó expresamente el término 'género' dentro de la circunstancia agravante del artículo 12 numeral 21 del Código Penal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 numeral 1 letra a) de la Ley N° 21.675 intercala la expresión 'género' en el numeral 21 del artículo 12 del Código Penal."
+  },
+  {
+    "id": 66,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "El artículo 161-D incorporado al Código Penal por la Ley N° 21.675 sanciona a quien, sin autorización expresa, exhiba, envíe, difunda o publique registros de imágenes o sonidos íntimos o de connotación sexual.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 numeral 2 de la Ley N° 21.675 agrega el artículo 161-D al Código Penal, estableciendo sanciones penales y pecuniarias por exhibir o difundir/publicar sin autorización expresa dichos registros."
+  },
+  {
+    "id": 67,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "En los procesos judiciales por delitos constitutivos de violencia de género en los términos del artículo 29 de la Ley N° 21.675, el tribunal no puede aplicar la atenuante del N° 5 del artículo 11 del Código Penal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 43 de la Ley N° 21.675 dispone expresamente la improcedencia de la atenuante de responsabilidad contenida en el N° 5 del artículo 11 del Código Penal en dichos procesos."
+  },
+  {
+    "id": 68,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Proporcionar u ofrecer ilegalmente servicios de personas que porten o utilicen armas de fuego (fuera de empresas de transporte de valores autorizadas) está sancionado penalmente en la Ley N° 21.659.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 30 de la Ley N° 21.659 prohíbe proporcionar u ofrecer servicios armados fuera de los casos autorizados y establece pena privativa de libertad, multa e inhabilitación perpetua."
+  },
+  {
+    "id": 69,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Si un guardia de seguridad utiliza armas en el cumplimiento de su cometido, solo comete una infracción leve y no incurre en responsabilidad penal aunque cometa un delito.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 56 de la Ley N° 21.659 establece que usar armas siendo guardia, portero, nochero, rondín o conserje importa una infracción gravísima, sin perjuicio de las demás sanciones por los delitos que se cometan."
+  },
+  {
+    "id": 70,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "La Ley N° 21.675 agrega también como circunstancia agravante en el Código Penal cometer el delito en el marco de conductas activas de violencia gineco-obstétrica por trabajadores de salud en los supuestos indicados.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 numeral 1 letra b) de la Ley N° 21.675 incorpora el numeral 24ª al artículo 12 del Código Penal en los términos señalados."
+  },
+  {
+    "id": 71,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "Quienes ejercen actividades de seguridad privada y las entidades obligadas deben denunciar todo hecho que revista caracteres de delito dentro de las 24 horas siguientes al momento en que tomen conocimiento de él.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 4 numeral 4 de la Ley N° 21.659 y el artículo 3 numeral 4 del Decreto N° 209 establecen el deber de denunciar dentro de las 24 horas siguientes en los términos de los artículos 173 y siguientes del Código Procesal Penal."
+  },
+  {
+    "id": 72,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "El plazo legal para denunciar un delito del cual se toma conocimiento en el ejercicio de funciones de seguridad privada es de 72 horas.",
+    "respuestaCorrecta": false,
+    "explicacion": "Tanto el artículo 4 numeral 4 de la Ley N° 21.659 como el artículo 3 numeral 4 del Decreto N° 209 fijan el plazo en veinticuatro horas siguientes al momento en que se toma conocimiento del hecho."
+  },
+  {
+    "id": 73,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "El artículo 117 de la Ley N° 21.659 incorpora en el artículo 175 del Código Procesal Penal a jefes de seguridad o jefes de establecimientos de entidades obligadas, representantes legales de empresas de seguridad privada y organizadores o productores de eventos masivos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 117 de la Ley N° 21.659 agrega el literal g) al artículo 175 del Código Procesal Penal, incluyendo a esos sujetos entre quienes tienen obligación legal de denunciar."
+  },
+  {
+    "id": 74,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Conservación y resguardo del sitio del suceso",
+    "enunciado": "Vulnerar de cualquier manera los sitios del suceso a que se refiere el artículo 83 del Código Procesal Penal constituye una infracción gravísima en la Ley N° 21.659.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 94 numeral 6 de la Ley N° 21.659 tipifica expresamente como infracción gravísima vulnerar de cualquier manera los sitios del suceso del artículo 83 del Código Procesal Penal."
+  },
+  {
+    "id": 75,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Conservación y resguardo del sitio del suceso",
+    "enunciado": "Es parte del rol preventivo y coadyuvante conservar y poner a disposición de las autoridades los antecedentes, instrumentos, efectos y pruebas que permitan individualizar a autores y partícipes de un delito.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 4 numeral 3 de la Ley N° 21.659 y el artículo 3 numeral 3 del Decreto N° 209 imponen expresamente esa obligación de conservación y puesta a disposición."
+  },
+  {
+    "id": 76,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Conservación y resguardo del sitio del suceso",
+    "enunciado": "Limpiar o alterar el sitio de un suceso delictivo antes de que intervenga la autoridad es válido si permite reabrir más rápido el paso peatonal.",
+    "respuestaCorrecta": false,
+    "explicacion": "Alterar o vulnerar el sitio del suceso compromete la evidencia y está sancionado como infracción gravísima en el artículo 94 numeral 6 de la Ley N° 21.659 (en relación con el artículo 83 del Código Procesal Penal)."
+  },
+  {
+    "id": 77,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "En el marco de eventos masivos, los requerimientos de información o antecedentes por las policías para identificar responsables no necesitan instrucción previa del fiscal competente en el ámbito de las primeras diligencias.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 70 numeral 2 de la Ley N° 21.659 dispone que el requerimiento de información y antecedentes por las policías podrá realizarse en el marco de sus primeras diligencias y no necesitará instrucción previa del fiscal competente."
+  },
+  {
+    "id": 78,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "Los sujetos regulados por la Ley N° 21.659 tienen el deber de colaborar con las Fuerzas de Orden y Seguridad Pública y con la autoridad marítima, militar o aeronáutica, según corresponda.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 5 de la Ley N° 21.659 y el artículo 4 del Decreto N° 209 establecen el deber especial de colaboración en el ejercicio del rol coadyuvante."
+  },
+  {
+    "id": 79,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "El personal de seguridad privada puede realizar interrogatorios o registrar vestimentas para investigar un delito ocurrido en el recinto.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 48 numeral 2 de la Ley N° 21.659 y el artículo 86 numeral 2 del Decreto N° 209 prohíben desarrollar investigaciones sobre delitos, incluyendo realizar interrogatorios o registrar vestimentas."
+  },
+  {
+    "id": 80,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "Las entidades obligadas deben transmitir al Ministerio Público y a las policías, previo requerimiento y en el menor plazo posible, los datos personales y placas patentes únicas de vehículos que ingresen a sus recintos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 6 de la Ley N° 21.659 y el artículo 5 del Decreto N° 209 establecen esa obligación, sometiéndose el tratamiento de datos personales a la normativa respectiva."
+  },
+  {
+    "id": 81,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "Comunicar de buena fe información al Ministerio Público y a las policías en cumplimiento del artículo 6 de la Ley N° 21.659 vulnera las restricciones contractuales o legales de divulgación.",
+    "respuestaCorrecta": false,
+    "explicacion": "El inciso final del artículo 6 de la Ley N° 21.659 y del artículo 5 del Decreto N° 209 dispone que la comunicación de buena fe de información al Ministerio Público y a las policías no constituirá vulneración de dichas restricciones."
+  },
+  {
+    "id": 82,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "La formación de guardias de seguridad en la Resolución Exenta N° 2.183 contempla conocer el concepto de delito flagrante y las situaciones en que procede la detención conforme a la ley.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 1 letra d) de la Resolución Exenta N° 2.183 incluye dentro de las normas legales que regulan los delitos el concepto de delito flagrante y el reconocimiento de las situaciones para que proceda la detención conforme a la ley."
+  },
+  {
+    "id": 83,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "En el curso de formación, las formalidades para la remisión de antecedentes, instrumentos, efectos y pruebas forman parte de los contenidos de legislación aplicada a la seguridad privada.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 1 letra d.6) de la Resolución Exenta N° 2.183 contempla expresamente las formalidades a las que debe ajustarse la remisión de antecedentes, instrumentos, efectos y pruebas."
+  },
+  {
+    "id": 84,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "En la Ley N° 21.675, ante hechos de violencia de género constitutiva de delito o violencia intrafamiliar en caso de flagrancia, Carabineros y la PDI deben proceder conforme a las normas procesales y de familia aplicables.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 31 de la Ley N° 21.675 señala que en caso de flagrancia Carabineros y la PDI deben proceder conforme a los artículos 83, 84 y 129 del Código Procesal Penal y el artículo 83 de la Ley N° 19.968."
+  },
+  {
+    "id": 85,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "Al producirse una falsa alarma en una oficina, agencia o sucursal de entidad obligada que derive en un procedimiento policial inoficioso, la entidad no tiene responsabilidad alguna en el reglamento.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 46 numeral 1 del Decreto N° 209 regula la responsabilidad por falsas alarmas que deriven en un procedimiento policial inoficioso y las consecuencias ante reiteración o falta de subsanación."
+  },
+  {
+    "id": 86,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Conservación y resguardo del sitio del suceso",
+    "enunciado": "En la atención de víctimas de violencia sexual, la Ley N° 21.675 resalta la importancia del adecuado resguardo de la evidencia que pueda hacerse valer en un proceso administrativo o judicial.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 19 de la Ley N° 21.675 dispone velar por el adecuado resguardo de la evidencia que podría hacerse valer en un proceso administrativo o judicial, además de reducir o eliminar la victimización secundaria."
+  },
+  {
+    "id": 87,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "Si un tribunal de familia advierte que los hechos denunciados o demandados por violencia de género revisten caracteres de delito, debe declarar su incompetencia por resolución fundada y remitir antecedentes.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 40 de la Ley N° 21.675 establece que si los hechos revisten caracteres de delito, el tribunal declarará su incompetencia por resolución fundada y comunicará al Ministerio Público y al juzgado de garantía competente."
+  },
+  {
+    "id": 88,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "Los vigilantes privados que porten sistemas de registro audiovisual deben activar la grabación, entre otros supuestos, al ejercer la facultad de detención en flagrancia del artículo 129 del Código Procesal Penal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 40 numeral 2 del Decreto N° 209 indica expresamente activar la grabación cuando ejerzan la facultad de detención en flagrancia conforme al inciso primero del artículo 129 del Código Procesal Penal."
+  },
+  {
+    "id": 89,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Deber de denuncia dentro de 24 horas y coordinación policial",
+    "enunciado": "El uso del arma de fuego por un vigilante privado, así como eventuales lesiones, muerte, daños, robo o extravío del arma o municiones, debe consignarse en el registro y comunicarse conforme al reglamento y al deber de denuncia.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 29 del Decreto N° 209 exige consignar estas circunstancias en el registro diario de armas e informarlas a la autoridad fiscalizadora y mandos correspondientes, sin perjuicio del deber de denuncia del artículo 4 N° 4 de la Ley N° 21.659."
+  },
+  {
+    "id": 90,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Detención y procedimiento",
+    "unidad": "Conservación y resguardo del sitio del suceso",
+    "enunciado": "Un guardia de seguridad está autorizado para realizar diligencias investigativas autónomas o tomar declaraciones formales a testigos como si fuera policía.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 48 numeral 2 de la Ley N° 21.659 prohíbe desarrollar investigaciones sobre delitos, realizar interrogatorios o registrar vestimentas; el rol preventivo/coadyuvante exige conservar antecedentes y coordinar con la autoridad competente."
+  },
+  {
     "id": 91,
     "pagina": "temario",
     "area": "Legal y Normativa",
@@ -898,5 +1198,305 @@
     "enunciado": "Las personas que denuncien un hecho de violencia de género conforme a las letras d) o e) del artículo 175 del Código Procesal Penal deben entregar a la víctima información acerca de las instituciones de atención y protección ante violencia de género.",
     "respuestaCorrecta": true,
     "explicacion": "Los artículos 18 y 20 de la Ley N° 21.675 contemplan este deber de entregar información a la víctima sobre las instituciones dedicadas a la atención y protección ante casos de violencia de género."
+  },
+  {
+    "id": 121,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "El control de accesos en una instalación busca regular y verificar el ingreso y salida de personas, vehículos o elementos conforme a los protocolos y medidas de seguridad vigentes del recinto.",
+    "respuestaCorrecta": true,
+    "explicacion": "En el marco de las medidas de seguridad privada (Ley N° 21.659 y Resolución Exenta N° 2.183), el control de accesos y áreas restringidas forma parte de la protección preventiva de personas, bienes y procesos productivos dentro de un área determinada."
+  },
+  {
+    "id": 122,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Un guardia de seguridad puede registrar las vestimentas de una persona que ingresa a un recinto como parte de una investigación privada sobre un delito.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 48 numeral 2 de la Ley N° 21.659 prohíbe desarrollar cualquier tipo de investigación sobre hechos con caracteres de delito, incluyendo interceptación de comunicaciones, realizar interrogatorios o registrar vestimentas."
+  },
+  {
+    "id": 123,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Las entidades obligadas deben transmitir al Ministerio Público y a las policías, previo requerimiento y en el menor plazo posible, los datos personales y placas patentes únicas de los vehículos que ingresen a sus recintos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 6 de la Ley N° 21.659 y el artículo 5 del Decreto N° 209 establecen esa obligación, sometiéndose el tratamiento de datos personales a la normativa de protección de datos personales."
+  },
+  {
+    "id": 124,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "En sucursales bancarias, financieras y de apoyo al giro bancario con medidas especiales, las condiciones de ingreso y permanencia deben resguardar las normas contra la discriminación de la Ley N° 20.609.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 45 del Decreto N° 209 regula las condiciones de ingreso y permanencia (derecho de admisión) y ordena resguardar expresamente lo establecido en la Ley N° 20.609 sobre medidas contra la discriminación."
+  },
+  {
+    "id": 125,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Como condición de ingreso y permanencia en entidades sujetas al artículo 45 del Decreto N° 209, se exige no utilizar atuendos que oculten, dificulten o disimulen la identidad, salvo motivos religiosos, culturales o de salud.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 45 numeral 2 del Decreto N° 209 establece esa regla y contempla expresamente las excepciones por motivos religiosos, culturales o de salud."
+  },
+  {
+    "id": 126,
+    "pagina": "temario",
+    "area": "Técnica y Normativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "En eventos masivos, los organizadores deben disponer accesos y salidas preferenciales para personas con dificultad de desplazamiento, menores de edad, mujeres embarazadas, personas con discapacidad y adultos mayores.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 70 numeral 4 de la Ley N° 21.659 exige contar con accesos y salidas adecuados y establecer accesos y salidas preferenciales para esos grupos."
+  },
+  {
+    "id": 127,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Durante una ronda preventiva en una instalación, observar y reportar anomalías, puertas abiertas o condiciones de riesgo es parte del rol preventivo y coadyuvante del personal de seguridad privada.",
+    "respuestaCorrecta": true,
+    "explicacion": "La seguridad privada cumple un rol preventivo, coadyuvante y complementario de la seguridad pública (Art. 1 Ley N° 21.659) y la Resolución Exenta N° 2.183 considera las rondas y detección de riesgos o vulnerabilidades dentro de la seguridad de instalaciones."
+  },
+  {
+    "id": 128,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Si un guardia de seguridad detecta una vulnerabilidad o condición insegura durante su ronda, debe omitir informarla si el turno está por terminar.",
+    "respuestaCorrecta": false,
+    "explicacion": "El rol preventivo exige informar y registrar las novedades o riesgos detectados para que se adopten las medidas o coordinaciones correspondientes; además, el artículo 4 numeral 4 de la Ley N° 21.659 obliga a comunicar o denunciar hechos relevantes o constitutivos de delito."
+  },
+  {
+    "id": 129,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "En los procesos de carga y descarga de valores hacia o desde un vehículo blindado, debe aislarse transitoriamente el lugar para impedir el acceso de terceras personas mientras se realiza la faena.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 60 del Decreto N° 209 dispone que debe aislarse transitoriamente el lugar de carga y descarga con barreras u otro elemento similar acorde al lugar para impedir el acceso de terceros."
+  },
+  {
+    "id": 130,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Cuando un establecimiento cuenta con guardias de seguridad y se realiza carga o descarga de valores, debe coordinarse su participación en los procedimientos de aislamiento del área.",
+    "respuestaCorrecta": true,
+    "explicacion": "El inciso final del artículo 60 del Decreto N° 209 señala que los establecimientos que cuenten con guardias de seguridad deberán coordinar la participación de estos en los procedimientos de aislamiento."
+  },
+  {
+    "id": 131,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Una copia de la directiva de funcionamiento de guardias de seguridad debe permanecer siempre en las dependencias de la instalación para ser exhibida al momento de su fiscalización.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 92 del Decreto N° 209 establece que una copia de la directiva de funcionamiento deberá permanecer siempre en las dependencias de la instalación y exhibirse al fiscalizarse."
+  },
+  {
+    "id": 132,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "La directiva de funcionamiento indica, entre otros aspectos, el lugar donde se realizarán los servicios, la individualización del personal, los elementos defensivos y las medidas de seguridad.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 51 de la Ley N° 21.659 y el artículo 92 del Decreto N° 209 establecen que la directiva de funcionamiento debe especificar el lugar, las personas que prestan el servicio, elementos defensivos/medidas de seguridad y comunicaciones."
+  },
+  {
+    "id": 133,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Las entidades obligadas pueden implementar o modificar medidas de seguridad distintas de las autorizadas en su estudio de seguridad sin requerir aprobación previa de la Subsecretaría.",
+    "respuestaCorrecta": false,
+    "explicacion": "Los artículos 17 y 94 de la Ley N° 21.659 establecen que cualquier modificación que incida en el estudio de seguridad debe presentarse y aprobarse previamente, y que no disponer de medidas autorizadas o hacerlo de forma distinta constituye infracción gravísima o grave según corresponda."
+  },
+  {
+    "id": 134,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Los estudios de seguridad de dos o más entidades obligadas que compartan infraestructuras o espacios determinados deben coordinarse mediante un protocolo conjunto autorizado por la Subsecretaría de Prevención del Delito.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 14 de la Ley N° 21.659 y el artículo 18 del Decreto N° 209 disponen la elaboración conjunta de un protocolo coordinado para entidades obligadas que compartan infraestructuras o espacios."
+  },
+  {
+    "id": 135,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "En sucursales de instituciones bancarias y financieras con medidas especiales, los vidrios exteriores deben ser inastillables y mantener la transparencia necesaria para permitir la visión desde el exterior hacia el interior.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 6 del Decreto N° 209 exige que los vidrios exteriores sean inastillables y con transparencia suficiente para permitir la visión desde el exterior hacia el interior."
+  },
+  {
+    "id": 136,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Las puertas de acceso con control electrónico y detector de metales en entidades obligadas deben contar con fuente de alimentación independiente y poder accionarse mecánicamente para evacuar en caso de sismo o incendio.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 3 del Decreto N° 209 exige que estas puertas dispongan de fuente de energía independiente y accionamiento mecánico para garantizar la evacuación en caso de sismo o incendio."
+  },
+  {
+    "id": 137,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "El recuento de valores de cajeros automáticos puede efectuarse a la vista y ante la presencia de público siempre que se haga rápido.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 74 del Decreto N° 209 señala que el recuento de valores de cajeros automáticos solo podrá realizarse en lugares aislados especialmente habilitados o al interior de camiones blindados, y en caso alguno a la vista o ante presencia de público."
+  },
+  {
+    "id": 138,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "En la formación de seguridad de instalaciones según la Resolución Exenta N° 2.183, se estudian los tipos de barreras de seguridad (naturales, artificiales, humanas, animales, de iluminación, mecánicas y electrónicas) y retardos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 8 letra c.3) de la Resolución Exenta N° 2.183 incluye expresamente las barreras de seguridad y retardos dentro de los contenidos de seguridad de las instalaciones."
+  },
+  {
+    "id": 139,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Los guardias de seguridad, porteros, nocheros, rondines y conserjes tienen prohibido portar o usar armas en el cumplimiento de su cometido.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 de la Ley N° 21.659 prohíbe a guardias de seguridad, porteros, nocheros, rondines, conserjes u otros de similar carácter usar armas en el cumplimiento de su cometido."
+  },
+  {
+    "id": 140,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "La vigilancia privada en una instalación se ejerce sin delimitación de área y equivale a una función policial en la vía pública.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 1 y el artículo 49 de la Ley N° 21.659 establecen que la seguridad privada es preventiva, coadyuvante y complementaria de la seguridad pública y se desarrolla dentro de un recinto o área determinada y delimitada."
+  },
+  {
+    "id": 141,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "En áreas de espera de sucursales bancarias o financieras sujetas a medidas especiales, los asientos deben disponerse de modo que quienes se sienten den la espalda al sector de cajas, salvo excepciones por vulnerabilidad o discapacidad.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 44 numeral 2 del Decreto N° 209 regula esa disposición de asientos de espera y exceptúa los destinados a adultos mayores, embarazadas y personas con discapacidad."
+  },
+  {
+    "id": 142,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Las barreras visuales en líneas de caja deben proteger la privacidad de las transacciones sin impedir la normal toma de imágenes de los movimientos por el circuito cerrado de televisión.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 44 numeral 3 del Decreto N° 209 establece expresamente esa condición para las barreras visuales."
+  },
+  {
+    "id": 143,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "En un evento masivo, el plan de seguridad debe contemplar, entre otros elementos, controles de acceso, sistemas de alarmas para evacuación y medidas de prevención de riesgos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 72 de la Ley N° 21.659 enumera esos elementos como parte del contenido mínimo del plan de seguridad de un evento masivo."
+  },
+  {
+    "id": 144,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Si una persona incurre en actos de violencia verbal o física contra el personal de seguridad o asistentes en un evento masivo, puede requerirse la presencia de la fuerza pública cuando la situación lo amerite.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 68 de la Ley N° 21.659 señala que los actos de violencia verbal o física darán derecho para requerir, cuando la situación lo amerite, la presencia de la fuerza pública, sin perjuicio de las responsabilidades civiles o penales."
+  },
+  {
+    "id": 145,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "El personal de seguridad privada puede grabar o almacenar imágenes, audios o datos del recinto donde presta servicios para fines distintos de seguridad.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 48 numeral 2 de la Ley N° 21.659 prohíbe expresamente grabar o almacenar imágenes, audios o datos del recinto o establecimiento donde prestan servicios para fines distintos de seguridad."
+  },
+  {
+    "id": 146,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Las cajas receptoras y pagadoras de dinero y valores en oficinas con atención al público deben estar compartimentadas y aisladas del resto de los recintos mediante puerta con cerradura de seguridad.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 3 del Decreto N° 209 dispone que las cajas deberán estar compartimentadas y aisladas del resto de los recintos por una puerta con cerradura de seguridad."
+  },
+  {
+    "id": 147,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Las bóvedas de entidades bancarias o financieras deben contar con mecanismos de relojería para su apertura y cierre y alarmas independientes de las de asalto.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 2 del Decreto N° 209 establece que las bóvedas deberán equiparse con mecanismos de relojería para apertura y cierre y tener alarmas distintas e independientes de las de asalto."
+  },
+  {
+    "id": 148,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "En los centros de acopio temporal de valores, las oficinas, agencias o sucursales deben contar con zona de doble puerta para el ingreso de vehículos blindados y vigilancia privada las 24 horas todos los días de la semana.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 65 del Decreto N° 209 exige zona de doble puerta para el ingreso de vehículos blindados y un sistema de vigilantes privados todos los días de la semana durante las veinticuatro horas."
+  },
+  {
+    "id": 149,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "En la Resolución Exenta N° 2.183, la asignatura de seguridad de las instalaciones contempla procedimientos frente a rondas y patrullajes, riesgos eléctricos, explosivos, robos, evacuaciones y redacción de informes.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 8 letra e.2) de la Resolución Exenta N° 2.183 enumera expresamente esos procedimientos dentro de la asignatura de seguridad de las instalaciones."
+  },
+  {
+    "id": 150,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "El estudio de seguridad de una entidad obligada incluye la identificación de áreas vulnerables, condiciones de riesgo y medidas concretas para prevenir y neutralizar ilícitos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 18 de la Ley N° 21.659 y el artículo 15 del Decreto N° 209 disponen que el estudio de seguridad identifique riesgos y vulnerabilidades y proponga medidas concretas."
   }
 ]
