@@ -17,6 +17,7 @@ import {
   Trash2,
   CheckCircle2,
   Layers,
+  User,
 } from "lucide-react";
 import preguntasData from "./data/preguntas.json";
 
@@ -463,84 +464,101 @@ export default function App() {
     circunferencia - (segundos / TIEMPO_PREGUNTA) * circunferencia;
 
   return (
-    <div className="min-h-screen bg-[#05070C] flex flex-col items-center justify-center p-3 sm:p-4">
+    <div className="min-h-screen bg-[#070B14] flex flex-col items-center justify-center p-3 sm:p-5">
       {/* MENÚ PRINCIPAL */}
       {vista === "menu" && (
-        <div className="relative w-full max-w-[1060px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
-          <div className="absolute inset-x-0 top-0 h-44 bg-dot-pattern pointer-events-none opacity-80" />
+        <div className="relative w-full max-w-[1080px] overflow-hidden bg-gradient-to-b from-[#0C1220] to-[#080C16] border border-gold/25 rounded-3xl shadow-[0_24px_80px_rgba(0,0,0,0.65)]">
+          <div className="absolute inset-x-0 top-0 h-56 bg-[radial-gradient(ellipse_at_top,rgba(212,175,55,0.14),transparent_70%)] pointer-events-none" />
+          <div className="absolute inset-x-0 top-0 h-44 bg-dot-pattern pointer-events-none opacity-75" />
 
-          {/* HEADER LIMPIO: LOGO Y BOTÓN SIMULACRO */}
-          <header className="relative z-10 flex items-center justify-between gap-4 px-5 sm:px-6 md:px-9 py-4 border-b border-surfaceBorder bg-surface/80">
+          {/* HEADER */}
+          <header className="relative z-10 flex items-center justify-between gap-3 px-4 sm:px-7 py-4 border-b border-white/10 bg-[#0B101B]/90 backdrop-blur-sm">
             <button
               onClick={() => setVista("menu")}
-              className="flex items-center gap-3 text-left"
+              className="flex items-center gap-3 text-left group"
             >
-              <img
-                src="/logo-os10.png"
-                alt="Logo TestOS10.cl"
-                className="w-9 h-9 rounded-xl object-cover border border-gold/40 shrink-0"
-              />
+              <div className="relative shrink-0">
+                <img
+                  src="/logo-os10.png"
+                  alt="Logo TestOS10.cl"
+                  className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl object-cover border border-gold/60 shadow-[0_0_18px_rgba(212,175,55,0.25)] group-hover:scale-[1.02] transition"
+                />
+              </div>
               <div className="flex flex-col">
-                <span className="text-base md:text-lg font-extrabold tracking-tight text-ink leading-none">
+                <span className="text-lg sm:text-xl font-black tracking-tight text-ink leading-none">
                   Test<span className="text-gold">OS10</span>.cl
                 </span>
-                <span className="text-[11px] text-ink-muted mt-0.5">
-                  Ley 21.659 · Práctica y Simulacros
+                <span className="text-[11px] sm:text-xs text-ink-muted mt-1">
+                  Portal de Preparación Oficial · Ley N° 21.659
                 </span>
               </div>
             </button>
 
-            <button
-              onClick={() => setVista("simulacro-intro")}
-              className="px-4 py-2 rounded-xl bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition shrink-0"
-            >
-              Simulacro
-            </button>
+            <div className="flex items-center gap-2 shrink-0">
+              <button
+                onClick={() => setVista("simulacro-intro")}
+                className="px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-b from-[#E5C158] to-[#C5A059] text-canvasDeep font-extrabold text-xs sm:text-sm hover:brightness-110 transition shadow-[0_4px_16px_rgba(212,175,55,0.28)]"
+              >
+                Simulacro
+              </button>
+
+              <button
+                onClick={() => setVista("estadisticas")}
+                title="Estadísticas"
+                aria-label="Estadísticas"
+                className="hidden sm:flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-surface/90 hover:bg-surface border border-white/10 hover:border-gold/40 text-ink-muted hover:text-gold transition"
+              >
+                <User className="w-4 h-4" />
+                <BarChart3 className="w-4 h-4" />
+              </button>
+            </div>
           </header>
 
-          <div className="relative z-10 p-5 sm:p-6 md:p-9 flex flex-col gap-6">
-            <section className="rounded-2xl bg-gradient-to-r from-[#132924] via-surface to-[#1A1610] border border-ok-border/60 p-6 md:p-8 text-center flex flex-col items-center gap-3">
-              <span className="px-3 py-1 rounded-md bg-ok-bg text-ok-text border border-ok-border text-[11px] font-bold tracking-widest uppercase">
-                LEY 21.659 · REGLAMENTO D.S. 209
+          <div className="relative z-10 p-5 sm:p-7 md:p-9 flex flex-col gap-6">
+            {/* HERO BANNER */}
+            <section className="rounded-2xl bg-gradient-to-r from-[#122622] via-[#121927] to-[#1D170E] border border-gold/25 p-6 sm:p-8 text-center flex flex-col items-center gap-3.5 shadow-inner">
+              <span className="px-3.5 py-1 rounded-full bg-ok-bg/90 text-ok-text border border-ok-border text-[11px] font-bold tracking-widest uppercase">
+                LEY 21.659 · REGLAMENTO D.S. N° 209
               </span>
 
-              <h1 className="text-2xl md:text-4xl font-black tracking-tight text-ink uppercase">
+              <h1 className="text-2xl sm:text-4xl md:text-[42px] font-black tracking-tight text-ink uppercase leading-[1.1]">
                 PRUEBA TEST <span className="text-gold">OS-10</span> DE GUARDIA ONLINE
               </h1>
 
-              <p className="text-xs md:text-sm text-ink-muted max-w-2xl">
+              <p className="text-xs sm:text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
                 Estudia por temario o Modo Estudio, rinde un Simulacro cronometrado y repasa tus errores con explicación legal. Aprobación referencial: 60% (36/60).
               </p>
 
               <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
                 <button
                   onClick={() => setVista("simulacro-intro")}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold text-canvasDeep font-bold text-sm hover:bg-gold-bright transition"
+                  className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl bg-gradient-to-b from-[#E5C158] to-[#C5A059] text-canvasDeep font-extrabold text-xs sm:text-sm hover:brightness-110 transition shadow-[0_4px_18px_rgba(212,175,55,0.25)]"
                 >
                   <Play className="w-4 h-4 fill-current" /> Ir a Simulacro
                 </button>
                 <button
                   onClick={() => setVista("estudio-selector")}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-canvas/85 border border-gold/40 text-gold font-semibold text-sm hover:bg-gold/10 transition"
+                  className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl bg-canvas/85 border border-gold/45 text-gold font-bold text-xs sm:text-sm hover:bg-gold/10 transition"
                 >
                   <GraduationCap className="w-4 h-4" /> Modo Estudio
                 </button>
               </div>
             </section>
 
-            <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-6 flex flex-col gap-5">
+            {/* BIENVENIDA Y CONTADORES */}
+            <section className="bg-surface/85 border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col gap-5">
               <div className="text-center">
-                <h2 className="text-xl md:text-2xl font-extrabold text-ink">
+                <h2 className="text-xl sm:text-2xl font-extrabold text-ink">
                   ¡Bienvenido al <span className="text-gold">Test de Práctica</span>!
                 </h2>
-                <p className="text-xs md:text-sm text-ink-muted mt-1">
+                <p className="text-xs sm:text-sm text-ink-muted mt-1">
                   Explora el temario por áreas, refuerza tus fallos en Repaso de Errores y mide tus estadísticas.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="bg-canvas/90 border border-gold/30 rounded-xl p-5 text-center">
-                  <div className="text-2xl md:text-3xl font-black text-gold">
+                  <div className="text-3xl sm:text-4xl font-black text-gold tabular-nums">
                     {preguntasData.length}
                   </div>
                   <div className="text-xs text-ink-muted mt-1">
@@ -548,8 +566,8 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="bg-canvas/90 border border-surfaceBorder rounded-xl p-5 text-center">
-                  <div className="text-2xl md:text-3xl font-black text-ok-text">
+                <div className="bg-canvas/90 border border-white/10 rounded-xl p-5 text-center">
+                  <div className="text-3xl sm:text-4xl font-black text-ok-text tabular-nums">
                     {PREGUNTAS_POR_SESION}
                   </div>
                   <div className="text-xs text-ink-muted mt-1">
@@ -559,20 +577,23 @@ export default function App() {
               </div>
             </section>
 
+            {/* 5 ACCESOS RÁPIDOS */}
             <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
               <button
                 onClick={() => setVista("estudio-selector")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-white/10 hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
-                <div className="flex items-center gap-3">
-                  <span className="p-2.5 rounded-xl bg-gold/15 text-gold">
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="p-2.5 rounded-xl bg-gold/15 text-gold shrink-0">
                     <GraduationCap className="w-5 h-5" />
                   </span>
-                  <div>
-                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition truncate">
                       Modo Estudio
                     </h3>
-                    <p className="text-[11px] text-ink-muted">Sin reloj</p>
+                    <span className="inline-block mt-1 px-2 py-0.5 rounded-md bg-canvas text-[11px] text-ink-muted border border-white/5">
+                      Sin reloj
+                    </span>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
@@ -580,17 +601,19 @@ export default function App() {
 
               <button
                 onClick={() => setVista("simulacro-intro")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-white/10 hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
-                <div className="flex items-center gap-3">
-                  <span className="p-2.5 rounded-xl bg-gold/15 text-gold">
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="p-2.5 rounded-xl bg-gold/15 text-gold shrink-0">
                     <Play className="w-5 h-5" />
                   </span>
-                  <div>
-                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition truncate">
                       Simulacro
                     </h3>
-                    <p className="text-[11px] text-ink-muted">Con tiempo (120 min)</p>
+                    <span className="inline-block mt-1 px-2 py-0.5 rounded-md bg-ok-bg/60 text-[11px] text-ok-text border border-ok-border/50">
+                      Con tiempo (120 min)
+                    </span>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
@@ -598,37 +621,39 @@ export default function App() {
 
               <button
                 onClick={() => setVista("temario")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-ok-border rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-white/10 hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
-                <div className="flex items-center gap-3">
-                  <span className="p-2.5 rounded-xl bg-ok-bg text-ok-text">
-                    <BookOpen className="w-5 h-5" />
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="p-2.5 rounded-xl bg-gold/15 text-gold shrink-0">
+                    <Layers className="w-5 h-5" />
                   </span>
-                  <div>
-                    <h3 className="text-sm font-bold text-ink group-hover:text-ok-text transition">
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition truncate">
                       Temario
                     </h3>
-                    <p className="text-[11px] text-ink-muted">Áreas y unidades</p>
+                    <span className="inline-block mt-1 px-2 py-0.5 rounded-md bg-canvas text-[11px] text-ink-muted border border-white/5">
+                      Áreas y unidades
+                    </span>
                   </div>
                 </div>
-                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-ok-text shrink-0" />
+                <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
               </button>
 
               <button
                 onClick={() => setVista("repaso-panel")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-err-border rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-white/10 hover:border-err-border rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
-                <div className="flex items-center gap-3">
-                  <span className="p-2.5 rounded-xl bg-err-bg text-err-text">
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="p-2.5 rounded-xl bg-err-bg text-err-text shrink-0">
                     <AlertCircle className="w-5 h-5" />
                   </span>
-                  <div>
-                    <h3 className="text-sm font-bold text-ink group-hover:text-err-text transition">
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-bold text-ink group-hover:text-err-text transition truncate">
                       Errores
                     </h3>
-                    <p className="text-[11px] text-ink-muted">
+                    <span className="inline-block mt-1 px-2 py-0.5 rounded-md bg-gold/15 text-[11px] font-semibold text-gold border border-gold/30">
                       {preguntasConError.length} pendientes
-                    </p>
+                    </span>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-err-text shrink-0" />
@@ -636,19 +661,19 @@ export default function App() {
 
               <button
                 onClick={() => setVista("estadisticas")}
-                className="text-left bg-surface/85 hover:bg-surface border border-surfaceBorder hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
+                className="text-left bg-surface/85 hover:bg-surface border border-white/10 hover:border-gold/50 rounded-2xl p-4 flex items-center justify-between gap-2 transition group"
               >
-                <div className="flex items-center gap-3">
-                  <span className="p-2.5 rounded-xl bg-surfaceBorder text-gold">
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="p-2.5 rounded-xl bg-gold/15 text-gold shrink-0">
                     <BarChart3 className="w-5 h-5" />
                   </span>
-                  <div>
-                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-bold text-ink group-hover:text-gold transition truncate">
                       Estadísticas
                     </h3>
-                    <p className="text-[11px] text-ink-muted">
+                    <span className="inline-block mt-1 px-2 py-0.5 rounded-md bg-canvas text-[11px] text-ink-muted border border-white/5">
                       {precisionGlobal}% precisión
-                    </p>
+                    </span>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
@@ -663,7 +688,7 @@ export default function App() {
         <div className="relative w-full max-w-[980px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
 
-          <header className="relative z-10 flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+          <header className="relative z-10 flex items-center justify-between px-5 sm:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
@@ -681,7 +706,7 @@ export default function App() {
             </button>
           </header>
 
-          <div className="relative z-10 p-5 sm:p-6 md:p-8 flex flex-col gap-6">
+          <div className="relative z-10 p-5 sm:p-8 flex flex-col gap-6">
             <div className="flex flex-wrap items-center gap-2">
               <button
                 onClick={() => setAreaTemarioActiva("Todas")}
@@ -788,7 +813,7 @@ export default function App() {
         <div className="relative w-full max-w-[920px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
 
-          <header className="relative z-10 flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+          <header className="relative z-10 flex items-center justify-between px-5 sm:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
@@ -810,7 +835,7 @@ export default function App() {
             )}
           </header>
 
-          <div className="relative z-10 p-5 sm:p-6 md:p-8 flex flex-col gap-6">
+          <div className="relative z-10 p-5 sm:p-8 flex flex-col gap-6">
             <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
                 <h1 className="text-xl md:text-2xl font-extrabold text-ink">
@@ -913,7 +938,7 @@ export default function App() {
 
       {/* SELECTOR DE MODO ESTUDIO */}
       {vista === "estudio-selector" && (
-        <div className="relative w-full max-w-[780px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl flex flex-col gap-6">
+        <div className="relative w-full max-w-[780px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-8 shadow-2xl flex flex-col gap-6">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <header className="relative z-10 flex items-center justify-between">
@@ -986,7 +1011,7 @@ export default function App() {
 
       {/* PANTALLA DE SIMULACRO */}
       {vista === "simulacro-intro" && (
-        <div className="relative w-full max-w-[540px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl flex flex-col justify-between gap-6">
+        <div className="relative w-full max-w-[540px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-8 shadow-2xl flex flex-col justify-between gap-6">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <header className="relative z-10 flex items-center gap-4">
@@ -1084,7 +1109,7 @@ export default function App() {
         <div className="relative w-full max-w-[920px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
 
-          <header className="relative z-10 flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+          <header className="relative z-10 flex items-center justify-between px-5 sm:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
@@ -1103,7 +1128,7 @@ export default function App() {
             </button>
           </header>
 
-          <div className="relative z-10 p-5 sm:p-6 md:p-8 flex flex-col gap-6">
+          <div className="relative z-10 p-5 sm:p-8 flex flex-col gap-6">
             <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-6">
               <div className="flex items-center justify-between text-xs text-ink-muted mb-2">
                 <span>Precisión acumulada</span>
@@ -1241,7 +1266,7 @@ export default function App() {
 
       {/* PANTALLA DE QUIZ / ESTUDIO / SIMULACRO / REPASO */}
       {vista === "quiz" && pregunta && (
-        <div className="relative w-full max-w-[820px] min-h-[620px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-2xl px-5 sm:px-6 md:px-8 py-8 shadow-2xl flex flex-col justify-between">
+        <div className="relative w-full max-w-[820px] min-h-[620px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-2xl px-5 sm:px-8 py-8 shadow-2xl flex flex-col justify-between">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <header className="relative z-10">
@@ -1350,7 +1375,7 @@ export default function App() {
           </header>
 
           <main className="relative z-10 my-auto flex flex-col gap-6 pt-4">
-            <div className="bg-surface/95 border border-surfaceBorder rounded-2xl p-5 sm:p-6 md:p-8 shadow-lg">
+            <div className="bg-surface/95 border border-surfaceBorder rounded-2xl p-5 sm:p-8 shadow-lg">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-gold" />
@@ -1491,7 +1516,7 @@ export default function App() {
 
       {/* RESULTADO DE SIMULACRO */}
       {vista === "resultado" && (
-        <div className="relative w-full max-w-[680px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl flex flex-col gap-6">
+        <div className="relative w-full max-w-[680px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-8 shadow-2xl flex flex-col gap-6">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <div className="relative z-10 flex items-center justify-between">
