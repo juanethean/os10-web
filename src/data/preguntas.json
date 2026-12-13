@@ -1498,5 +1498,1516 @@
     "enunciado": "El estudio de seguridad de una entidad obligada incluye la identificación de áreas vulnerables, condiciones de riesgo y medidas concretas para prevenir y neutralizar ilícitos.",
     "respuestaCorrecta": true,
     "explicacion": "El artículo 18 de la Ley N° 21.659 y el artículo 15 del Decreto N° 209 disponen que el estudio de seguridad identifique riesgos y vulnerabilidades y proponga medidas concretas."
+  },
+  {
+    "id": 151,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "En el control de accesos de una instalación, aplicar los procedimientos establecidos ayuda a prevenir ingresos no autorizados y resguardar personas, bienes y procesos productivos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 1 de la Ley N° 21.659 y la Resolución Exenta N° 2.183 vinculan el control de accesos y áreas restringidas con la función preventiva de proteger personas, bienes y procesos productivos en un área determinada[cite: 1, 110]."
+  },
+  {
+    "id": 152,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Un guardia de seguridad puede interceptar comunicaciones privadas o registrar vestimentas para investigar un presunto delito cometido en la instalación.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 48 numeral 2 de la Ley N° 21.659 prohíbe desarrollar investigaciones sobre delitos, incluyendo interceptar comunicaciones, realizar interrogatorios o registrar vestimentas[cite: 21, 22]."
+  },
+  {
+    "id": 153,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "Las entidades obligadas deben transmitir al Ministerio Público y a las policías, previo requerimiento y en el menor plazo posible, los datos personales y placas patentes únicas de los vehículos que ingresen a sus recintos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 6 de la Ley N° 21.659 y el artículo 5 del Decreto N° 209 establecen esta obligación, sometiéndose el tratamiento de datos personales a la normativa de protección de datos personales[cite: 3, 4, 183]."
+  },
+  {
+    "id": 154,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Control de accesos, registros y rondas preventivas",
+    "enunciado": "En los procesos de carga y descarga de valores, el área debe aislarse transitoriamente para impedir el acceso de terceras personas mientras se ejecuta la faena.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 60 del Decreto N° 209 dispone aislar transitoriamente el lugar de carga y descarga con barreras u otro elemento similar acorde al lugar para impedir el acceso de terceros[cite: 222]."
+  },
+  {
+    "id": 155,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Una copia de la directiva de funcionamiento de guardias de seguridad debe mantenerse siempre en las dependencias de la instalación para ser exhibida al momento de su fiscalización.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 92 del Decreto N° 209 exige que una copia de la directiva de funcionamiento permanezca siempre en las dependencias de la instalación y se exhiba al fiscalizarse[cite: 240]."
+  },
+  {
+    "id": 156,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "La directiva de funcionamiento puede ser aprobada o modificada por la Subsecretaría de Prevención del Delito, previo informe de la autoridad fiscalizadora.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 51 de la Ley N° 21.659 y el artículo 92 del Decreto N° 209 regulan la presentación, informe técnico de la autoridad fiscalizadora y aprobación o modificación por la Subsecretaría de Prevención del Delito[cite: 23, 239]."
+  },
+  {
+    "id": 157,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "En recintos con puertas blindadas electrónicas y detectores de metales en accesos exteriores, estas deben contar con fuente de energía independiente y poder accionarse mecánicamente para evacuar ante sismo o incendio.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 3 del Decreto N° 209 exige fuente de alimentación de energía independiente y accionamiento mecánico en situaciones de emergencia para garantizar la evacuación en caso de sismo o incendio[cite: 211]."
+  },
+  {
+    "id": 158,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "La información que las entidades obligadas comuniquen de buena fe al Ministerio Público y a las policías en cumplimiento del artículo 6 de la Ley N° 21.659 constituye vulneración de restricciones contractuales de confidencialidad.",
+    "respuestaCorrecta": false,
+    "explicacion": "El inciso final del artículo 6 de la Ley N° 21.659 y del artículo 5 del Decreto N° 209 dispone expresamente que la comunicación de buena fe al Ministerio Público y a las policías no vulnera las restricciones de divulgación contractuales o legales[cite: 4, 183]."
+  },
+  {
+    "id": 159,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "En la asignatura de seguridad de las instalaciones de la Resolución Exenta N° 2.183, se estudian los principios del sistema integrado de seguridad física, vulnerabilidades, barreras y procedimientos de ronda y evacuación.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 8 de la Resolución Exenta N° 2.183 incorpora estos contenidos dentro de la asignatura de seguridad de las instalaciones[cite: 110, 111]."
+  },
+  {
+    "id": 160,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Seguridad de instalaciones",
+    "unidad": "Actuación preventiva y resguardo físico de recintos",
+    "enunciado": "Los guardias de seguridad pueden realizar sus funciones sin sujeción a un área determinada y previamente delimitada.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 49 de la Ley N° 21.659 y el artículo 87 del Decreto N° 209 definen al guardia de seguridad como quien otorga personalmente protección a personas y bienes dentro de un recinto o área determinada y previamente delimitada[cite: 22, 235]."
+  },
+  {
+    "id": 161,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Las alarmas de asalto de las entidades obligadas del párrafo respectivo deben ser independientes de las alarmas de incendio, robo u otras y conectarse directamente a la central de comunicaciones de Carabineros de Chile.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 1 del Decreto N° 209 exige que las alarmas de asalto sean independientes de otras alarmas y estén conectadas directamente a la central de comunicaciones de Carabineros de Chile[cite: 210]."
+  },
+  {
+    "id": 162,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Las empresas de seguridad electrónica cuyos sistemas estén conectados a una central de Carabineros de Chile deben verificar cada activación para comprobar si constituye efectivamente una emergencia.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 44 de la Ley N° 21.659 y el artículo 79 del Decreto N° 209 obligan a verificar cada activación antes de transmitirla como emergencia, evitando procedimientos policiales inoficiosos[cite: 19, 230]."
+  },
+  {
+    "id": 163,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Según el artículo 79 del Decreto N° 209, la verificación de una alarma conectada a Carabineros debe efectuarse, por regla general, por al menos dos canales independientes que permitan constatación en tiempo real.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 79 del Decreto N° 209 establece esa regla de al menos dos canales independientes en tiempo real, salvo cuando un solo canal dé cuenta razonablemente de un acto delictivo[cite: 230]."
+  },
+  {
+    "id": 164,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Una empresa de seguridad electrónica es responsable si transmite una señal de alarma sin verificarla conforme al reglamento y de ello se deriva un procedimiento policial inoficioso.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 44 de la Ley N° 21.659 establece expresamente esa responsabilidad cuando se activa y transmite sin verificación y deriva en un procedimiento policial inoficioso[cite: 19]."
+  },
+  {
+    "id": 165,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Los sistemas de filmación regulados en el artículo 46 numeral 4 del Decreto N° 209 deben generar registros de alta resolución con indicación de hora, día, mes y año y permanecer en funcionamiento continuo.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 4 del Decreto N° 209 exige alta resolución, nitidez con fecha y hora de captura y funcionamiento continuo[cite: 211]."
+  },
+  {
+    "id": 166,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "Las grabaciones de los sistemas de filmación regulados en el Decreto N° 209 deben mantenerse almacenadas por un período de, al menos, 120 días corridos, salvo que formen parte de una causa o investigación judicial o proceso administrativo.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 41, 46 numeral 4, 65 y 67 del Decreto N° 209 fijan ese mínimo de ciento veinte días corridos, prorrogándose si integran una causa o investigación judicial o proceso administrativo[cite: 206, 211, 223, 224]."
+  },
+  {
+    "id": 167,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "El personal de seguridad privada puede grabar o almacenar imágenes, audios o datos del recinto donde presta servicios para fines distintos de seguridad o compartirlos libremente en redes sociales.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 48 numerales 2 y 4 de la Ley N° 21.659 prohíben grabar o almacenar imágenes, audios o datos para fines distintos de seguridad y suministrar información a terceros salvo excepciones legales[cite: 21, 22]."
+  },
+  {
+    "id": 168,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "Quienes acceden a registros audiovisuales de vigilantes privados están obligados a guardar secreto respecto de la información obtenida y a proteger la identidad y privacidad de las personas que aparezcan en ellos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 40 del Decreto N° 209 dispone que los vigilantes y toda persona que acceda a los registros deben guardar secreto y tomar resguardos para proteger identidad y privacidad conforme a la Ley N° 19.628, sin perjuicio de requerimientos legales o penales[cite: 206]."
+  },
+  {
+    "id": 169,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Los vigilantes privados que portan sistemas de registro audiovisual deben activar la grabación, entre otros casos, cuando presencien un delito o ejerzan detención en flagrancia conforme al artículo 129 del Código Procesal Penal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 40 del Decreto N° 209 enumera expresamente esos supuestos para activar la grabación[cite: 205, 206]."
+  },
+  {
+    "id": 170,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Los guardias de seguridad clasificados para enfrentar un nivel de riesgo alto que porten sistemas de registro audiovisual pueden usarlos fuera del recinto o área y fuera del horario en que ejercen su labor.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 54 de la Ley N° 21.659 establece expresamente que no podrán usar estos sistemas de registro audiovisual fuera del recinto o área en que presten sus servicios ni del horario en que ejerzan su labor[cite: 23, 24]."
+  },
+  {
+    "id": 171,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "En eventos masivos, si existen cámaras de seguridad, los organizadores deben monitorearlas permanentemente durante el desarrollo de la actividad y resguardar sus imágenes por el período que establezca el reglamento.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 70 numeral 8 de la Ley N° 21.659 impone este deber de monitoreo permanente y resguardo de imágenes[cite: 31]."
+  },
+  {
+    "id": 172,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Las comunicaciones entre una entidad bancaria o financiera y una empresa de transporte de valores sobre envío, retiro o manipulación de dineros o valores deben realizarse, por regla general, mediante mensajería electrónica encriptada.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 5 y el artículo 75 del Decreto N° 209 establecen la mensajería electrónica encriptada como regla general, con excepción escrita firmada por el tesorero en situaciones de excepción o contingencia[cite: 212, 228]."
+  },
+  {
+    "id": 173,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Los vehículos blindados para transporte de valores deben contar con equipos de transmisión radial o continua para mantenerse en contacto con la central y un sistema de localización satelital o similar monitoreado en línea.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 67 del Decreto N° 209 exige esos sistemas de comunicación y localización monitoreados en línea para todos los vehículos blindados de transporte de valores[cite: 224]."
+  },
+  {
+    "id": 174,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "En la asignatura de sistema de telecomunicaciones de la Resolución Exenta N° 2.183, se estudian las radiocomunicaciones, frecuencias, operación de equipos, formalidades de comunicación y enlaces con Ambulancia, Bomberos y Carabineros.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 10 de la Resolución Exenta N° 2.183 contempla expresamente las radiocomunicaciones, formalidades y enlaces con Ambulancia, Bomberos y Carabineros de Chile[cite: 112]."
+  },
+  {
+    "id": 175,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "La asignatura de seguridad electrónica de la Resolución Exenta N° 2.183 aborda detección de intrusión, detección de incendios, vigilancia electrónica (CCTV), centrales de control y gestión o reporte de fallas.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 9 de la Resolución Exenta N° 2.183 incluye estos contenidos dentro de la asignatura de seguridad electrónica[cite: 111, 112]."
+  },
+  {
+    "id": 176,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "El operador de cámaras de televigilancia y alarmas tiene por función detectar oportunamente riesgos y amenazas para efectuar las comunicaciones o coordinaciones internas y con la autoridad policial.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 111 del Decreto N° 209 define al operador de cámaras de televigilancia y alarmas y señala ese propósito de detección oportuna y coordinación[cite: 251]."
+  },
+  {
+    "id": 177,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "Las grabaciones del sistema de filmación de entidades obligadas deben destruirse de inmediato al día siguiente de su captura aunque no exista requerimiento judicial ni administrativo.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 46 numeral 4 del Decreto N° 209 exige almacenar las grabaciones por al menos ciento veinte días corridos, y los registros no requeridos judicial o administrativamente se destruyen transcurridos dos años desde su captura mediante acta[cite: 211, 212]."
+  },
+  {
+    "id": 178,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "Las entidades obligadas con sistemas de filmación deben disponer de un canal oportuno y tecnológico que permita entregar las imágenes cuando sean requeridas por Carabineros, PDI o el Ministerio Público, resguardando su contenido.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 4 del Decreto N° 209 establece ese deber de disponer de un canal oportuno y tecnológico resguardando el contenido[cite: 212]."
+  },
+  {
+    "id": 179,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "Los datos personales de las víctimas de violencia de género en el Sistema Integrado son de acceso público irrestricto para cualquier persona que lo solicite.",
+    "respuestaCorrecta": false,
+    "explicacion": "Los artículos 27 y 28 de la Ley N° 21.675 disponen que dichos datos tienen carácter de sensible y están sujetos a reserva y secreto absoluto, prohibiéndose su difusión o uso indebido[cite: 64, 65]."
+  },
+  {
+    "id": 180,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Al finalizar el turno de trabajo, el vigilante privado que porta sistema de registro audiovisual debe entregarlo al encargado de seguridad o a quien este designe para la descarga y almacenamiento de la información.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 39 del Decreto N° 209 dispone que al finalizar el turno el vigilante privado entregará el sistema para descargar y almacenar la información conforme al reglamento[cite: 205]."
+  },
+  {
+    "id": 181,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Si un vigilante privado advierte una falla en su sistema de registro audiovisual durante el servicio, debe informar la anomalía al encargado de seguridad sin descuidar la prestación del servicio.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 39 del Decreto N° 209 indica que ante una falla el vigilante, sin descuidar el servicio, revisará la cámara, equipos y accesorios e informará cualquier anomalía al encargado de seguridad[cite: 205]."
+  },
+  {
+    "id": 182,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "En un protocolo conjunto entre dos o más entidades obligadas que incluya cámaras de televigilancia o alarmas de asalto, debe señalarse su distribución en los espacios compartidos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 18 numeral 4 del Decreto N° 209 exige señalar la distribución de cámaras de televigilancia o alarmas de asalto en los espacios compartidos cuando se incluyan como medidas[cite: 192, 193]."
+  },
+  {
+    "id": 183,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Los dispositivos tecnológicos ofrecidos por empresas de seguridad electrónica deben contar con certificados emitidos por organismos sectoriales pertinentes, como la Superintendencia de Electricidad y Combustibles o la DGAC, cuando corresponda.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 81 del Decreto N° 209 exige que los dispositivos tecnológicos cuenten con los certificados emitidos por los organismos sectoriales pertinentes[cite: 230]."
+  },
+  {
+    "id": 184,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "En el curso de formación, las asignaturas de seguridad electrónica y sistema de telecomunicaciones forman parte del área técnica para vigilantes privados y guardias de seguridad.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 9 numeral 2 (Tabla N° 2) y el artículo 10 (Tabla N° 5) de la Resolución Exenta N° 2.183 ubican a seguridad electrónica y sistema de telecomunicaciones en el área técnica para vigilantes privados y guardias de seguridad[cite: 102, 103]."
+  },
+  {
+    "id": 185,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "Los sistemas de registro audiovisual regulados en el Decreto N° 209 deben contar con mecanismos que aseguren la integridad de archivos y metadatos y la trazabilidad de sus cambios o producciones.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 41 del Decreto N° 209 dispone que los registros audiovisuales cuenten con características para asegurar su identificación, fidelidad, integridad de archivos y metadatos y trazabilidad[cite: 206]."
+  },
+  {
+    "id": 186,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Durante un proceso de carga o descarga de valores sin estanco habilitado, debe instalarse al menos una cámara de vigilancia monitoreada que capte imágenes nítidas de la operación y del traslado entre el vehículo blindado y el establecimiento.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 60 del Decreto N° 209 establece esa obligación cuando la entidad emisora o receptora no cuente con estancos[cite: 222]."
+  },
+  {
+    "id": 187,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "La grabación de los dispositivos de registro audiovisual regulados en el Decreto N° 209 debe ser encriptada y permitir su descarga y almacenamiento de modo automático.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 37 del Decreto N° 209 establece que la grabación del dispositivo debe ser encriptada y permitir su descarga y almacenamiento automático[cite: 204]."
+  },
+  {
+    "id": 188,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Las bóvedas de centros de acopio de dinero o valores deben contar con pulsadores de asalto conectados al sistema que Carabineros de Chile disponga para tal efecto.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 64 del Decreto N° 209 exige que las bóvedas cuenten con pulsadores de asalto conectados al sistema dispuesto por Carabineros de Chile, entre otros sistemas electrónicos[cite: 223]."
+  },
+  {
+    "id": 189,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "El software de los sistemas de registro audiovisual de vigilantes privados debe registrar las imágenes y garantizar la seguridad de los registros originales evitando su edición o manipulación indebida.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 38 del Decreto N° 209 dispone que el software cuente con registro de auditoría y garantice la seguridad de los registros originales evitando edición o manipulación indebida[cite: 204, 205]."
+  },
+  {
+    "id": 190,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Las empresas de seguridad electrónica que operan sistemas conectados a una central de Carabineros de Chile no tienen deber alguno de informar a los usuarios sobre el funcionamiento y uso adecuado de los dispositivos.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 43 de la Ley N° 21.659 y el artículo 78 del Decreto N° 209 obligan a las empresas de seguridad electrónica a informar a sus usuarios sobre el funcionamiento del servicio, características técnicas y responsabilidades de uso[cite: 18, 229, 230]."
+  },
+  {
+    "id": 191,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "Las cámaras y equipos de filmación de entidades obligadas deben ubicarse de modo que queden ocultas o debidamente resguardadas de una posible intrusión.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 46 numeral 4 y 65 del Decreto N° 209 disponen que las cámaras y equipos de filmación deben ubicarse ocultas o debidamente resguardadas de posible intrusión[cite: 211, 223]."
+  },
+  {
+    "id": 192,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "El tratamiento de datos de carácter personal en los sistemas creados para cumplir la Ley N° 21.659 se somete a lo dispuesto en la normativa de protección de datos personales.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 6 de la Ley N° 21.659 y el artículo 5 del Decreto N° 209 establecen que el tratamiento de datos personales y los sistemas creados para cumplir la norma se someten a la normativa de protección de datos personales[cite: 4, 183]."
+  },
+  {
+    "id": 193,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "En el transporte de valores aéreo, fluvial, lacustre o marítimo, la autoridad fiscalizadora correspondiente a la DGAC o DIRECTEMAR ejerce las funciones de fiscalización según el caso y coordina las operaciones con las empresas.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 70 y 71 del Decreto N° 209 disponen que en transporte aéreo actúa la DGAC y en fluvial, lacustre o marítimo la Dirección General del Territorio Marítimo y Marina Mercante, de acuerdo con la Ley N° 21.659[cite: 226, 227]."
+  },
+  {
+    "id": 194,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Operación de CCTV, alarmas y protocolos de comunicación",
+    "enunciado": "El monitoreo de los sistemas de filmación de entidades obligadas puede realizarse en línea hacia una central de monitoreo propia o de una empresa externa contratada, previa autorización de la Subsecretaría de Prevención del Delito.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 4 del Decreto N° 209 establece que el sistema de grabación estará conectado en línea a una central de monitoreo propia o de una empresa externa contratada, previa autorización de la Subsecretaría de Prevención del Delito[cite: 212]."
+  },
+  {
+    "id": 195,
+    "pagina": "temario",
+    "area": "Técnica y Operativa",
+    "tematica": "Vigilancia y comunicaciones",
+    "unidad": "Confidencialidad y resguardo de registros e información",
+    "enunciado": "Los registros de los sistemas de filmación de entidades obligadas no requeridos en causas o procesos que no sean destruidos en los plazos legales pueden entregarse libremente a cualquier particular que pida verlos.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 48 numeral 4 de la Ley N° 21.659 prohíbe suministrar información a terceros salvo las excepciones legales, y el artículo 46 numeral 4 del Decreto N° 209 regula el resguardo y entrega ante requerimientos de autoridades competentes[cite: 22, 212]."
+  },
+  {
+    "id": 196,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "De acuerdo con la Resolución Exenta N° 2.183, la asignatura de primeros auxilios se imparte siempre de forma presencial.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 5 de la Resolución Exenta N° 2.183 (2025) y el artículo 107 del Decreto N° 209 disponen que la asignatura de primeros auxilios —junto con técnicas de reducción y, para vigilantes privados, conocimiento de arma y tiro— será siempre presencial."
+  },
+  {
+    "id": 197,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "La seguridad de la escena y las precauciones universales frente a sangre y fluidos corporales forman parte de los contenidos mínimos de primeros auxilios en la Resolución Exenta N° 2.183.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letras d) y e) de la Resolución Exenta N° 2.183 incluye expresamente las precauciones universales con sangre y fluidos corporales y la seguridad en la escena dentro de primeros auxilios."
+  },
+  {
+    "id": 198,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "La evaluación inicial de un lesionado o enfermo incluye reconocer condiciones básicas como estado de conciencia, frecuencia cardíaca (pulso), frecuencia respiratoria y temperatura corporal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letra c) de la Resolución Exenta N° 2.183 contempla el ABC de primeros auxilios y la identificación de condiciones básicas como estado de conciencia, pulso, frecuencia respiratoria y temperatura corporal."
+  },
+  {
+    "id": 199,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Si una persona sufre una lesión o afección tras utilizarse un elemento defensivo, no es necesario considerar la atención de primeros auxilios ni el resguardo de su integridad.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 12 numeral 5 letra b) de la Resolución Exenta N° 2.183 destaca expresamente el propósito de los primeros auxilios con énfasis en brindarlos si se ha utilizado un elemento defensivo, además del deber de respetar y proteger los derechos humanos y la integridad física (Art. 4 N° 5 Ley N° 21.659)."
+  },
+  {
+    "id": 200,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "La atención básica ante heridas, shock asociado a fracturas, hemorragias y quemaduras, así como la reanimación cardiopulmonar (RCP), integran el programa de primeros auxilios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letras f) y h) de la Resolución Exenta N° 2.183 incluye la atención básica ante heridas, shock vinculado a fracturas, hemorragias y quemaduras, y la reanimación cardiopulmonar."
+  },
+  {
+    "id": 201,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El programa de primeros auxilios en la Resolución Exenta N° 2.183 contempla la forma de actuar ante atragantamiento, obstrucción de la vía aérea, convulsiones, intoxicación, fatiga/desmayo, hipotermia, sofocamiento y accidentes oculares.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letra g) de la Resolución Exenta N° 2.183 enumera expresamente todas esas situaciones dentro de la forma de actuar en primeros auxilios."
+  },
+  {
+    "id": 202,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Ingresar a una escena con riesgo eléctrico activo o derrame peligroso sin evaluar previamente la seguridad de la escena es el primer paso recomendado en primeros auxilios.",
+    "respuestaCorrecta": false,
+    "explicacion": "La seguridad de la escena es previa a la intervención directa para evitar sumar nuevas víctimas o accidentes; la Resolución Exenta N° 2.183 considera la seguridad de la escena como un eje central de primeros auxilios."
+  },
+  {
+    "id": 203,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El botiquín de primeros auxilios y el traslado del accidentado forman parte de los contenidos mínimos de la asignatura de primeros auxilios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letras i) y j) de la Resolución Exenta N° 2.183 incluye expresamente el botiquín de primeros auxilios y el traslado del accidentado."
+  },
+  {
+    "id": 204,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "En la Ley N° 21.659, los empleadores deben cumplir con las obligaciones y cotizaciones por accidentes del trabajo y enfermedades profesionales de la Ley N° 16.744, además del seguro de vida correspondiente.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 29 de la Ley N° 21.659 y los artículos 88 y 99 del Decreto N° 209 establecen las obligaciones de seguro de vida y remiten a la Ley N° 16.744 sobre Accidentes del Trabajo y Enfermedades Profesionales."
+  },
+  {
+    "id": 205,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Según el Decreto N° 209, el seguro de vida para guardias de seguridad o porteros/nocheros/rondines no puede ser inferior a 132 UF (y 250 UF si el guardia se desempeña en entidad obligada a sistema de vigilancia privada).",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 88 y 99 del Decreto N° 209 fijan el monto mínimo en 132 UF, elevándose a 250 UF cuando el guardia de seguridad presta servicios en una entidad obligada a mantener un sistema de vigilancia privada."
+  },
+  {
+    "id": 206,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "El ABC de los primeros auxilios psicológicos está contemplado dentro de los contenidos de la asignatura de primeros auxilios en la Resolución Exenta N° 2.183.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letra k) de la Resolución Exenta N° 2.183 incorpora expresamente el ABC de primeros auxilios psicológicos."
+  },
+  {
+    "id": 207,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "Ante una persona afectada por una situación de crisis o violencia, cuestionar su relato o emitir juicios sobre su conducta favorece la recuperación y cumple con la ley.",
+    "respuestaCorrecta": false,
+    "explicacion": "La Ley N° 21.675 (Arts. 30 y 32) exige evitar o disminuir la victimización secundaria y prohíbe enjuiciar, estigmatizar o cuestionar a la víctima por su relato, conductas o estilo de vida."
+  },
+  {
+    "id": 208,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "En la atención de víctimas de violencia de género, la Ley N° 21.675 considera como uno de sus objetivos facilitar el acceso a los servicios de salud física y mental y asegurar el resguardo de la víctima.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 16 numerales 1 y 5 de la Ley N° 21.675 establece entre los objetivos de atención y protección otorgar acceso a salud física y mental y adoptar medidas de seguridad y resguardo de las víctimas."
+  },
+  {
+    "id": 209,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "Cuando se atiende a personas en situación de vulnerabilidad, niños, niñas o adolescentes o personas con discapacidad, debe respetarse su dignidad y evitar cualquier trato cruel, inhumano o degradante.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 4 numeral 5 de la Ley N° 21.659 obliga a respetar y proteger los derechos humanos y libertades fundamentales, especialmente en personas en situación de vulnerabilidad, NNA y personas con discapacidad."
+  },
+  {
+    "id": 210,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "El primer apoyo psicológico y la contención emocional a personas afectadas buscan calmar y orientar sin invadir su intimidad ni vulnerar sus derechos.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Resolución Exenta N° 2.183 vincula la contención y el primer apoyo psicológico con el manejo de personas en crisis y la preservación de su integridad y dignidad."
+  },
+  {
+    "id": 211,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Los cursos de formación de guardias de seguridad contemplan un mínimo de 90 horas pedagógicas, incluyendo horas teóricas y prácticas en asignaturas como primeros auxilios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 8 numeral 2 y el artículo 10 (Tabla N° 5) de la Resolución Exenta N° 2.183 establecen un mínimo de noventa horas pedagógicas para el curso de formación de guardias de seguridad, con horas teóricas y prácticas en primeros auxilios."
+  },
+  {
+    "id": 212,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "La asignatura de primeros auxilios en los cursos de capacitación en seguridad privada puede impartirse válidamente en modalidad 100 % telemática sin clases presenciales.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 5 de la Resolución Exenta N° 2.183 y el artículo 107 del Decreto N° 209 establecen que la asignatura de primeros auxilios es siempre presencial."
+  },
+  {
+    "id": 213,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "En situaciones de emergencia, mantener una comunicación clara y calmada con las personas afectadas ayuda a prevenir el descontrol emocional y el pánico.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Resolución Exenta N° 2.183 (Art. 12 N° 6, letras i, j y k) aborda el control de la emergencia, las habilidades de comunicación y las reacciones del público ante crisis para evitar el descontrol."
+  },
+  {
+    "id": 214,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Un guardia de seguridad reemplaza a los servicios médicos de urgencia y está facultado para emitir diagnósticos médicos formales o prescribir medicamentos.",
+    "respuestaCorrecta": false,
+    "explicacion": "Los primeros auxilios corresponden a una atención básica e inicial ante un accidente, agresión o afección natural mientras se coordina o acude la asistencia médica o de emergencia correspondiente; no equivalen a un diagnóstico ni a un tratamiento médico especializado."
+  },
+  {
+    "id": 215,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Coordinar oportunamente con los organismos de emergencia (como Ambulancia, Bomberos o Carabineros) es parte de una respuesta ordenada ante incidentes con lesionados.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Resolución Exenta N° 2.183 contempla el conocimiento de los organismos de emergencia y sus funciones y los enlaces de importancia (Ambulancia, Bomberos y Carabineros de Chile)."
+  },
+  {
+    "id": 216,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "Si una víctima de violencia de género es una niña o adolescente y se advierte vulneración o violencia que la afecta, debe procederse a su derivación a los órganos competentes conforme a la normativa de niñez y adolescencia.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Ley N° 21.675 (Arts. 5 y 20) dispone la derivación de niños, niñas o adolescentes a los órganos competentes conforme a la Ley N° 21.430 y la Ley N° 21.302 según corresponda."
+  },
+  {
+    "id": 217,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El uso de guantes y elementos de barrera frente a sangre y fluidos corporales es una medida de precaución universal básica en la atención inicial.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letra d) de la Resolución Exenta N° 2.183 contempla las precauciones universales con sangre y fluidos corporales dentro de los primeros auxilios."
+  },
+  {
+    "id": 218,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "En la atención de víctimas de violencia sexual, la Ley N° 21.675 ordena procurar eliminar o reducir la victimización secundaria y resguardar la intimidad y privacidad de la afectada.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 19 y 51 de la Ley N° 21.675 establecen la reducción o eliminación de la victimización secundaria y el resguardo de la intimidad y privacidad de las víctimas."
+  },
+  {
+    "id": 219,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Verificar si una persona responde y respira forma parte de la valoración básica inicial antes de definir las medidas de auxilio.",
+    "respuestaCorrecta": true,
+    "explicacion": "El ABC de primeros auxilios y la identificación de condiciones básicas como estado de conciencia y frecuencia respiratoria integran el contenido mínimo del curso según la Resolución Exenta N° 2.183."
+  },
+  {
+    "id": 220,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "Durante una situación de crisis en un recinto, gritar o confrontar agresivamente a personas alteradas facilita calmar el ambiente.",
+    "respuestaCorrecta": false,
+    "explicacion": "La Resolución Exenta N° 2.183 enfatiza el manejo de crisis, la comunicación calmada/asertiva y la contención adecuada para evitar el descontrol emocional y el pánico."
+  },
+  {
+    "id": 221,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El curso de perfeccionamiento para guardias de seguridad también refuerza los contenidos básicos de primeros auxilios y reanimación cardiopulmonar.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 17 y 19 numeral 5 de la Resolución Exenta N° 2.183 contemplan el refuerzo de primeros auxilios y simulación de reanimación cardiopulmonar en el curso de perfeccionamiento."
+  },
+  {
+    "id": 222,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El curso de especialización para guardias de seguridad (en entidades de riesgo medio o alto) refuerza la identificación de condiciones básicas de un lesionado o enfermo, con énfasis en brindar primeros auxilios si se usó un elemento defensivo.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 25 numeral 5 letra a) de la Resolución Exenta N° 2.183 establece expresamente ese refuerzo en el curso de especialización."
+  },
+  {
+    "id": 223,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "En la Ley N° 21.675, las personas adultas mayores, embarazadas, personas con discapacidad y menores de 18 años son considerados dentro de las situaciones de especial vulnerabilidad.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 33 de la Ley N° 21.675 señala expresamente esos grupos dentro de las situaciones de especial vulnerabilidad a cautelar."
+  },
+  {
+    "id": 224,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El seguro de vida exigido por el Decreto N° 209 cubre los riesgos a los que esté expuesto el trabajador siempre que el siniestro ocurra con motivo u ocasión del desempeño de sus labores, cumpla los requisitos legales y mantenga relación laboral vigente.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 42, 88 y 99 del Decreto N° 209 establecen esas tres condiciones para la cobertura del seguro de vida."
+  },
+  {
+    "id": 225,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "Difundir imágenes o datos personales de una persona herida o afectada por un incidente en redes sociales o grupos de mensajería sin autorización legal está permitido si se hace para comentar lo ocurrido.",
+    "respuestaCorrecta": false,
+    "explicacion": "La Ley N° 21.659 (Arts. 35 N° 1 y 48 N° 4) prohíbe suministrar información a terceros salvo excepciones legales, y las leyes N° 19.628 y N° 21.675 protegen los datos personales y la privacidad."
+  },
+  {
+    "id": 226,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Conocer la forma de actuar ante convulsiones, intoxicación y desmayo forma parte de la atención básica contemplada en primeros auxilios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letra g) de la Resolución Exenta N° 2.183 incluye expresamente la forma de actuar ante convulsiones, intoxicación y fatiga y desmayo."
+  },
+  {
+    "id": 227,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El curso de formación para porteros, nocheros, rondines y similares (de 60 horas pedagógicas) también incluye la asignatura de primeros auxilios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 9 numeral 4 (Tabla N° 4) y el artículo 11 (Tabla N° 6) de la Resolución Exenta N° 2.183 contemplan primeros auxilios para porteros, nocheros, rondines u otros de similar carácter."
+  },
+  {
+    "id": 228,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "Tratar con respeto y sin discriminación a cualquier persona que requiera auxilio es coherente con el deber de proteger los derechos humanos y la Ley N° 20.609.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 4 numeral 5 de la Ley N° 21.659 y la Ley N° 20.609 exigen respeto a los derechos humanos, trato digno y no discriminación arbitraria."
+  },
+  {
+    "id": 229,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El manejo básico de hemorragias y quemaduras está considerado dentro de los primeros auxilios en el programa de capacitación.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letra f.3) de la Resolución Exenta N° 2.183 menciona el shock que se relaciona con fracturas, hemorragias y quemaduras como parte de la atención básica."
+  },
+  {
+    "id": 230,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "Si una mujer denuncia violencia de género ante un órgano o persona obligada a denunciar según la norma aplicable, debe entregársele información sobre las instituciones de atención y protección.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 18 y 20 de la Ley N° 21.675 disponen entregar a la víctima información sobre las instituciones dedicadas a la atención y protección ante casos de violencia de género."
+  },
+  {
+    "id": 231,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "El capacitador de la asignatura de primeros auxilios debe contar con título profesional o técnico de nivel superior en alguna carrera del área de la salud conforme al Decreto N° 209.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 105 numeral 5 del Decreto N° 209 exige haber obtenido un título profesional o técnico de nivel superior en alguna carrera del área de la salud para impartir primeros auxilios."
+  },
+  {
+    "id": 232,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Una vez aprobado el examen del curso de capacitación ante Carabineros de Chile, la certificación es entregada por la Subsecretaría de Prevención del Delito.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 60 de la Ley N° 21.659 y el artículo 60 de la Resolución Exenta N° 2.183 disponen que la Subsecretaría de Prevención del Delito entrega la certificación tras aprobar el examen ante Carabineros de Chile."
+  },
+  {
+    "id": 233,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "La victimización secundaria consiste en evitar cualquier molestia o perjuicio adicional a la víctima durante el proceso de atención.",
+    "respuestaCorrecta": false,
+    "explicacion": "Es lo opuesto: la victimización secundaria corresponde a perturbaciones o maltratos adicionales que sufre la víctima en su interacción con instituciones o procedimientos, y la ley ordena evitarla o disminuirla (Art. 30 N° 2 Ley N° 21.675)."
+  },
+  {
+    "id": 234,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Evaluación inicial, seguridad de la escena y signos vitales",
+    "enunciado": "Conocer la forma de actuar ante hipotermia, sofocamiento y accidentes oculares integra los contenidos de primeros auxilios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 5 letra g) de la Resolución Exenta N° 2.183 incluye expresamente enfriamiento o hipotermia, sofocamiento y accidentes oculares."
+  },
+  {
+    "id": 235,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Primeros auxilios",
+    "unidad": "Contención básica física y emocional ante crisis",
+    "enunciado": "En la Ley N° 21.675, la confidencialidad sobre el nombre, domicilio, teléfono y datos de una víctima de violencia sexual es un derecho protegido, y es irrenunciable para víctimas menores de 18 años.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 51 numeral 3 de la Ley N° 21.675 consagra el derecho a la reserva de intimidad, privacidad y datos de contacto, estableciendo que es irrenunciable para víctimas menores de 18 años."
+  },
+  {
+    "id": 236,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "La prevención de riesgos y el control de emergencias forman parte del área técnica en el plan de estudios de la Resolución Exenta N° 2.183, y se integran al ámbito preventivo y de apoyo de tu banco de preguntas.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Resolución Exenta N° 2.183 incluye la prevención de riesgos, la protección contra incendios y el control general de emergencias dentro de la formación obligatoria del personal de seguridad privada[cite: 103, 108, 109]."
+  },
+  {
+    "id": 237,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "La asignatura de prevención de riesgos de la Resolución Exenta N° 2.183 contempla la protección contra incendios, incluyendo causas de incendio, métodos de extinción, prevención, elementos de combate y brigadas de prevención.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letra g) de la Resolución Exenta N° 2.183 enumera expresamente estos contenidos dentro de la protección contra incendios[cite: 108]."
+  },
+  {
+    "id": 238,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "En el programa de capacitación, el control general de emergencias aborda conceptos de emergencia, catástrofes, desastres y crisis, así como criterios y procedimientos de actuación.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letras h) e i) de la Resolución Exenta N° 2.183 contempla estos conceptos y procedimientos dentro del control de emergencias[cite: 109]."
+  },
+  {
+    "id": 239,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Conocer las vías de evacuación, puntos de encuentro y zonas seguras es parte fundamental de la prevención y respuesta ante emergencias en una instalación.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Resolución Exenta N° 2.183 (Art. 12 N° 8 letra a.5 y N° 6 letra i.7) considera las vías de evacuación, puntos de encuentro e identificación de zonas seguras como elementos clave en recintos y emergencias[cite: 109, 110]."
+  },
+  {
+    "id": 240,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "En casos de sismo o incendio, las puertas con control electrónico y detector de metales de accesos exteriores en entidades obligadas deben contar con fuente de energía independiente y accionamiento mecánico para evacuar.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 numeral 3 del Decreto N° 209 exige que dichas puertas dispongan de fuente de alimentación de energía independiente y puedan accionarse mecánicamente para garantizar la evacuación en caso de sismo o incendio[cite: 211]."
+  },
+  {
+    "id": 241,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Bloquear o mantener cerradas sin posibilidad de apertura las salidas o vías de evacuación durante una emergencia facilita el desplazamiento seguro de las personas.",
+    "respuestaCorrecta": false,
+    "explicacion": "Obstaculizar o impedir la evacuación compromete gravemente la seguridad de las personas; la normativa y los planes de emergencia exigen vías y salidas adecuadas y operativas para evacuar en caso de emergencia[cite: 30, 32, 211]."
+  },
+  {
+    "id": 242,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "En la seguridad electrónica de la Resolución Exenta N° 2.183, se estudian detectores de incendio como detectores de humo, calor, llama y gas, además de centrales de evacuación.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 9 letras c) y e.2) de la Resolución Exenta N° 2.183 incluye detectores de humo, calor, llama y gas y centrales de evacuación dentro de la asignatura de seguridad electrónica[cite: 111]."
+  },
+  {
+    "id": 243,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Las alarmas de asalto de entidades obligadas deben ser independientes de las alarmas de incendio, robo u otras.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 32 numeral 1 de la Ley N° 21.659 y el artículo 46 numeral 1 del Decreto N° 209 disponen que las alarmas de asalto sean independientes de las de incendio, robo u otras[cite: 14, 210]."
+  },
+  {
+    "id": 244,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Las bóvedas de centros de acopio de valores deben contar con detectores de incendio, detector de humo y calor conectado al panel de alarma y extintores del tipo y cantidad suficientes.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 64 del Decreto N° 209 exige que las bóvedas cuenten con detectores de incendio, detector de humo y calor conectado al panel de alarma del centro de acopio y extintores suficientes[cite: 223]."
+  },
+  {
+    "id": 245,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "En un evento masivo, el plan de seguridad debe incluir los sistemas de alarmas para evacuación en caso de emergencia, si existieren, y las medidas de prevención de riesgos y accidentes.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 72 numerales 5 y 7 de la Ley N° 21.659 contempla expresamente estos elementos como parte del plan de seguridad del evento masivo[cite: 32]."
+  },
+  {
+    "id": 246,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Los asistentes a un evento masivo tienen el deber de seguir las instrucciones que imparta el responsable de seguridad para la correcta aplicación del plan de seguridad, principalmente en casos de emergencia.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 69 numeral 5 de la Ley N° 21.659 establece expresamente este deber de los asistentes a un evento masivo[cite: 29]."
+  },
+  {
+    "id": 247,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "En la asignatura de sistema de telecomunicaciones de la Resolución Exenta N° 2.183, se consideran como enlaces de importancia a Ambulancia, Bomberos y Carabineros de Chile.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 10 letra b.6) de la Resolución Exenta N° 2.183 señala expresamente los enlaces de importancia: Ambulancia, Bomberos y Carabineros de Chile[cite: 112]."
+  },
+  {
+    "id": 248,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "En el estudio de seguridad de entidades con sistema de vigilancia privada, debe detallarse la estructura del organismo interno y las acciones de contingencia ante emergencias o la eventual comisión de ilícitos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 18 numeral 2 de la Ley N° 21.659 y el artículo 15 del Decreto N° 209 exigen incluir el detalle de la estructura del organismo de seguridad interno y las acciones de contingencia ante emergencias o ilícitos[cite: 8, 9, 190]."
+  },
+  {
+    "id": 249,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "El protocolo conjunto de dos o más entidades obligadas que comparten infraestructuras debe definir la actuación conjunta de las entidades y su personal de seguridad ante una emergencia.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 18 numeral 6 del Decreto N° 209 exige definir la actuación conjunta de las entidades y su personal de seguridad en caso de enfrentar una emergencia que afecte a una o más entidades que suscriban el protocolo[cite: 192, 193]."
+  },
+  {
+    "id": 250,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "Durante una emergencia de incendio o accidente grave, el personal de seguridad privada debe entorpecer o retrasar el acceso de Bomberos, Ambulancia o Carabineros al recinto.",
+    "respuestaCorrecta": false,
+    "explicacion": "El rol coadyuvante y colaborativo exige facilitar la coordinación y actuación de las autoridades y servicios de emergencia según sus competencias, además de que oponerse u obstaculizar a la autoridad fiscalizadora es infracción gravísima (Art. 94 N° 7 Ley N° 21.659)[cite: 3, 40]."
+  },
+  {
+    "id": 251,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "La Resolución Exenta N° 2.183 menciona la Ley N° 16.744 sobre Accidentes del Trabajo y Enfermedades Profesionales dentro de la normativa de prevención de riesgos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letra a.1) de la Resolución Exenta N° 2.183 incluye expresamente la Ley N° 16.744 dentro de la normativa de prevención de riesgos[cite: 108]."
+  },
+  {
+    "id": 252,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "En el curso de formación, las inspecciones de seguridad planeadas y las observaciones de seguridad planeadas forman parte de las técnicas preventivas en prevención de riesgos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letras c), d) y e) de la Resolución Exenta N° 2.183 contempla las inspecciones y observaciones de seguridad planeadas como técnicas preventivas[cite: 108]."
+  },
+  {
+    "id": 253,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "La investigación de accidentes según la Resolución Exenta N° 2.183 comprende etapas como recopilación de información, análisis de causas y adopción de medidas correctivas.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letra f) de la Resolución Exenta N° 2.183 detalla esas etapas dentro de la investigación de accidentes[cite: 108]."
+  },
+  {
+    "id": 254,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "En la reacción del público ante una emergencia, la Resolución Exenta N° 2.183 aborda fenómenos como el miedo y el pánico, así como técnicas de manejo de personas y grupos para restablecer el equilibrio.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letras j) y k) de la Resolución Exenta N° 2.183 trata el descontrol emocional, el manejo de personas y grupos en emergencia y el miedo y el pánico[cite: 109]."
+  },
+  {
+    "id": 255,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "La asignatura de seguridad de las instalaciones de la Resolución Exenta N° 2.183 incluye procedimientos ante riesgos eléctricos, explosivos, robos y evacuaciones.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 8 letra e.2) de la Resolución Exenta N° 2.183 incluye expresamente estos procedimientos[cite: 111]."
+  },
+  {
+    "id": 256,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Si un extintor o equipo de emergencia está vencido, obstruido o dañado durante una inspección preventiva, no corresponde reportarlo porque es tarea exclusiva de un auditor externo.",
+    "respuestaCorrecta": false,
+    "explicacion": "Las inspecciones preventivas y la detección de condiciones inseguras o deficiencias son parte de la prevención y deben informarse oportunamente para su corrección[cite: 108, 195]."
+  },
+  {
+    "id": 257,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "Los organizadores de eventos masivos deben adoptar las medidas de prevención y protección de riesgos inherentes a la actividad y aquellas adicionales que disponga la Delegación Presidencial Regional respectiva.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 70 numeral 1 de la Ley N° 21.659 impone expresamente este deber a los organizadores de eventos masivos[cite: 30]."
+  },
+  {
+    "id": 258,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Para autorizar un evento masivo, el plan de seguridad debe incluir un informe sobre medidas de prevención de riesgos y accidentes evacuado por un prevencionista de riesgos previa visita al lugar.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 72 numeral 7 de la Ley N° 21.659 exige que las medidas de prevención de riesgos y accidentes consten en un informe evacuado por un prevencionista de riesgos previa visita al lugar[cite: 32]."
+  },
+  {
+    "id": 259,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "Al revisar una solicitud de autorización de evento masivo, la Delegación Presidencial Regional oficia, entre otros organismos, a la autoridad fiscalizadora, municipalidad, autoridad sanitaria (SEREMI de Salud) y SEC cuando corresponda.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 74 de la Ley N° 21.659 regula este oficio a la autoridad fiscalizadora, municipalidad y organismos públicos competentes como la autoridad sanitaria o la Superintendencia de Electricidad y Combustibles[cite: 33, 34]."
+  },
+  {
+    "id": 260,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "El capacitador de la asignatura de prevención de riesgos debe contar con título profesional o técnico de nivel superior en prevención de riesgos con la resolución de la SEREMI de Salud correspondiente.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 105 numeral 6 del Decreto N° 209 exige título profesional o técnico de nivel superior en prevención de riesgos con la correspondiente resolución de la Secretaría Regional Ministerial de Salud[cite: 246]."
+  },
+  {
+    "id": 261,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "El curso de perfecciónamiento para guardias de seguridad refuerza las técnicas preventivas y el control general de emergencias.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 19 numeral 6 de la Resolución Exenta N° 2.183 dispone reforzar causas y consecuencias de accidentes, técnicas preventivas, control general de emergencias y reacciones del público[cite: 116]."
+  },
+  {
+    "id": 262,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "El curso de especialización para guardias de seguridad refuerza la prevención de riesgos e incorpora la unidad de observaciones planeadas.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 25 numeral 6 de la Resolución Exenta N° 2.183 establece reforzar los contenidos del curso de perfeccionamiento e incorporar la unidad temática de observaciones planeadas[cite: 119]."
+  },
+  {
+    "id": 263,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "Cuando ocurre un delito o un incidente relevante durante una emergencia o en un recinto, debe conservarse y ponerse a disposición de las autoridades los antecedentes o pruebas y denunciarse dentro de las 24 horas si reviste caracteres de delito.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 4 numerales 3 y 4 de la Ley N° 21.659 y el artículo 3 del Decreto N° 209 imponen conservar antecedentes/pruebas y denunciar hechos que revistan caracteres de delito dentro de las veinticuatro horas siguientes[cite: 3, 182]."
+  },
+  {
+    "id": 264,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "El uso de elementos de protección personal (EPP) y el respeto a las medidas de prevención de riesgos son irrelevantes frente a condiciones o acciones inseguras en el lugar de trabajo.",
+    "respuestaCorrecta": false,
+    "explicacion": "La prevención de riesgos laborales busca precisamente controlar riesgos, accidentes y enfermedades profesionales y promover entornos de trabajo seguros y saludables (Resolución Exenta N° 2.183, Art. 12 N° 6)[cite: 107, 108]."
+  },
+  {
+    "id": 265,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "En una evacuación, orientar de manera ordenada hacia las salidas y zonas seguras sin generar aglomeraciones peligrosas favorece la protección de las personas.",
+    "respuestaCorrecta": true,
+    "explicacion": "La Resolución Exenta N° 2.183 aborda la actuación y comunicación en emergencias, la identificación de zonas seguras y el manejo de personas y grupos para evitar el descontrol[cite: 109]."
+  },
+  {
+    "id": 266,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "El curso de formación para porteros, nocheros, rondines y similares (de 60 horas pedagógicas) incluye la asignatura de prevención de riesgos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 9 numeral 2 (Tabla N° 2) y el artículo 11 (Tabla N° 6) de la Resolución Exenta N° 2.183 contemplan prevención de riesgos para porteros, nocheros, rondines u otros de similar carácter[cite: 102, 103]."
+  },
+  {
+    "id": 267,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "En una situación de emergencia, la toma de decisiones bajo presión de tiempo y el conocimiento de las funciones de los organismos de emergencia son parte de los contenidos de control de emergencias.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letra i) de la Resolución Exenta N° 2.183 incluye expresamente el comportamiento de grupos, la toma de decisiones bajo presión de tiempo y los organismos de emergencia y sus funciones[cite: 109]."
+  },
+  {
+    "id": 268,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Los factores humanos, actitudes y comportamientos influyen en la ocurrencia de accidentes y en las reacciones ante emergencias según la Resolución Exenta N° 2.183.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 6 letras h) y j) de la Resolución Exenta N° 2.183 considera las causas de accidentes vinculadas a factores humanos, actitudes y comportamientos y los fenómenos del descontrol emocional[cite: 109]."
+  },
+  {
+    "id": 269,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Coordinación con equipos de emergencia",
+    "enunciado": "Las normas sobre eventos masivos en la Ley N° 21.659 se aplican sin perjuicio de las medidas y fiscalizaciones que efectúen Carabineros de Chile, la autoridad sanitaria, la SEC u otro organismo competente.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 76 de la Ley N° 21.659 establece expresamente que las normas del Título IV se aplican sin perjuicio de las medidas y fiscalizaciones de Carabineros de Chile, la autoridad sanitaria, la SEC u otro organismo con competencia legal[cite: 35]."
+  },
+  {
+    "id": 270,
+    "pagina": "temario",
+    "area": "Prevención y Apoyo",
+    "tematica": "Incendios y emergencias",
+    "unidad": "Principios de prevención, extinción y planes de evacuación",
+    "enunciado": "Una vez ocurrido un incendio o emergencia grave con indicios de delito, está permitido ingresar a alterar la zona afectada antes de que se resguarden los antecedentes y la escena según corresponda.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 4 numeral 3 de la Ley N° 21.659 obliga a conservar y poner a disposición de las autoridades los antecedentes, instrumentos, efectos y pruebas, y el artículo 94 numeral 6 sanciona como infracción gravísima vulnerar los sitios del suceso del artículo 83 del Código Procesal Penal[cite: 3, 40]."
+  },
+  {
+    "id": 271,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "La Ley N° 21.659 prohíbe expresamente a los guardias de seguridad, porteros, nocheros, rondines y conserjes usar armas en el cumplimiento de su cometido, sin perjuicio de los elementos defensivos autorizados.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 de la Ley N° 21.659 prohíbe a guardias de seguridad, porteros, nocheros, rondines, conserjes u otros de similar carácter usar armas en su cometido, calificando su incumplimiento como infracción gravísima."
+  },
+  {
+    "id": 272,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "Los empleadores pueden proporcionar a los guardias de seguridad objetos cortantes o punzantes o armas de fuego reguladas en la Ley N° 17.798 si el recinto es de alto riesgo.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 53 de la Ley N° 21.659 y el artículo 93 del Decreto N° 209 prohíben a los empleadores proporcionar máquinas, instrumentos, utensilios u objetos cortantes o punzantes, armas de fuego y elementos de la Ley N° 17.798, prohibiendo su uso y porte a todo guardia sin distinción."
+  },
+  {
+    "id": 273,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "Los guardias de seguridad deben contar con elementos defensivos y de protección proporcionales a la función y nivel de riesgo de la entidad donde se desempeñan, constando en la directiva de funcionamiento autorizada.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 53 de la Ley N° 21.659 y el artículo 93 del Decreto N° 209 establecen que los elementos defensivos y de protección deben ser proporcionales a la función y nivel de riesgo y constar en la directiva de funcionamiento aprobada por la Subsecretaría de Prevención del Delito."
+  },
+  {
+    "id": 274,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "Según el artículo 93 del Reglamento (Decreto N° 209), los guardias de seguridad deben contar como elemento mínimo con un chaleco anticortes, sin perjuicio de otros elementos adicionales que disponga fundadamente la Subsecretaría.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 93 del Decreto N° 209 dispone que los guardias de seguridad deberán contar como elemento mínimo con un chaleco anticortes (certificado según NIJ 0115.00), pudiendo disponerse elementos adicionales según el nivel de riesgo y la directiva de funcionamiento."
+  },
+  {
+    "id": 275,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "El empleador puede exigir al guardia de seguridad que compre por su cuenta los elementos defensivos o descontar su valor de la remuneración del trabajador.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 93 del Decreto N° 209 prohíbe expresamente que el empleador exija al guardia que proporcione estos elementos o deduzca, retenga o compense suma alguna de su remuneración, siendo de su exclusivo cargo y costo."
+  },
+  {
+    "id": 276,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "Al término de la jornada de trabajo, el guardia de seguridad debe restituir los elementos defensivos a la persona designada por el empleador para su custodia en un lugar cerrado con garantías suficientes de seguridad.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 93 del Decreto N° 209 establece esa obligación de restitución al término de la jornada en un lugar cerrado y seguro dentro del recinto informado."
+  },
+  {
+    "id": 277,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "De acuerdo con la Resolución Exenta N° 2.183, la asignatura de técnicas de reducción se imparte siempre de forma presencial.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 5 de la Resolución Exenta N° 2.183 (2025) y el artículo 107 del Decreto N° 209 disponen que la asignatura de técnicas de reducción será siempre presencial."
+  },
+  {
+    "id": 278,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "Las técnicas de reducción en la capacitación de seguridad privada buscan ser adecuadas y proporcionadas al peligro actual o inminente en casos de legítima defensa propia o de terceros.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 11 y el artículo 107 numeral 1 letra l) del Decreto N° 209 definen que las técnicas de reducción deben ser adecuadas y proporcionadas al peligro actual o inminente frente a legítima defensa propia o de terceros."
+  },
+  {
+    "id": 279,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "En la formación de técnicas de reducción según la Resolución Exenta N° 2.183, se incluye distinguir maniobras prohibidas y priorizar la desescalada del conflicto antes de la confrontación física.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 11 letras a), b), i) y j) de la Resolución Exenta N° 2.183 contempla la evaluación de riesgo, desescalada verbal y no verbal, distinción de maniobras prohibidas y manejo cuidadoso con personas de especial protección."
+  },
+  {
+    "id": 280,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "Frente a una situación de tensión, recurrir de inmediato a la fuerza física sin intentar desescalar ni evaluar la distancia preventiva es el criterio recomendado en el curso.",
+    "respuestaCorrecta": false,
+    "explicacion": "La Resolución Exenta N° 2.183 prioriza la evaluación de riesgo, la distancia preventiva y las técnicas de desescalada verbal y no verbal para evitar la confrontación física y actuar de forma proporcional."
+  },
+  {
+    "id": 281,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "En el examen práctico de técnicas de reducción regulado en la Resolución Exenta N° 2.183, se evalúan conductas como técnicas de bloqueo, reducción e inmovilización, forma apropiada de dar golpes de puño y pie y distancia preventiva.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 39 de la Resolución Exenta N° 2.183 enumera expresamente esas cuatro conductas evaluadas en el examen práctico de técnicas de reducción."
+  },
+  {
+    "id": 282,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "En el examen práctico de técnicas de reducción, ejecutar una de las conductas evaluadas en nivel inicial (sin puntaje) importa la reprobación del examen.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 44 numeral 2 de la Resolución Exenta N° 2.183 establece que la ejecución de una de las conductas en nivel inicial importará la reprobación del examen."
+  },
+  {
+    "id": 283,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "El examen práctico de correcto uso de elementos defensivos y de protección evalúa el dominio de esgrima con bastón retráctil y el uso de esposas de seguridad en las posiciones de pie, tendido y de rodillas.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 40 de la Resolución Exenta N° 2.183 señala expresamente estas dos conductas dentro del examen práctico de correcto uso de elementos defensivos y de protección."
+  },
+  {
+    "id": 284,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "Si en el examen práctico de correcto uso de elementos defensivos y de protección una conducta se ejecuta en nivel inicial (generando riesgos o uso incorrecto sin puntaje), el examen se reprueba.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 45 numeral 2 de la Resolución Exenta N° 2.183 dispone que la ejecución de una de las conductas en nivel inicial importará la reprobación del examen."
+  },
+  {
+    "id": 285,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "Los porteros, nocheros, rondines y otros de similar carácter están autorizados en todo caso para portar armas de fuego en el ejercicio de sus funciones.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 56 de la Ley N° 21.659 y el artículo 95 del Decreto N° 209 establecen expresamente que, en caso alguno, estas personas se encuentran autorizadas para tener o portar armas de fuego en el ejercicio de sus funciones."
+  },
+  {
+    "id": 286,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "La Ley N° 21.659 obliga a respetar y proteger los derechos humanos y libertades fundamentales, especialmente en personas en situación de vulnerabilidad, niños, niñas o adolescentes y personas en situación de discapacidad, prohibiendo tratos crueles, inhumanos o degradantes.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 4 numeral 5 de la Ley N° 21.659 impone este deber fundamental en todas las actuaciones."
+  },
+  {
+    "id": 287,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "Los vigilantes privados deben portar armas de fuego exclusivamente en el ejercicio de sus funciones, mientras dure la jornada de trabajo y solo dentro del recinto o área para el cual fueron autorizados.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 26 de la Ley N° 21.659 y el artículo 28 del Decreto N° 209 establecen esa limitación estricta de jornada y recinto para los vigilantes privados."
+  },
+  {
+    "id": 288,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "La manipulación, porte y uso de dispositivos eléctricos de control por parte de vigilantes privados es excepcional y requiere autorización de la Subsecretaría de Prevención del Delito, previo informe de la autoridad fiscalizadora, además de registro audiovisual.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 27 de la Ley N° 21.659 y el artículo 32 del Decreto N° 209 establecen el carácter excepcional, la autorización previa y el sistema de registro audiovisual."
+  },
+  {
+    "id": 289,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "Un guardia de seguridad puede aplicar golpes sin control o en zonas inadecuadas si considera que una persona está molestando en el acceso.",
+    "respuestaCorrecta": false,
+    "explicacion": "La actuación debe regirse por la proporcionalidad, la legalidad y el respeto a los derechos humanos; la Resolución Exenta N° 2.183 sanciona con nivel inicial (reprobatorio en lo práctico) los golpes sin control, con fuerza desmedida o en zonas corporales inadecuadas y prohíbe maniobras prohibidas."
+  },
+  {
+    "id": 290,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "En el curso de especialización para guardias de seguridad (en entidades de riesgo medio o alto), se priorizan las horas prácticas de correcto uso de elementos defensivos y de protección y de técnicas de reducción.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 24 (Tabla N° 9) de la Resolución Exenta N° 2.183 señala expresamente priorizar las horas prácticas en ambas asignaturas para el curso de especialización."
+  },
+  {
+    "id": 291,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "En el curso de especialización de técnicas de reducción, se incorpora el conocimiento de los puntos vitales y de los puntos de presión en el cuerpo humano.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 25 numeral 11 de la Resolución Exenta N° 2.183 dispone reforzar el contenido del curso de perfeccionamiento e incorporar el conocimiento de puntos vitales y puntos de presión."
+  },
+  {
+    "id": 292,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "El capacitador de las asignaturas de correcto uso de elementos defensivos o técnicas de reducción debe cumplir los requisitos establecidos en el artículo 105 del Decreto N° 209.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 104 y 105 numerales 4 y 11 del Decreto N° 209 fijan los requisitos generales y especiales para ejercer como capacitador en dichas asignaturas."
+  },
+  {
+    "id": 293,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "Poseer o almacenar armas sin la autorización respectiva de acuerdo con la legislación vigente está prohibido para las personas naturales y jurídicas reguladas en el Título III de la Ley N° 21.659.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 48 numeral 5 de la Ley N° 21.659 y el artículo 86 numeral 5 del Decreto N° 209 prohíben poseer o almacenar armas sin la autorización respectiva."
+  },
+  {
+    "id": 294,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "El chaleco anticortes mínimo exigido a los guardias de seguridad según el artículo 93 del Decreto N° 209 debe contar con certificación conforme a la normativa técnica NIJ 0115.00.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 93 numeral 1 del Decreto N° 209 establece la certificación conforme a la normativa técnica NIJ 0115.00 y detalla los requisitos de trazabilidad y póliza del fabricante."
+  },
+  {
+    "id": 295,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "Cuando un vigilante privado debe hacer uso de elementos defensivos y de protección o de armas de fuego, debe activar la grabación en su sistema de registro audiovisual a partir del momento que las circunstancias lo permitan.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 40 numeral 3 del Decreto N° 209 contempla expresamente ese supuesto para activar la grabación."
+  },
+  {
+    "id": 296,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "En la Ley N° 21.675, los actos de violencia verbal o física contra el personal de seguridad o asistentes en un evento masivo permiten requerir la presencia de la fuerza pública cuando la situación lo amerite, sin perjuicio de las responsabilidades legales.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 68 de la Ley N° 21.659 consagra el derecho a requerir la presencia de la fuerza pública cuando la situación lo amerite ante actos de violencia verbal o física."
+  },
+  {
+    "id": 297,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "El manejo de situaciones con personas de especial protección debe priorizar siempre su seguridad y el respeto a su integridad.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 12 numeral 11 letra j) de la Resolución Exenta N° 2.183 y el artículo 4 numeral 5 de la Ley N° 21.659 exigen priorizar la seguridad y protección de las personas de especial protección o en situación de vulnerabilidad."
+  },
+  {
+    "id": 298,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "Si una persona es reducida o resulta afectada durante una intervención, omitir la asistencia básica o ignorar su estado de salud es coherente con la función de seguridad privada.",
+    "respuestaCorrecta": false,
+    "explicacion": "La Resolución Exenta N° 2.183 enfatiza brindar primeros auxilios si se ha utilizado un elemento defensivo, y la Ley N° 21.659 obliga a respetar y proteger los derechos humanos y la integridad de las personas."
+  },
+  {
+    "id": 299,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Límites legales, proporcionalidad y resguardo de integridad",
+    "enunciado": "La legítima defensa se extiende tanto a la propia persona como a terceros bajo los requisitos legales, y exige que la reacción defensiva sea proporcionada al peligro actual o inminente.",
+    "respuestaCorrecta": true,
+    "explicacion": "El ordenamiento penal y la formación de seguridad privada (Resolución Exenta N° 2.183) enmarcan la defensa propia o de terceros bajo los requisitos legales y la proporcionalidad frente al riesgo."
+  },
+  {
+    "id": 300,
+    "pagina": "temario",
+    "area": "Operación Defensiva",
+    "tematica": "Elementos defensivos y contención",
+    "unidad": "Prevención de excesos y cumplimiento del marco normativo",
+    "enunciado": "El uso de elementos defensivos por parte del personal de seguridad privada está sujeto a autorización y proporcionalidad, estando estrictamente prohibido portar o usar armas de fuego o cortopunzantes en el caso de los guardias de seguridad.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 53 y 56 de la Ley N° 21.659 y el artículo 93 del Decreto N° 209 fijan el marco de elementos defensivos autorizados y prohíben tajantemente armas de fuego o cortopunzantes a todo guardia de seguridad."
   }
 ]
+```[cite: 1, 96, 178]
+
+---
+
+### Resumen final de tu banco de 300 preguntas
+* **Lotes 1 y 2 (IDs 1–120):** 120 preguntas de *Legal y Normativa* (*Seguridad privada*, *Derecho penal*, *Detención y procedimiento*, y *Constitución y DD.HH.*).
+* **Lote 3 (IDs 121–195):** 75 preguntas de *Técnica y Operativa* (*Seguridad de instalaciones* y *Vigilancia y comunicaciones*).
+* **Lote 4 (IDs 196–270):** 75 preguntas de *Prevención y Apoyo* (*Primeros auxilios* e *Incendios y emergencias*).
+* **Lote 5 (IDs 271–300):** 30 preguntas de *Operación Defensiva* (*Elementos defensivos y contención*)[cite: 1, 96, 178].
+
+Ahora que ya tienes las **300 preguntas** listas para unir en `src/data/preguntas.json`, ¿quieres que revisemos cómo validar el JSON en VS Code y hacer el `push` para publicarlo en Vercel, o prefieres ajustar algún detalle de tu app?
