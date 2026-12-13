@@ -5,9 +5,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
-    "enunciado": "La seguridad privada tiene un carácter preventivo, coadyuvante y complementario de la seguridad pública, destinada a proteger personas, bienes y procesos productivos en un área determinada.",
+    "enunciado": "La seguridad privada se entiende como el conjunto de actividades o medidas preventivas, coadyuvantes y complementarias de la seguridad pública destinadas a proteger personas, bienes y procesos productivos en un área determinada.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 1 de la Ley N° 21.659 define la seguridad privada como el conjunto de actividades o medidas preventivas, coadyuvantes y complementarias de la seguridad pública destinadas a proteger personas, bienes y procesos productivos."
+    "explicacion": "El artículo 1 de la Ley N° 21.659 define la seguridad privada como actividades o medidas preventivas, coadyuvantes y complementarias de la seguridad pública destinadas a la protección de personas, bienes y procesos productivos."
   },
   {
     "id": 2,
@@ -15,9 +15,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
-    "enunciado": "En el régimen de la Ley N° 21.659, Carabineros de Chile es el órgano rector que autoriza a las empresas y emite las credenciales, mientras que la Subsecretaría de Prevención del Delito solo fiscaliza en terreno.",
-    "respuestaCorrecta": false,
-    "explicacion": "Es al revés: la Subsecretaría de Prevención del Delito actúa como órgano rector (autoriza, regula, certifica y emite credenciales), y Carabineros de Chile es la autoridad fiscalizadora."
+    "enunciado": "La Subsecretaría de Prevención del Delito actúa como órgano rector en materia de seguridad privada, mientras que Carabineros de Chile cumple el rol de autoridad fiscalizadora.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 1, 81 y 86 de la Ley N° 21.659 establecen que el Ministerio encargado de la Seguridad Pública, a través de la Subsecretaría de Prevención del Delito, es el órgano rector, y Carabineros de Chile es la autoridad fiscalizadora."
   },
   {
     "id": 3,
@@ -25,9 +25,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
-    "enunciado": "Tratándose de entidades ubicadas en recintos portuarios, aeropuertos u otros espacios sometidos a control militar, marítimo o aeronáutico, las atribuciones de autoridad fiscalizadora corresponden a la autoridad institucional respectiva.",
+    "enunciado": "En recintos portuarios, aeropuertos u otros espacios sometidos a control militar, marítimo o aeronáutico, las atribuciones de autoridad fiscalizadora corresponden a la autoridad institucional respectiva.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 1 de la Ley N° 21.659 y el artículo 128 del Reglamento (D.S. N° 209) disponen que en dichos recintos las atribuciones de autoridad fiscalizadora las ejerce la autoridad militar, marítima o aeronáutica correspondiente."
+    "explicacion": "El artículo 1 y el artículo 86 de la Ley N° 21.659 disponen que en dichos espacios las atribuciones de autoridad fiscalizadora las ejerce la autoridad militar, marítima o aeronáutica correspondiente."
   },
   {
     "id": 4,
@@ -35,9 +35,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
-    "enunciado": "Los cursos de capacitación en seguridad privada finalizan con un examen ante Carabineros de Chile y, una vez aprobado, la Subsecretaría de Prevención del Delito entrega la certificación.",
+    "enunciado": "La Ley N° 21.659 derogó el decreto ley N° 3.607, de 1981, y la ley N° 19.303, además de sus reglamentos complementarios, sin perjuicio de sus disposiciones transitorias.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 60 de la Ley N° 21.659 establece que los cursos finalizan con un examen ante Carabineros de Chile y que, aprobado este, la Subsecretaría de Prevención del Delito otorga la certificación."
+    "explicacion": "El artículo 115 de la Ley N° 21.659 deroga el D.L. N° 3.607 de 1981 y la Ley N° 19.303 y sus reglamentos complementarios, con sujeción a las reglas transitorias de la propia ley."
   },
   {
     "id": 5,
@@ -45,39 +45,39 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
-    "enunciado": "El personal de la Administración del Estado puede realizar actividades de seguridad privada de forma libre sin excepciones legales.",
-    "respuestaCorrecta": false,
-    "explicacion": "El artículo 1 de la Ley N° 21.659 prohíbe al personal de la Administración del Estado realizar actividades de seguridad privada, salvo la excepción de entidades obligadas públicas que deban contar con sistema de vigilancia privada y lo contraten directamente."
+    "enunciado": "Los plazos establecidos en la Ley N° 21.659 y en su Reglamento (Decreto N° 209), salvo disposición expresa en contrario, se computan en días hábiles.",
+    "respuestaCorrecta": true,
+    "explicacion": "Tanto el artículo 114 de la Ley N° 21.659 como el artículo 6 del Decreto N° 209 establecen que los plazos son de días hábiles, salvo los casos expresamente dispuestos."
   },
   {
     "id": 6,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "Para desempeñarse como persona natural en materias de seguridad privada, uno de los requisitos generales del artículo 46 de la Ley N° 21.659 es ser mayor de edad.",
-    "respuestaCorrecta": true,
-    "explicacion": "El numeral 1 del artículo 46 de la Ley N° 21.659 exige expresamente ser mayor de edad como requisito general para prestar servicios en seguridad privada."
+    "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
+    "enunciado": "El personal de la Administración del Estado puede realizar libremente actividades de seguridad privada en cualquier empresa privada sin restricciones.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 1 de la Ley N° 21.659 prohíbe al personal de la Administración del Estado realizar actividades de seguridad privada, salvo la excepción de entidades obligadas públicas que deban contar con sistema de vigilancia privada y lo contraten directamente."
   },
   {
     "id": 7,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "Haber sido condenado por crimen o simple delito no impide prestar servicios de seguridad privada si el empleador lo acepta.",
-    "respuestaCorrecta": false,
-    "explicacion": "El numeral 4 del artículo 46 de la Ley N° 21.659 establece como requisito general no haber sido condenado por crimen o simple delito."
+    "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
+    "enunciado": "Los cursos de capacitación en seguridad privada finalizan con un examen ante Carabineros de Chile y, una vez aprobado, la Subsecretaría de Prevención del Delito entrega la certificación.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 60 de la Ley N° 21.659 dispone que los cursos finalizan con un examen ante Carabineros de Chile y que, aprobado este, la Subsecretaría de Prevención del Delito otorga la certificación."
   },
   {
     "id": 8,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "Las personas extranjeras que presten servicios en seguridad privada deben contar con residencia definitiva conforme a la Ley N° 21.325 y su reglamento.",
+    "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
+    "enunciado": "Las empresas de venta de combustible están siempre obligadas a mantener medidas de seguridad privada según la Ley N° 21.659.",
     "respuestaCorrecta": true,
-    "explicacion": "El numeral 14 del artículo 46 de la Ley N° 21.659 exige que, en caso de ser extranjero, la persona cuente con residencia definitiva de acuerdo con la Ley de Migración y Extranjería."
+    "explicacion": "El artículo 8 inciso final de la Ley N° 21.659 dispone que las empresas de venta de combustible estarán siempre obligadas a tener medidas de seguridad."
   },
   {
     "id": 9,
@@ -85,9 +85,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "La certificación obtenida por guardias de seguridad, porteros, nocheros, rondines y conserjes (cuando corresponda) tiene una vigencia de cuatro años según el artículo 60 de la Ley N° 21.659.",
+    "enunciado": "Para que una persona natural preste servicios en materias de seguridad privada, debe ser mayor de edad y haber cursado la educación media o su equivalente.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 60 de la Ley N° 21.659 fija en cuatro años la vigencia de la certificación para guardias de seguridad, porteros, nocheros, rondines, conserjes y demás personas naturales que ejerzan estas actividades."
+    "explicacion": "El artículo 46 numerales 1 y 3 de la Ley N° 21.659 exige ser mayor de edad y haber cursado la educación media o su equivalente (incluyendo examen de equivalencia de estudios para fines laborales)."
   },
   {
     "id": 10,
@@ -95,9 +95,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "La certificación de los vigilantes privados tiene una vigencia de dos años según el artículo 60 de la Ley N° 21.659.",
-    "respuestaCorrecta": true,
-    "explicacion": "El artículo 60 de la Ley N° 21.659 dispone que la certificación de vigilantes privados tendrá una vigencia de dos años."
+    "enunciado": "Una persona extranjera puede ejercer labores de guardia de seguridad en Chile contando únicamente con visa de turista vigente.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 46 numeral 14 de la Ley N° 21.659 exige que, en caso de ser extranjero, la persona cuente con residencia definitiva conforme a la Ley N° 21.325 y su reglamento."
   },
   {
     "id": 11,
@@ -105,9 +105,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "La credencial de guardia de seguridad es personal e intransferible y debe portarse en todo momento durante el ejercicio de sus funciones.",
+    "enunciado": "La certificación de guardias de seguridad, porteros, nocheros, rondines y conserjes (cuando corresponda) tiene una vigencia de cuatro años, mientras que la de vigilantes privados dura dos años.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 50 de la Ley N° 21.659 señala que se entrega una licencia personal e intransferible en una credencial emitida por la Subsecretaría de Prevención del Delito, la cual debe portarse en todo momento al ejercer funciones."
+    "explicacion": "El artículo 60 de la Ley N° 21.659 fija la vigencia de la certificación de vigilantes privados en dos años y la de guardias de seguridad, porteros, nocheros, rondines y conserjes en cuatro años."
   },
   {
     "id": 12,
@@ -115,9 +115,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "El personal de seguridad privada está facultado para realizar investigaciones sobre delitos, efectuar interrogatorios o registrar vestimentas libremente.",
+    "enunciado": "Si un guardia de seguridad cambia de empleador dentro de los cuatro años de vigencia de su certificación, debe rendir nuevamente el curso de formación.",
     "respuestaCorrecta": false,
-    "explicacion": "El artículo 48 numeral 2 de la Ley N° 21.659 prohíbe desarrollar cualquier tipo de investigación sobre hechos con caracteres de delito, incluyendo interceptación de comunicaciones, realizar interrogatorios o registrar vestimentas."
+    "explicacion": "El artículo 60 de la Ley N° 21.659 señala expresamente que dentro del plazo de vigencia de cuatro años no será necesario rendir el curso nuevamente, aunque la persona cambie de empleador."
   },
   {
     "id": 13,
@@ -125,9 +125,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "En el ejercicio de sus funciones de seguridad privada, el personal tiene prohibido intervenir en conflictos políticos, laborales, celebración de reuniones o manifestaciones.",
+    "enunciado": "La credencial de guardia de seguridad es personal e intransferible y debe portarse en todo momento durante el ejercicio de sus funciones.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 48 numeral 3 de la Ley N° 21.659 prohíbe expresamente intervenir en conflictos políticos, laborales, celebración de reuniones o manifestaciones durante el ejercicio de funciones de seguridad privada."
+    "explicacion": "El artículo 50 de la Ley N° 21.659 establece que la licencia consta en una credencial personal e intransferible emitida por la Subsecretaría de Prevención del Delito, la que debe portarse en todo momento al ejercer funciones."
   },
   {
     "id": 14,
@@ -135,9 +135,9 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "Si una persona natural pierde por causa sobreviniente alguno de los requisitos legales para ejercer en seguridad privada, debe informar en el más breve plazo a su empleador y suspender sus funciones inmediatamente.",
+    "enunciado": "En caso de pérdida o extravío de la credencial, el guardia de seguridad o vigilante privado debe dar aviso para su bloqueo a la Subsecretaría de Prevención del Delito dentro de un plazo máximo de 24 horas.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 47 de la Ley N° 21.659 obliga a informar en el más breve plazo la pérdida sobreviniente de requisitos y a suspender las funciones de inmediato."
+    "explicacion": "Los artículos 35 y 91 del Decreto N° 209 fijan el plazo máximo de veinticuatro horas para dar aviso de pérdida o extravío de la credencial ante la Subsecretaría de Prevención del Delito."
   },
   {
     "id": 15,
@@ -145,158 +145,458 @@
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
     "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
-    "enunciado": "Según el artículo 83 del Reglamento (D.S. N° 209), la acreditación de aptitudes físicas y psíquicas se exige cada dos años para guardias de seguridad y cada año para vigilantes privados.",
+    "enunciado": "Si una persona natural pierde por causa sobreviniente alguno de los requisitos legales para ejercer en seguridad privada, debe informar en el más breve plazo a su empleador y suspender sus funciones inmediatamente.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 83 del Decreto N° 209 establece que los vigilantes privados acreditan estas aptitudes cada año, los guardias de seguridad cada dos años y las demás personas naturales cada cuatro años."
+    "explicacion": "El artículo 47 de la Ley N° 21.659 obliga a informar en el más breve plazo la pérdida sobreviniente de requisitos generales o específicos y a suspender las funciones de inmediato."
   },
   {
     "id": 16,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
-    "enunciado": "Para efectos de la Ley N° 21.659, se entienden capaces de producir una amplia concentración de asistentes los eventos masivos cuya concurrencia estimada sea de más de 3.000 personas, sin perjuicio de eventos menores que requieran medidas especiales.",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Según el artículo 83 del Decreto N° 209, la acreditación de aptitudes físicas y psíquicas se realiza cada año para vigilantes privados, cada dos años para guardias de seguridad y cada cuatro años para las demás personas naturales.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 64 numeral 1 de la Ley N° 21.659 señala como regla general de amplia concentración más de 3.000 personas, e incluye también eventos de concurrencia inferior cuando por sus características requieran medidas especiales o se realicen en lugares no destinados en forma permanente."
+    "explicacion": "El artículo 83 del Decreto N° 209 establece esa periodicidad para acreditar condiciones físicas y psíquicas compatibles con las labores."
   },
   {
     "id": 17,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
-    "enunciado": "Se considera organizador habitual de eventos masivos a toda persona natural o jurídica que celebre más de cinco eventos masivos en un plazo de doce meses corridos.",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "El personal de seguridad privada tiene prohibido desarrollar investigaciones sobre delitos, interceptar comunicaciones, realizar interrogatorios o registrar vestimentas.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 64 numeral 2 de la Ley N° 21.659 define como organizador habitual a quien realice ordinariamente eventos masivos y, en todo caso, a quienes celebren más de cinco en doce meses corridos, debiendo inscribirse ante la Subsecretaría de Prevención del Delito."
+    "explicacion": "El artículo 48 numeral 2 de la Ley N° 21.659 prohíbe expresamente desarrollar investigaciones sobre hechos con caracteres de delito, interceptar comunicaciones, interrogar o registrar vestimentas."
   },
   {
     "id": 18,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
-    "enunciado": "Un organizador de eventos masivos puede poner a la venta una cantidad de entradas superior al aforo de seguridad del recinto.",
-    "respuestaCorrecta": false,
-    "explicacion": "El artículo 71 numerales 4 y 5 de la Ley N° 21.659 prohíbe que la cantidad de entradas o el número estimado de asistentes supere el aforo de seguridad del recinto o espacio, y el artículo 95 N° 4 lo sanciona como infracción gravísima."
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "En el ejercicio de sus funciones de seguridad privada, está prohibido intervenir en conflictos políticos, laborales, celebración de reuniones o manifestaciones.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 48 numeral 3 de la Ley N° 21.659 prohíbe intervenir en conflictos políticos, laborales, celebración de reuniones o manifestaciones durante el ejercicio de funciones."
   },
   {
     "id": 19,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
-    "enunciado": "Los organizadores y productores de un evento masivo responden solidariamente por los daños producidos con ocasión de su celebración respecto de asistentes, trabajadores y bienes públicos o privados.",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "La directiva de funcionamiento de los guardias de seguridad tiene una vigencia general de tres años a contar de la notificación de su resolución aprobatoria, salvo en servicios temporales.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 80 de la Ley N° 21.659 consagra la responsabilidad solidaria de organizadores y productores por los daños causados con ocasión de la celebración del evento."
+    "explicacion": "El artículo 92 del Decreto N° 209 fija una vigencia de tres años para la directiva de funcionamiento, mientras que en servicios temporales (como eventos masivos) se otorga por el plazo que dure la actividad."
   },
   {
     "id": 20,
     "pagina": "temario",
     "area": "Legal y Normativa",
     "tematica": "Seguridad privada",
-    "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
-    "enunciado": "La Ley N° 21.659 derogó el decreto ley N° 3.607, de 1981, y la ley N° 19.303, con sujeción a las reglas transitorias previstas en el propio cuerpo legal.",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Para rendir el examen de los cursos de capacitación regulados en la Resolución Exenta N° 2.183, los alumnos deben contar con, a lo menos, un 80 % de asistencia.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 115 de la Ley N° 21.659 deroga el D.L. N° 3.607 de 1981 y la Ley N° 19.303, además de sus reglamentos complementarios, sin perjuicio de las disposiciones transitorias."
+    "explicacion": "El artículo 27 de la Resolución Exenta N° 2.183 exige contar con, al menos, un ochenta por ciento de asistencia al curso para rendir el examen."
   },
   {
     "id": 21,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "Cometer un delito contra un guardia de seguridad, vigilante privado, portero, nochero o rondín en el ejercicio de sus funciones o con motivo de su cargo —portando uniforme, credencial visible u otro elemento acreditativo— constituye una circunstancia agravante en el Código Penal.",
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "Se entienden capaces de producir una amplia concentración de asistentes los eventos masivos cuya concurrencia estimada sea de más de 3.000 personas, sin perjuicio de eventos menores que requieran medidas especiales.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 118 de la Ley N° 21.659 incorpora el numeral 24 al artículo 12 del Código Penal, estableciendo esta circunstancia agravante cuando se cumple con las condiciones señaladas."
+    "explicacion": "El artículo 64 numeral 1 de la Ley N° 21.659 establece como regla general más de 3.000 personas, e incluye también eventos de concurrencia inferior cuando por sus características requieran medidas especiales o se efectúen en lugares no destinados permanentemente a ello."
   },
   {
     "id": 22,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "La infracción del deber de reserva cometida por personal de una empresa de seguridad privada tiene sanciones penales y pecuniarias previstas en la Ley N° 21.659.",
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "Se considera organizador habitual de eventos masivos a toda persona natural o jurídica que celebre más de cinco eventos masivos en un plazo de doce meses corridos.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 35 numeral 1 de la Ley N° 21.659 establece que el deber de reserva dura hasta cuatro años tras cesar el servicio y sanciona con pena de presidio menor en sus grados mínimo a medio y multa de 6 a 10 UTM cuando lo infringe personal de la empresa."
+    "explicacion": "El artículo 64 numeral 2 de la Ley N° 21.659 considera organizador habitual a quien realice ordinariamente eventos masivos y, en todo caso, a quienes celebren más de cinco en doce meses corridos, debiendo inscribirse ante la Subsecretaría de Prevención del Delito."
   },
   {
     "id": 23,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "Proporcionar u ofrecer ilegalmente servicios de personas que porten o utilicen armas de fuego (fuera de empresas de transporte de valores autorizadas) está sancionado penalmente en la Ley N° 21.659.",
-    "respuestaCorrecta": true,
-    "explicacion": "El artículo 30 de la Ley N° 21.659 prohíbe proporcionar u ofrecer servicios armados fuera de los casos autorizados y establece penas privativas de libertad, multa e inhabilitación perpetua."
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "Un organizador de eventos masivos puede vender entradas por sobre el aforo de seguridad del recinto siempre que contrate guardias adicionales.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 71 numerales 4 y 5 de la Ley N° 21.659 prohíbe que la cantidad de entradas o el número estimado de asistentes supere el aforo de seguridad del recinto, y el artículo 95 N° 4 lo tipifica como infracción gravísima."
   },
   {
     "id": 24,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "El artículo 56 de la Ley N° 21.675 incorporó en el Código Penal la sanción por exhibir, enviar, difundir o publicar sin autorización expresa registros de imágenes o sonidos íntimos o de connotación sexual.",
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "Los organizadores y productores de un evento masivo responden solidariamente por los daños producidos con ocasión de su celebración respecto de asistentes, trabajadores y bienes públicos o privados.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 56 numeral 2 de la Ley N° 21.675 incorpora el artículo 161-D al Código Penal sancionando la exhibición, envío, difusión o publicación no autorizada de dichos registros."
+    "explicacion": "El artículo 80 de la Ley N° 21.659 consagra la responsabilidad solidaria de organizadores y productores por todos los daños que se produzcan con ocasión de su celebración."
   },
   {
     "id": 25,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "El deber de reserva de la Ley N° 21.659 impide entregar información cuando lo requieran los Tribunales de Justicia, el Ministerio Público o cuando se cumple el deber de denunciar delitos.",
-    "respuestaCorrecta": false,
-    "explicacion": "El artículo 35 numeral 1 de la Ley N° 21.659 exceptúa expresamente del deber de reserva la entrega de información en cumplimiento de la conservación de antecedentes y denuncia de delitos, así como los requerimientos de Tribunales de Justicia, Ministerio Público, Ministerio encargado de Seguridad Pública y autoridad fiscalizadora."
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "Los espectáculos de fútbol profesional se rigen principalmente por la Ley N° 19.327, aplicándose el Título IV de la Ley N° 21.659 solo de forma supletoria en materias no reguladas y que no la contradigan.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 67 de la Ley N° 21.659 dispone que en espectáculos de fútbol profesional rige la Ley N° 19.327 y que el Título IV se aplica solo en aspectos no regulados por ella y siempre que no le sean contrarios."
   },
   {
     "id": 26,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "La Ley N° 21.675 incorporó expresamente el término 'género' en la circunstancia agravante del artículo 12 numeral 21 del Código Penal.",
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "Los organizadores y productores de un evento masivo responden solidariamente por todos los daños que se produzcan con ocasión de su celebración respecto de asistentes, trabajadores y bienes públicos o privados.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 56 numeral 1 letra a) de la Ley N° 21.675 intercala la expresión 'género' en el numeral 21 del artículo 12 del Código Penal."
+    "explicacion": "El artículo 80 de la Ley N° 21.659 consagra la responsabilidad solidaria de organizadores y productores por los daños producidos con ocasión de la celebración del evento."
   },
   {
     "id": 27,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "El deber de reserva de las empresas de seguridad privada se extingue el mismo día en que termina el contrato de prestación de servicios.",
-    "respuestaCorrecta": false,
-    "explicacion": "El artículo 35 numeral 1 de la Ley N° 21.659 establece que la obligación de reserva se mantiene hasta por un período de cuatro años contado desde que haya cesado la prestación de los servicios."
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "En espectáculos de fútbol profesional rige la Ley N° 19.327, y el Título IV de la Ley N° 21.659 se aplica solo en los aspectos o materias no regulados en ella y siempre que no le sean contrarios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 67 de la Ley N° 21.659 establece que en espectáculos de fútbol profesional rige la Ley N° 19.327 y que el Título IV se aplica solo en materias no reguladas y no contrarias a dicha ley."
   },
   {
     "id": 28,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "Un guardia de seguridad que porta ilegalmente un arma de fuego comete solo una falta administrativa sin consecuencias penales ni infracción gravísima.",
-    "respuestaCorrecta": false,
-    "explicacion": "El artículo 56 de la Ley N° 21.659 prohíbe a guardias, porteros, nocheros, rondines y conserjes usar armas en su cometido, señalando que su incumplimiento importa una infracción gravísima, sin perjuicio de las demás sanciones por los delitos que se cometan."
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "Los organizadores de eventos masivos deben contar con accesos y salidas adecuadas para el público estimado, incluyendo accesos y salidas preferenciales para personas con dificultad de desplazamiento, menores de edad, embarazadas, personas con discapacidad y adultos mayores.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 70 numeral 4 de la Ley N° 21.659 establece expresamente este deber de los organizadores de eventos masivos."
   },
   {
     "id": 29,
     "pagina": "temario",
     "area": "Legal y Normativa",
-    "tematica": "Derecho penal",
-    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "La Ley N° 21.659 prohíbe a los empleadores proporcionar a los guardias de seguridad privada objetos cortantes o punzantes o armas de fuego reguladas en la Ley de Control de Armas.",
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "La Delegación Presidencial Regional puede suspender o revocar la autorización otorgada para realizar un evento masivo, mediante resolución fundada y previo informe de la autoridad fiscalizadora, si se compromete la seguridad o el orden público.",
     "respuestaCorrecta": true,
-    "explicacion": "El artículo 53 de la Ley N° 21.659 prohíbe a los empleadores proporcionar máquinas, instrumentos, utensilios u objetos cortantes o punzantes, armas de fuego y demás elementos regulados en la Ley N° 17.798, prohibiendo su uso y porte a todo guardia sin distinción."
+    "explicacion": "El artículo 78 de la Ley N° 21.659 faculta a la Delegación Presidencial Regional para revocar o suspender la autorización mediante resolución fundada y previo informe de la autoridad fiscalizadora."
   },
   {
     "id": 30,
     "pagina": "temario",
     "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Eventos masivos (Decreto N° 208) y resguardo normativo",
+    "enunciado": "La directiva de funcionamiento de guardias de seguridad tiene una vigencia general de tres años a contar de la notificación de su resolución aprobatoria, salvo en servicios temporales como eventos masivos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 92 del Reglamento (Decreto N° 209) fija una vigencia general de tres años para la directiva de funcionamiento, mientras que en servicios temporales rige por el plazo que dure la actividad."
+  },
+  {
+    "id": 31,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
+    "enunciado": "El Registro de Seguridad Privada a cargo de la Subsecretaría de Prevención del Delito es secreto y se lleva conforme a la Ley N° 19.628 sobre Protección de la Vida Privada.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 84 de la Ley N° 21.659 crea el Registro de Seguridad Privada (con seis subregistros) y dispone su carácter secreto, sometido a la Ley N° 19.628."
+  },
+  {
+    "id": 32,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
+    "enunciado": "El estudio de seguridad de una entidad obligada, su propuesta, documentos fundantes y actuaciones del procedimiento son secretos y solo tienen acceso a ellos los sujetos expresamente señalados por la ley.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 21 de la Ley N° 21.659 y el artículo 20 del Decreto N° 209 establecen el secreto del estudio de seguridad y limitan el acceso a la entidad obligada, al Ministerio de Seguridad Pública, a la Subsecretaría de Prevención del Delito y a la Autoridad Fiscalizadora (sin perjuicio de la fiscalización laboral)."
+  },
+  {
+    "id": 33,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Roles institucionales, autorización/acreditación y fiscalización",
+    "enunciado": "Aprobado el estudio de seguridad de una entidad obligada, esta cuenta con un plazo de 30 días hábiles para implementarlo.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 19 de la Ley N° 21.659 y el artículo 19 del Decreto N° 209 disponen que, aprobada la propuesta de estudio de seguridad, la entidad obligada tendrá un plazo de treinta días para implementarlo."
+  },
+  {
+    "id": 34,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Según el artículo 58 de la Ley N° 21.659, solo pueden actuar como instituciones de capacitación aquellas autorizadas por la Subsecretaría de Prevención del Delito.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 58 de la Ley N° 21.659 establece que solo podrán actuar como instituciones de capacitación los organismos técnicos de capacitación e instituciones de educación superior acreditadas autorizadas por la Subsecretaría de Prevención del Delito."
+  },
+  {
+    "id": 35,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Según el artículo 58 de la Resolución Exenta N° 2.183, el alumno cuenta con dos oportunidades para aprobar el examen y, ante una segunda reprobación consecutiva, debe rendir nuevamente el curso.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 58 de la Resolución Exenta N° 2.183 dispone que el alumno contará con dos oportunidades para aprobar el examen y que una segunda reprobación consecutiva obliga a rendir nuevamente el curso correspondiente."
+  },
+  {
+    "id": 36,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "La Ley N° 21.659 clasifica las infracciones a sus normas en gravísimas, graves o leves.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 93 de la Ley N° 21.659 clasifica las infracciones en gravísimas, graves o leves."
+  },
+  {
+    "id": 37,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Quien incurra en una infracción a la Ley N° 21.659 puede acceder a una reducción de hasta el 80 % de la sanción pecuniaria cuando se autodenuncie o allane y aporte antecedentes relevantes para esclarecer los hechos.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 107 de la Ley N° 21.659 regula la reducción de hasta el 80 % de la sanción pecuniaria por autodenuncia o allanamiento con aporte de antecedentes relevantes (y las reglas específicas en caso de múltiples responsables)."
+  },
+  {
+    "id": 38,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Se entiende reincidente quien comete una infracción dentro de los 24 meses siguientes a que hubiese quedado ejecutoriada la sentencia que impuso la sanción anterior.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 105 de la Ley N° 21.659 define la reincidencia dentro de los veinticuatro meses siguientes a que haya quedado ejecutoriada la sentencia anterior."
+  },
+  {
+    "id": 39,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Los conserjes que desempeñen funciones de seguridad pueden someterse voluntariamente al régimen de porteros, nocheros, rondines u otros de similar carácter.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 55 de la Ley N° 21.659 y el artículo 95 del Decreto N° 209 señalan que los conserjes podrán someterse voluntariamente a este régimen cuando desempeñen funciones de seguridad."
+  },
+  {
+    "id": 40,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Seguridad privada",
+    "unidad": "Vigencia de certificaciones, requisitos y prohibiciones del personal",
+    "enunciado": "Un empleador puede descontar o retener de la remuneración del guardia de seguridad el costo de su uniforme obligatorio.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 52 de la Ley N° 21.659 y el artículo 90 del Decreto N° 209 establecen que el uniforme es de uso exclusivo y debe ser proporcionado gratuitamente por el empleador."
+  },
+  {
+    "id": 41,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
     "tematica": "Derecho penal",
     "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
-    "enunciado": "Los funcionarios de la Subsecretaría de Prevención del Delito que difundan el contenido del Registro de Seguridad Privada incurren en responsabilidad sancionada conforme al Código Penal.",
+    "enunciado": "Cometer un delito contra un guardia de seguridad, vigilante privado, portero, nochero o rondín en el ejercicio de sus funciones —portando uniforme, credencial visible u otro elemento que acredite su calidad— constituye una circunstancia agravante en el Código Penal.",
     "respuestaCorrecta": true,
-    "explicacion": "Los artículos 82 y 84 de la Ley N° 21.659 disponen que el incumplimiento del deber de reserva o la difusión indebida del Registro por funcionarios se sanciona según el inciso segundo del artículo 246 del Código Penal, además de responsabilidad administrativa o civil."
+    "explicacion": "El artículo 118 de la Ley N° 21.659 incorpora el numeral 24 al artículo 12 del Código Penal, estableciendo esta agravante."
+  },
+  {
+    "id": 42,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "El deber de reserva de las empresas de seguridad privada se mantiene hasta por cuatro años contado desde que haya cesado la prestación de los servicios.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 35 numeral 1 de la Ley N° 21.659 fija este deber de reserva hasta por cuatro años desde el cese de la prestación de servicios, con las excepciones legales."
+  },
+  {
+    "id": 43,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Cuando la infracción del deber de reserva es cometida por personal de una empresa de seguridad privada, la Ley N° 21.659 contempla sanciones penales y pecuniarias.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 35 numeral 1 de la Ley N° 21.659 sanciona al personal de la empresa que infringe el deber de reserva con presidio menor en sus grados mínimo a medio y multa de seis a diez UTM."
+  },
+  {
+    "id": 44,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Proporcionar u ofrecer servicios de personas que porten o utilicen armas de fuego, fuera de las empresas de transporte de valores autorizadas, está prohibido y sancionado penalmente en la Ley N° 21.659.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 30 de la Ley N° 21.659 prohíbe proporcionar u ofrecer servicios con armas de fuego fuera de los casos autorizados y establece penas privativas de libertad, multa e inhabilitación perpetua."
+  },
+  {
+    "id": 45,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "La Ley N° 21.675 incorporó expresamente el término 'género' en la agravante del artículo 12 numeral 21 del Código Penal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 numeral 1 letra a) de la Ley N° 21.675 intercala la expresión 'género' en el numeral 21 del artículo 12 del Código Penal."
+  },
+  {
+    "id": 46,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "El artículo 161-D incorporado al Código Penal por la Ley N° 21.675 sanciona a quien, sin autorización expresa, exhiba, envíe, difunda o publique registros de imágenes o sonidos íntimos o de connotación sexual.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 numeral 2 de la Ley N° 21.675 agrega el artículo 161-D al Código Penal, estableciendo sanciones por exhibir o difundir/publicar sin autorización expresa dichos registros."
+  },
+  {
+    "id": 47,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "El deber de reserva de la Ley N° 21.659 permite negar información cuando lo requieran los Tribunales de Justicia o el Ministerio Público.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 35 numeral 1 de la Ley N° 21.659 exceptúa del deber de reserva los requerimientos de información realizados por los Tribunales de Justicia o por el Ministerio Público, así como el cumplimiento de la conservación de antecedentes y denuncia de delitos."
+  },
+  {
+    "id": 48,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Para un guardia de seguridad, utilizar armas en el cumplimiento de su cometido constituye una infracción gravísima en la Ley N° 21.659, sin perjuicio de las demás sanciones penales que correspondan.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 de la Ley N° 21.659 prohíbe a guardias de seguridad, porteros, nocheros, rondines y conserjes usar armas en su cometido y califica su incumplimiento como infracción gravísima."
+  },
+  {
+    "id": 49,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Los funcionarios de la Subsecretaría de Prevención del Delito que difundan el contenido del Registro de Seguridad Privada son sancionados conforme al Código Penal, sin perjuicio de la responsabilidad administrativa o civil.",
+    "respuestaCorrecta": true,
+    "explicacion": "Los artículos 82 y 84 de la Ley N° 21.659 remiten a lo dispuesto en el inciso segundo del artículo 246 del Código Penal por infringir el deber de reserva o difundir el Registro."
+  },
+  {
+    "id": 50,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "La Ley N° 21.675 dispone que en los procesos por delitos constitutivos de violencia de género el tribunal no puede aplicar la atenuante del numeral 5 del artículo 11 del Código Penal.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 43 de la Ley N° 21.675 establece la improcedencia de la atenuante del N° 5 del artículo 11 del Código Penal en los procesos judiciales por delitos constitutivos de violencia de género."
+  },
+  {
+    "id": 51,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Legítima defensa (propia, parientes y extraños)",
+    "enunciado": "El personal de seguridad privada tiene prohibido actuar en defensa propia o de terceros aunque exista una agresión ilegítima actual o inminente.",
+    "respuestaCorrecta": false,
+    "explicacion": "El derecho a la legítima defensa (propia, de parientes o de extraños, conforme al artículo 10 del Código Penal) es un principio general del ordenamiento jurídico y se reconoce en la formación de seguridad privada (Resolución Exenta N° 2.183), siempre dentro de los límites legales y de proporcionalidad."
+  },
+  {
+    "id": 52,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Legítima defensa (propia, parientes y extraños)",
+    "enunciado": "La defensa legítima no se limita exclusivamente a resguardar la propia persona, sino que también puede operar en defensa de terceros según las reglas legales.",
+    "respuestaCorrecta": true,
+    "explicacion": "El ordenamiento penal chileno contempla la defensa de la persona o derechos propios, de parientes y de extraños bajo los requisitos legales (artículo 10 del Código Penal), y la Resolución Exenta N° 2.183 lo recoge en los contenidos de elementos defensivos y técnicas de reducción."
+  },
+  {
+    "id": 53,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Legítima defensa (propia, parientes y extraños)",
+    "enunciado": "La Ley N° 21.675 incorpora como circunstancia agravante en el Código Penal cometer el delito en el marco de conductas activas constitutivas de violencia gineco-obstétrica por trabajadores de salud en los casos señalados.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 56 numeral 1 letra b) de la Ley N° 21.675 agrega el numeral 24ª al artículo 12 del Código Penal en los términos indicados."
+  },
+  {
+    "id": 54,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Oponerse u obstaculizar las labores de las autoridades fiscalizadoras de la Ley N° 21.659 es considerada una infracción leve.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 94 numeral 7 de la Ley N° 21.659 establece expresamente que oponerse u obstaculizar las labores de las autoridades fiscalizadoras es una infracción gravísima."
+  },
+  {
+    "id": 55,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Presentar antecedentes falsos ante la Subsecretaría de Prevención del Delito o ante la autoridad fiscalizadora en solicitudes de autorización o fiscalizaciones constituye una infracción gravísima.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 94 numeral 1 de la Ley N° 21.659 tipifica como infracción gravísima presentar antecedentes falsos ante la Subsecretaría de Prevención del Delito o la autoridad fiscalizadora."
+  },
+  {
+    "id": 56,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "No denunciar dentro de las 24 horas siguientes los hechos que revistan caracteres de delito conocidos con ocasión de un evento masivo infringe un deber legal del organizador.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 70 numeral 2 de la Ley N° 21.659 impone a los organizadores de eventos masivos el deber de denunciar dentro de las 24 horas siguientes los hechos que revistan caracteres de delito que presencien o conozcan con ocasión del evento."
+  },
+  {
+    "id": 57,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "En el contexto de la Ley N° 21.659, los requerimientos de información o antecedentes efectuados por las policías para identificar responsables no requieren instrucción previa del fiscal competente en el marco de las primeras diligencias.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 70 numeral 2 de la Ley N° 21.659 señala que el requerimiento de información y antecedentes por las policías podrá realizarse en el marco de sus primeras diligencias y, en todo caso, no necesitará instrucción previa del fiscal competente."
+  },
+  {
+    "id": 58,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Si una empresa de seguridad privada o entidad obligada externaliza la operación o explotación de un establecimiento, no puede ser sancionada por incumplimientos a la Ley N° 21.659.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 20 de la Ley N° 21.659 establece que cuando las entidades obligadas externalicen total o parcialmente la administración, operación o explotación de establecimientos en terceros, podrán aplicarse sanciones a cualquiera de ellas por el incumplimiento de las obligaciones legales."
+  },
+  {
+    "id": 59,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "Una persona natural acusada por los delitos o conductas punibles enumeradas en el artículo 46 numeral 6 de la Ley N° 21.659 (como Ley de Control de Armas, Ley 20.000, VIF o delitos graves del Código Penal) cumple automáticamente los requisitos generales para prestar servicios de seguridad privada.",
+    "respuestaCorrecta": false,
+    "explicacion": "El artículo 46 numeral 6 de la Ley N° 21.659 exige precisamente no haber sido acusado por dichas conductas punibles como requisito general para prestar servicios en seguridad privada."
+  },
+  {
+    "id": 60,
+    "pagina": "temario",
+    "area": "Legal y Normativa",
+    "tematica": "Derecho penal",
+    "unidad": "Agravantes, deber de reserva y delitos en el ejercicio del rol",
+    "enunciado": "El incumplimiento de los requisitos de los numerales 4, 5 y 6 del artículo 46 de la Ley N° 21.659 permite poner término a la relación laboral conforme al número 7 del artículo 160 del Código del Trabajo.",
+    "respuestaCorrecta": true,
+    "explicacion": "El artículo 46 de la Ley N° 21.659 dispone que el cumplimiento de sus numerales es obligación del contrato de trabajo y que el incumplimiento de los numerales 4, 5 y 6 permite poner término a la relación laboral de acuerdo con el artículo 160 N° 7 del Código del Trabajo."
   }
 ]
