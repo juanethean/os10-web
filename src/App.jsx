@@ -24,7 +24,7 @@ const TIEMPO_PREGUNTA = 8;
 const DURACION_SIMULACRO_SEG = 120 * 60;
 const PREGUNTAS_POR_SESION = 60;
 const MINIMO_APROBACION = 36;
-const STORAGE_KEY_STATS = "os10_estadisticas_v1";
+const STORAGE_KEY_STATS = "os10_estadisticas_v2";
 
 const TEMARIO_POR_AREA = [
   {
@@ -132,21 +132,24 @@ const estadoInicialStats = {
   mejorRacha: 0,
   aciertosPorPregunta: {},
   erroresPorPregunta: {},
-  historialSimulacros: [
-    {
-      fecha: "11/12/2026 01:23",
-      porcentaje: 53,
-      correctas: 32,
-      total: 60,
-    },
-  ],
+  historialSimulacros: [],
 };
+
+function mezclarPreguntas(lista) {
+  const copia = [...lista];
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copia[i], copia[j]] = [copia[j], copia[i]];
+  }
+  return copia;
+}
 
 export default function App() {
   const [vista, setVista] = useState("menu");
   const [modoQuiz, setModoQuiz] = useState("estudio");
   const [areaFiltro, setAreaFiltro] = useState("Todas");
   const [areaTemarioActiva, setAreaTemarioActiva] = useState("Todas");
+  const [mazoSimulacro, setMazoSimulacro] = useState([]);
 
   const [stats, setStats] = useState(() => {
     try {
@@ -190,7 +193,9 @@ export default function App() {
   });
 
   const listaActiva =
-    modoQuiz === "repaso"
+    modoQuiz === "simulacro"
+      ? mazoSimulacro
+      : modoQuiz === "repaso"
       ? preguntasFiltradas
       : preguntasFiltradas.length > 0
       ? preguntasFiltradas
@@ -276,6 +281,11 @@ export default function App() {
   };
 
   const comenzarSimulacroReal = () => {
+    const seleccionadas = mezclarPreguntas(preguntasData).slice(
+      0,
+      PREGUNTAS_POR_SESION
+    );
+    setMazoSimulacro(seleccionadas);
     setModoQuiz("simulacro");
     setAreaFiltro("Todas");
     setIndice(0);
@@ -298,7 +308,7 @@ export default function App() {
   };
 
   const finalizarSimulacro = (registros) => {
-    const totalEval = Math.max(1, registros.length || listaActiva.length);
+    const totalEval = Math.max(1, listaActiva.length || registros.length);
     const aciertos = registros.filter((r) => r.esCorrecta).length;
     const pct = Math.round((aciertos / totalEval) * 100);
     const ahora = new Date();
@@ -439,7 +449,7 @@ export default function App() {
     fecha: "Sin simulacros aún",
     porcentaje: 0,
     correctas: 0,
-    total: 60,
+    total: PREGUNTAS_POR_SESION,
   };
 
   const bloquesTemarioVisibles =
@@ -453,37 +463,42 @@ export default function App() {
     circunferencia - (segundos / TIEMPO_PREGUNTA) * circunferencia;
 
   return (
-    <div className="min-h-screen bg-[#05070C] flex flex-col items-center justify-center p-4">
+    <div className="min-h-screen bg-[#05070C] flex flex-col items-center justify-center p-3 sm:p-4">
       {/* MENÚ PRINCIPAL */}
       {vista === "menu" && (
         <div className="relative w-full max-w-[1060px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-44 bg-dot-pattern pointer-events-none opacity-80" />
 
-          {/* HEADER LIMPIO: SOLO LOGO Y BOTÓN SIMULACRO */}
-          <header className="relative z-10 flex items-center justify-between gap-4 px-6 md:px-9 py-4 border-b border-surfaceBorder bg-surface/80">
+          {/* HEADER LIMPIO: LOGO Y BOTÓN SIMULACRO */}
+          <header className="relative z-10 flex items-center justify-between gap-4 px-5 sm:px-6 md:px-9 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
-              className="flex items-center gap-2.5 text-left"
+              className="flex items-center gap-3 text-left"
             >
               <img
                 src="/logo-os10.png"
-                alt="Logo OS10"
+                alt="Logo TestOS10.cl"
                 className="w-9 h-9 rounded-xl object-cover border border-gold/40 shrink-0"
               />
-              <span className="text-base md:text-lg font-extrabold tracking-tight text-ink">
-                OS10<span className="text-gold">.cl</span>
-              </span>
+              <div className="flex flex-col">
+                <span className="text-base md:text-lg font-extrabold tracking-tight text-ink leading-none">
+                  Test<span className="text-gold">OS10</span>.cl
+                </span>
+                <span className="text-[11px] text-ink-muted mt-0.5">
+                  Ley 21.659 · Práctica y Simulacros
+                </span>
+              </div>
             </button>
 
             <button
               onClick={() => setVista("simulacro-intro")}
-              className="px-4 py-2 rounded-xl bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition"
+              className="px-4 py-2 rounded-xl bg-gold text-canvasDeep font-bold text-xs hover:bg-gold-bright transition shrink-0"
             >
               Simulacro
             </button>
           </header>
 
-          <div className="relative z-10 p-6 md:p-9 flex flex-col gap-6">
+          <div className="relative z-10 p-5 sm:p-6 md:p-9 flex flex-col gap-6">
             <section className="rounded-2xl bg-gradient-to-r from-[#132924] via-surface to-[#1A1610] border border-ok-border/60 p-6 md:p-8 text-center flex flex-col items-center gap-3">
               <span className="px-3 py-1 rounded-md bg-ok-bg text-ok-text border border-ok-border text-[11px] font-bold tracking-widest uppercase">
                 LEY 21.659 · REGLAMENTO D.S. 209
@@ -575,7 +590,7 @@ export default function App() {
                     <h3 className="text-sm font-bold text-ink group-hover:text-gold transition">
                       Simulacro
                     </h3>
-                    <p className="text-[11px] text-ink-muted">Con tiempo</p>
+                    <p className="text-[11px] text-ink-muted">Con tiempo (120 min)</p>
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-ink-muted group-hover:text-gold shrink-0" />
@@ -648,7 +663,7 @@ export default function App() {
         <div className="relative w-full max-w-[980px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
 
-          <header className="relative z-10 flex items-center justify-between px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+          <header className="relative z-10 flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
@@ -666,7 +681,7 @@ export default function App() {
             </button>
           </header>
 
-          <div className="relative z-10 p-6 md:p-8 flex flex-col gap-6">
+          <div className="relative z-10 p-5 sm:p-6 md:p-8 flex flex-col gap-6">
             <div className="flex flex-wrap items-center gap-2">
               <button
                 onClick={() => setAreaTemarioActiva("Todas")}
@@ -773,7 +788,7 @@ export default function App() {
         <div className="relative w-full max-w-[920px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
 
-          <header className="relative z-10 flex items-center justify-between px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+          <header className="relative z-10 flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
@@ -795,7 +810,7 @@ export default function App() {
             )}
           </header>
 
-          <div className="relative z-10 p-6 md:p-8 flex flex-col gap-6">
+          <div className="relative z-10 p-5 sm:p-6 md:p-8 flex flex-col gap-6">
             <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
                 <h1 className="text-xl md:text-2xl font-extrabold text-ink">
@@ -898,7 +913,7 @@ export default function App() {
 
       {/* SELECTOR DE MODO ESTUDIO */}
       {vista === "estudio-selector" && (
-        <div className="relative w-full max-w-[780px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-6 md:p-8 shadow-2xl flex flex-col gap-6">
+        <div className="relative w-full max-w-[780px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl flex flex-col gap-6">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <header className="relative z-10 flex items-center justify-between">
@@ -971,7 +986,7 @@ export default function App() {
 
       {/* PANTALLA DE SIMULACRO */}
       {vista === "simulacro-intro" && (
-        <div className="relative w-full max-w-[540px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-6 md:p-8 shadow-2xl flex flex-col justify-between gap-6">
+        <div className="relative w-full max-w-[540px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl flex flex-col justify-between gap-6">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <header className="relative z-10 flex items-center gap-4">
@@ -1003,7 +1018,7 @@ export default function App() {
                 <Check className="w-3.5 h-3.5 stroke-[2.5]" />
               </span>
               <span className="text-sm md:text-base text-ink font-medium leading-snug">
-                60 preguntas: 28 legales, 26 técnicas y 6 de apoyo
+                Hasta {PREGUNTAS_POR_SESION} preguntas seleccionadas aleatoriamente del banco
               </span>
             </div>
 
@@ -1030,7 +1045,7 @@ export default function App() {
                 <Check className="w-3.5 h-3.5 stroke-[2.5]" />
               </span>
               <span className="text-sm md:text-base text-ink font-medium leading-snug">
-                Apruebas con 36 correctas (60%)
+                Apruebas con {MINIMO_APROBACION} de {PREGUNTAS_POR_SESION} correctas (60%)
               </span>
             </div>
           </section>
@@ -1069,7 +1084,7 @@ export default function App() {
         <div className="relative w-full max-w-[920px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl shadow-2xl">
           <div className="absolute inset-x-0 top-0 h-40 bg-dot-pattern pointer-events-none opacity-80" />
 
-          <header className="relative z-10 flex items-center justify-between px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
+          <header className="relative z-10 flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 border-b border-surfaceBorder bg-surface/80">
             <button
               onClick={() => setVista("menu")}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gold/40 text-gold text-xs font-semibold hover:bg-gold/10 transition"
@@ -1088,7 +1103,7 @@ export default function App() {
             </button>
           </header>
 
-          <div className="relative z-10 p-6 md:p-8 flex flex-col gap-6">
+          <div className="relative z-10 p-5 sm:p-6 md:p-8 flex flex-col gap-6">
             <section className="bg-surface/90 border border-surfaceBorder rounded-2xl p-6">
               <div className="flex items-center justify-between text-xs text-ink-muted mb-2">
                 <span>Precisión acumulada</span>
@@ -1226,7 +1241,7 @@ export default function App() {
 
       {/* PANTALLA DE QUIZ / ESTUDIO / SIMULACRO / REPASO */}
       {vista === "quiz" && pregunta && (
-        <div className="relative w-full max-w-[820px] min-h-[620px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-2xl px-6 md:px-8 py-8 shadow-2xl flex flex-col justify-between">
+        <div className="relative w-full max-w-[820px] min-h-[620px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-2xl px-5 sm:px-6 md:px-8 py-8 shadow-2xl flex flex-col justify-between">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <header className="relative z-10">
@@ -1256,7 +1271,7 @@ export default function App() {
                     : "Inicio"}
                 </button>
                 <span className="font-extrabold tracking-wider text-ink text-xs">
-                  OS10
+                  TestOS10.cl
                 </span>
                 <span className="text-ink-muted">|</span>
                 <span className="font-medium text-gold capitalize">
@@ -1268,7 +1283,7 @@ export default function App() {
                 </span>
               </div>
 
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 {modoQuiz === "simulacro" ? (
                   <>
                     <span className="px-3 py-1 rounded-md bg-surface border border-gold/40 text-gold font-mono font-bold text-xs tabular-nums">
@@ -1335,7 +1350,7 @@ export default function App() {
           </header>
 
           <main className="relative z-10 my-auto flex flex-col gap-6 pt-4">
-            <div className="bg-surface/95 border border-surfaceBorder rounded-2xl p-6 md:p-8 shadow-lg">
+            <div className="bg-surface/95 border border-surfaceBorder rounded-2xl p-5 sm:p-6 md:p-8 shadow-lg">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-gold" />
@@ -1355,7 +1370,7 @@ export default function App() {
                 </div>
               </div>
 
-              <p className="font-semibold text-ink leading-snug text-2xl md:text-[28px]">
+              <p className="font-semibold text-ink leading-snug text-xl sm:text-2xl md:text-[28px]">
                 {pregunta.enunciado}
               </p>
             </div>
@@ -1408,7 +1423,7 @@ export default function App() {
               {modoQuiz === "simulacro" && (
                 <button
                   onClick={siguientePregunta}
-                  className="shrink-0 h-16 px-6 rounded-xl bg-gold text-canvasDeep font-bold text-sm hover:bg-gold-bright transition flex items-center gap-2"
+                  className="shrink-0 w-full sm:w-auto h-14 sm:h-16 px-6 rounded-xl bg-gold text-canvasDeep font-bold text-sm hover:bg-gold-bright transition flex items-center justify-center gap-2"
                 >
                   <span>
                     {indice + 1 >= listaActiva.length ? "Terminar" : "Siguiente"}
@@ -1476,7 +1491,7 @@ export default function App() {
 
       {/* RESULTADO DE SIMULACRO */}
       {vista === "resultado" && (
-        <div className="relative w-full max-w-[680px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-6 md:p-8 shadow-2xl flex flex-col gap-6">
+        <div className="relative w-full max-w-[680px] overflow-hidden bg-gradient-to-b from-canvas to-canvasDeep border border-surfaceBorder rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl flex flex-col gap-6">
           <div className="absolute inset-x-0 top-0 h-36 bg-dot-pattern pointer-events-none opacity-80" />
 
           <div className="relative z-10 flex items-center justify-between">
